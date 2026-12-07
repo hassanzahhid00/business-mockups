@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bates Roofing LLC | Commercial &amp; Industrial Roofing in Macon, GA Since 1968</title>
+<meta name="description" content="Commercial and industrial roofing in Macon, Georgia since 1968. New construction, reroofing, repairs and inspections. Free estimates. Call (478) 788-6208.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F5F0E8;
+    --paper-2:#EDE5D5;
+    --ink:#16130E;
+    --ink-2:#211C14;
+    --accent:#C05621;
+    --accent-dark:#9A4315;
+    --on-accent:#FFF7EC;
+    --line:rgba(22,19,14,.16);
+    --line-light:rgba(245,240,232,.18);
+    --muted:#5E584C;
+    --muted-light:#C4BBA9;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:auto;}
+  html.lenis, html.lenis body{height:auto;}
+  .lenis.lenis-smooth{scroll-behavior:auto !important;}
+  body{
+    font-family:'Inter',Helvetica,Arial,sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    font-size:17px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{display:block;max-width:100%;}
+  a{color:inherit;text-decoration:none;}
+  .wrap{max-width:1300px;margin:0 auto;padding:0 5vw;}
+  .eyebrow{
+    font-size:11.5px;letter-spacing:.32em;text-transform:uppercase;
+    color:var(--accent);font-weight:600;margin-bottom:26px;
+  }
+  .eyebrow.on-dark{color:#EE9A5F;}
+  h1,h2,.display{font-family:'Space Grotesk',sans-serif;line-height:1;letter-spacing:-.01em;}
+  .serif{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;letter-spacing:0;text-transform:none;}
+
+  /* ---------- header ---------- */
+  header{
+    position:fixed;top:0;left:0;right:0;z-index:60;
+    background:var(--paper);border-bottom:1px solid var(--line);
+  }
+  .header-in{max-width:1300px;margin:0 auto;padding:16px 5vw;display:flex;align-items:center;justify-content:space-between;gap:20px;}
+  .brand{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;letter-spacing:.02em;text-transform:uppercase;line-height:1.15;}
+  .brand small{display:block;font-family:'Inter',sans-serif;font-weight:500;font-size:10.5px;letter-spacing:.3em;color:var(--muted);text-transform:uppercase;margin-top:3px;}
+  .pill{
+    display:inline-flex;align-items:center;gap:10px;
+    background:var(--accent);color:var(--on-accent);
+    font-weight:600;font-size:15px;padding:13px 26px;border-radius:999px;
+    transition:background .25s ease;
+    white-space:nowrap;
+  }
+  .pill:hover{background:var(--accent-dark);}
+  .pill.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.85);}
+  .pill.ghost:hover{background:rgba(255,255,255,.14);}
+  .pill.light{background:#fff;color:var(--ink);}
+  .pill.light:hover{background:var(--paper-2);}
+
+  /* ---------- hero ---------- */
+  .hero{height:300vh;position:relative;}
+  .hero-sticky{position:sticky;top:0;height:100vh;overflow:hidden;background:var(--ink);}
+  .hero-media{position:absolute;inset:0;}
+  .hero-media img{width:100%;height:100%;object-fit:cover;}
+  .hero-shade{position:absolute;inset:0;background:rgba(12,9,5,.5);}
+  .hero-state{
+    position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;
+    padding:120px 5vw 60px;color:#fff;max-width:1300px;margin:0 auto;width:100%;
+  }
+  .hero-state .eyebrow{color:#F2AC72;}
+  .hero h1{font-size:clamp(54px,9vw,132px);font-weight:700;text-transform:uppercase;}
+  .hero h1 .serif{font-size:1.02em;}
+  .hero-sub{margin-top:30px;font-size:clamp(17px,1.6vw,21px);max-width:580px;color:rgba(255,255,255,.88);line-height:1.55;}
+  .hero-welcome{font-family:'Space Grotesk',sans-serif;font-size:clamp(34px,4.6vw,64px);font-weight:700;line-height:1.06;max-width:840px;}
+  .hero-welcome .serif{font-family:'Cormorant Garamond',serif;font-weight:500;}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:16px;margin-top:42px;}
+  .hero-meta{margin-top:34px;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:rgba(255,255,255,.75);font-weight:600;}
+
+  /* ---------- marquee ---------- */
+  .marquee{background:var(--accent);color:var(--on-accent);overflow:hidden;padding:20px 0;}
+  .marquee-track{display:flex;width:max-content;animation:marquee 27s linear infinite;}
+  .marquee-group{display:flex;align-items:center;flex-shrink:0;}
+  .marquee-group span{
+    font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px;letter-spacing:.14em;
+    text-transform:uppercase;padding:0 26px;white-space:nowrap;
+  }
+  .marquee-group i{font-style:normal;opacity:.65;font-size:13px;}
+  @keyframes marquee{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+  /* ---------- statement ---------- */
+  .statement{padding:150px 0 130px;background:var(--paper);}
+  .statement p{
+    font-family:'Space Grotesk',sans-serif;font-weight:700;
+    font-size:clamp(38px,5.4vw,80px);line-height:1.05;letter-spacing:-.01em;max-width:1150px;
+  }
+  .statement p .serif{font-weight:500;}
+  .statement .note{margin-top:36px;max-width:620px;color:var(--muted);font-size:18px;}
+
+  /* ---------- services ---------- */
+  .services{padding:40px 0 140px;background:var(--paper);}
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:30px;border-top:2px solid var(--ink);padding-top:28px;margin-bottom:20px;}
+  .sec-head h2{font-size:clamp(34px,4.4vw,58px);font-weight:700;text-transform:uppercase;}
+  .sec-head .sec-tag{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);font-weight:600;white-space:nowrap;}
+  .svc-row{
+    display:grid;grid-template-columns:110px 1fr 1.2fr;gap:30px;align-items:baseline;
+    padding:38px 0;border-bottom:1px solid var(--line);
+  }
+  .svc-num{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:15px;color:var(--accent);letter-spacing:.1em;}
+  .svc-name{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(24px,2.6vw,36px);line-height:1.12;text-transform:uppercase;}
+  .svc-desc{color:var(--muted);font-size:16.5px;max-width:520px;}
+
+  /* ---------- why us (pinned) ---------- */
+  .why{height:300vh;background:var(--ink);color:var(--paper);position:relative;}
+  .why-sticky{position:sticky;top:0;min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:110px 0 80px;overflow:hidden;}
+  .why-head{max-width:1300px;margin:0 auto;padding:0 5vw;width:100%;}
+  .why-head h2{font-size:clamp(36px,4.8vw,64px);font-weight:700;text-transform:uppercase;}
+  .why-points{position:relative;max-width:1300px;margin:56px auto 0;padding:0 5vw;width:100%;flex:1;}
+  .why-point{
+    position:absolute;left:5vw;right:5vw;top:0;
+    display:grid;grid-template-columns:1.05fr 1fr;gap:60px;align-items:center;
+  }
+  .why-point figure{overflow:hidden;}
+  .why-point img{width:100%;height:46vh;object-fit:cover;}
+  .why-idx{font-family:'Space Grotesk',sans-serif;color:#EE9A5F;font-weight:600;letter-spacing:.2em;font-size:13px;text-transform:uppercase;}
+  .why-point h3{font-family:'Space Grotesk',sans-serif;font-size:clamp(30px,3.6vw,50px);font-weight:700;line-height:1.04;margin:18px 0 20px;text-transform:uppercase;}
+  .why-point h3 .serif{text-transform:none;}
+  .why-point p{color:var(--muted-light);font-size:18px;max-width:480px;}
+
+  /* ---------- work ---------- */
+  .work{padding:140px 0 120px;background:var(--paper-2);}
+  .work-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:56px;}
+  .work-item figure{overflow:hidden;}
+  .work-item img{width:100%;height:420px;object-fit:cover;}
+  .work-item figcaption{
+    display:flex;justify-content:space-between;gap:16px;padding-top:14px;
+    font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--ink);
+  }
+  .work-item figcaption span:last-child{color:var(--muted);letter-spacing:.14em;}
+
+  /* ---------- stats ---------- */
+  .stats{background:var(--paper-2);padding:0 0 130px;}
+  .stats-in{border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);}
+  .stat{padding:52px 40px 48px;border-left:1px solid var(--line);}
+  .stat:first-child{border-left:none;padding-left:0;}
+  .stat b{display:block;font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(58px,7vw,104px);line-height:1;letter-spacing:-.02em;}
+  .stat span{display:block;margin-top:14px;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);font-weight:600;}
+
+  /* ---------- cta ---------- */
+  .cta{background:var(--accent);color:var(--on-accent);padding:130px 0 120px;}
+  .cta .eyebrow{color:rgba(255,247,236,.78);}
+  .cta h2{font-size:clamp(34px,4.6vw,62px);font-weight:700;text-transform:uppercase;max-width:780px;}
+  .cta-phone{
+    display:block;font-family:'Space Grotesk',sans-serif;font-weight:700;
+    font-size:clamp(42px,7.4vw,108px);line-height:1;margin:44px 0 10px;letter-spacing:-.01em;
+  }
+  .cta-mail{font-size:clamp(18px,2.2vw,26px);font-weight:500;text-decoration:underline;text-underline-offset:6px;}
+  .cta-meta{margin-top:40px;font-size:13px;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:rgba(255,247,236,.82);}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--ink);color:var(--paper);padding:100px 0 54px;}
+  .foot-name{
+    font-family:'Space Grotesk',sans-serif;font-weight:700;text-transform:uppercase;
+    font-size:clamp(44px,9vw,150px);line-height:.96;letter-spacing:-.01em;
+  }
+  .foot-grid{display:flex;flex-wrap:wrap;gap:14px 60px;margin-top:56px;padding-top:34px;border-top:1px solid var(--line-light);font-size:15.5px;color:var(--muted-light);}
+  .foot-grid b{color:var(--paper);font-weight:600;}
+  .concept{margin-top:44px;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted-light);}
+
+  @media (max-width:860px){
+    .svc-row{grid-template-columns:64px 1fr;}
+    .svc-desc{grid-column:2;}
+    .why-point{grid-template-columns:1fr;gap:26px;}
+    .why-point img{height:30vh;}
+    .work-grid{grid-template-columns:1fr;}
+    .work-item img{height:300px;}
+    .stats-in{grid-template-columns:1fr;}
+    .stat{border-left:none;border-top:1px solid var(--line);padding-left:0;}
+    .stat:first-child{border-top:none;}
+    .brand small{display:none;}
+  }
+
+  /* ---------- print-only why us (static replacement for the pinned crossfade) ---------- */
+  .pdf-why{display:none;background:var(--ink);color:var(--paper);padding:110px 0 90px;}
+  .pdf-why-points{max-width:1300px;margin:56px auto 0;padding:0 5vw;}
+  .pdf-why-point{display:grid;grid-template-columns:1.05fr 1fr;gap:60px;align-items:center;margin-bottom:56px;}
+  .pdf-why-point:last-child{margin-bottom:0;}
+  .pdf-why-point figure{overflow:hidden;}
+  .pdf-why-point img{width:100%;height:340px;object-fit:cover;}
+  .pdf-why-point h3{font-family:'Space Grotesk',sans-serif;font-size:clamp(30px,3.6vw,50px);font-weight:700;line-height:1.04;margin:18px 0 20px;text-transform:uppercase;}
+  .pdf-why-point h3 .serif{text-transform:none;}
+  .pdf-why-point p{color:var(--muted-light);font-size:18px;max-width:480px;}
+  @media (max-width:860px){
+    .pdf-why-point{grid-template-columns:1fr;gap:26px;}
+  }
+
+  /* ---------- pdf / static mode ---------- */
+  @media print{
+    header{position:static;}
+    .hero,.why{height:auto !important;min-height:0 !important;}
+    .hero-sticky,.why-sticky{position:static !important;height:auto !important;min-height:0 !important;overflow:visible !important;}
+    .hero-state{position:static !important;opacity:1 !important;transform:none !important;visibility:visible !important;}
+    .hero-media{position:static !important;height:620px !important;max-height:620px !important;overflow:hidden !important;}
+    .hero-media img{height:620px !important;max-height:620px !important;object-fit:cover;}
+    .hero-shade{display:none !important;}
+    .hero-state{padding:60px 5vw;}
+    .hero-state-1,.hero-state-2{background:var(--ink);}
+    .hero h1,.hero-sub,.hero-welcome,.hero-meta,.hero-ctas,.hero-state .eyebrow{opacity:1 !important;transform:none !important;visibility:visible !important;}
+    .why{display:none !important;}
+    .pdf-why{display:block !important;}
+    .marquee-track{animation:none !important;transform:none !important;width:auto;flex-wrap:wrap;}
+    *{transform:none !important;opacity:1 !important;visibility:visible !important;animation:none !important;transition:none !important;}
+    .pin-spacer{height:auto !important;}
+  }
+  body.pdf-mode header, body.static-mode header{position:static;}
+  body.pdf-mode .hero, body.static-mode .hero,
+  body.pdf-mode .why, body.static-mode .why{height:auto !important;min-height:0 !important;}
+  body.pdf-mode .hero-sticky, body.static-mode .hero-sticky,
+  body.pdf-mode .why-sticky, body.static-mode .why-sticky{position:static !important;height:auto !important;min-height:0 !important;overflow:visible !important;}
+  body.pdf-mode .hero-state, body.static-mode .hero-state{position:static !important;opacity:1 !important;transform:none !important;visibility:visible !important;}
+  body.pdf-mode .hero-media, body.static-mode .hero-media{position:static !important;height:620px !important;max-height:620px !important;overflow:hidden !important;}
+  body.pdf-mode .hero-media img, body.static-mode .hero-media img{height:620px !important;max-height:620px !important;object-fit:cover;}
+  body.pdf-mode .hero-shade, body.static-mode .hero-shade{display:none !important;}
+  body.pdf-mode .hero-state, body.static-mode .hero-state{padding:60px 5vw;}
+  body.pdf-mode .hero-state-1, body.static-mode .hero-state-1,
+  body.pdf-mode .hero-state-2, body.static-mode .hero-state-2{background:var(--ink);}
+  body.pdf-mode .hero h1, body.static-mode .hero h1,
+  body.pdf-mode .hero-sub, body.static-mode .hero-sub,
+  body.pdf-mode .hero-welcome, body.static-mode .hero-welcome,
+  body.pdf-mode .hero-meta, body.static-mode .hero-meta,
+  body.pdf-mode .hero-ctas, body.static-mode .hero-ctas{opacity:1 !important;transform:none !important;visibility:visible !important;}
+  body.pdf-mode .why, body.static-mode .why{display:none !important;}
+  body.pdf-mode .pdf-why, body.static-mode .pdf-why{display:block !important;}
+  body.pdf-mode .marquee-track, body.static-mode .marquee-track{animation:none !important;transform:none !important;width:auto;flex-wrap:wrap;}
+  body.pdf-mode *, body.static-mode *{transform:none !important;opacity:1 !important;visibility:visible !important;animation:none !important;transition:none !important;}
+  body.pdf-mode .pin-spacer, body.static-mode .pin-spacer{height:auto !important;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <a class="brand" href="#top">Bates Roofing LLC<small>Macon, Georgia</small></a>
+    <a class="pill" href="tel:+14787886208">Call (478) 788-6208</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-sticky">
+    <div class="hero-media">
+      <img id="heroImg" src="https://cdn.website.thryv.com/78aa0abcde644e748e73a586627250fb/DESKTOP/jpg/2178b1d.jpg?sitetimestamp=636566502100000000" alt="Commercial building roof completed by Bates Roofing in Macon, Georgia">
+    </div>
+    <div class="hero-shade"></div>
+    <div class="hero-state hero-state-1">
+      <p class="eyebrow">Macon, Georgia &middot; Est. 1968</p>
+      <h1>The proof is on the <span class="serif">roof</span></h1>
+      <p class="hero-sub">Commercial and industrial roofing for Macon and surrounding areas, from new construction to complete reroofing, with free estimates.</p>
+    </div>
+    <div class="hero-state hero-state-2">
+      <p class="eyebrow">Welcome in</p>
+      <p class="hero-welcome">Tell us what the roof is doing. We will give you an <span class="serif">honest</span> answer.</p>
+      <div class="hero-ctas">
+        <a class="pill light" href="tel:+14787886208">Call (478) 788-6208</a>
+        <a class="pill ghost" href="mailto:info@batesroofingllc.net">Get a Free Estimate</a>
+      </div>
+      <p class="hero-meta">Licensed &middot; Insured &middot; Bonded &middot; A+ BBB Rating</p>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marqueeTrack">
+    <div class="marquee-group">
+      <span>New Roof Construction</span><i>&#9679;</i><span>Complete Reroofing</span><i>&#9679;</i><span>Shingle Replacement</span><i>&#9679;</i><span>Roof Repairs</span><i>&#9679;</i><span>Roof Inspections</span><i>&#9679;</i><span>Emergency Roofing</span><i>&#9679;</i><span>Macon, Georgia</span><i>&#9679;</i>
+    </div>
+    <div class="marquee-group">
+      <span>New Roof Construction</span><i>&#9679;</i><span>Complete Reroofing</span><i>&#9679;</i><span>Shingle Replacement</span><i>&#9679;</i><span>Roof Repairs</span><i>&#9679;</i><span>Roof Inspections</span><i>&#9679;</i><span>Emergency Roofing</span><i>&#9679;</i><span>Macon, Georgia</span><i>&#9679;</i>
+    </div>
+  </div>
+</div>
+
+<!-- STATEMENT -->
+<section class="statement">
+  <div class="wrap">
+    <p data-reveal>More than a <span class="serif">century</span> of combined roofing experience, on one Macon crew.</p>
+    <p class="note" data-reveal>We evaluate the quality of your roof and give you an honest analysis of your future repair costs. Then we work with your budget to plan the repairs or the reroof, with no pressure and no surprises.</p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <h2>What we do</h2>
+      <p class="sec-tag">Commercial &middot; Industrial &middot; Macon</p>
+    </div>
+
+    <div class="svc-row" data-reveal>
+      <p class="svc-num">01</p>
+      <h3 class="svc-name">New Roof Construction</h3>
+      <p class="svc-desc">New roofs for commercial and industrial buildings, built on the latest roofing technology and products.</p>
+    </div>
+    <div class="svc-row" data-reveal>
+      <p class="svc-num">02</p>
+      <h3 class="svc-name">Complete Reroofing</h3>
+      <p class="svc-desc">Full reroofs planned around your budget, starting with an honest analysis of what your roof really needs.</p>
+    </div>
+    <div class="svc-row" data-reveal>
+      <p class="svc-num">03</p>
+      <h3 class="svc-name">Shingle Replacement</h3>
+      <p class="svc-desc">Worn shingles replaced properly, so small problems stop before they become leaks.</p>
+    </div>
+    <div class="svc-row" data-reveal>
+      <p class="svc-num">04</p>
+      <h3 class="svc-name">Roof Repairs</h3>
+      <p class="svc-desc">Repairs done right the first time, by highly trained contractors who are licensed, insured and bonded.</p>
+    </div>
+    <div class="svc-row" data-reveal>
+      <p class="svc-num">05</p>
+      <h3 class="svc-name">Roof Inspections</h3>
+      <p class="svc-desc">Inspections that find minor problems early, before they turn into large and expensive projects.</p>
+    </div>
+    <div class="svc-row" data-reveal>
+      <p class="svc-num">06</p>
+      <h3 class="svc-name">Emergency Roofing</h3>
+      <p class="svc-desc">Emergency roofing services across Macon and surrounding areas, for the problems that cannot wait.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why">
+  <div class="why-sticky">
+    <div class="why-head">
+      <p class="eyebrow on-dark">Why Bates Roofing</p>
+      <h2>Why Macon <span class="serif">calls us first</span></h2>
+    </div>
+    <div class="why-points">
+      <article class="why-point">
+        <figure><img src="https://cdn.website.thryv.com/78aa0abcde644e748e73a586627250fb/DESKTOP/jpg/2208b1d.jpg?sitetimestamp=636566502100000000" alt="Bates Roofing contractor at work on a roof"></figure>
+        <div>
+          <p class="why-idx">Point 01 / 03</p>
+          <h3>In business since <span class="serif">1968</span></h3>
+          <p>For over 50 years, Bates Roofing has been the company Macon businesses turn to first for commercial and industrial roofing, and the roofers they trust.</p>
+        </div>
+      </article>
+      <article class="why-point">
+        <figure><img src="https://cdn.website.thryv.com/78aa0abcde644e748e73a586627250fb/DESKTOP/jpg/2358b1d.jpg?sitetimestamp=636566502100000000" alt="Metal roofing installed by Bates Roofing"></figure>
+        <div>
+          <p class="why-idx">Point 02 / 03</p>
+          <h3>Locally owned and <span class="serif">operated</span></h3>
+          <p>We opened so this community would have a roofing company it could turn to first, one built on dependable quality roofs and real customer satisfaction.</p>
+        </div>
+      </article>
+      <article class="why-point">
+        <figure><img src="https://cdn.website.thryv.com/78aa0abcde644e748e73a586627250fb/DESKTOP/jpg/4668b1d.jpg?sitetimestamp=636566502100000000" alt="Building roof finishing work by Bates Roofing in Macon, Georgia"></figure>
+        <div>
+          <p class="why-idx">Point 03 / 03</p>
+          <h3>A+ rated, fully <span class="serif">covered</span></h3>
+          <p>Licensed, insured and bonded, with an A+ BBB rating and free estimates, and a simple promise: honesty and integrity come first on every job.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US (print / pdf only: static replacement for the pinned crossfade) -->
+<section class="pdf-why" aria-hidden="true">
+  <div class="why-head">
+    <p class="eyebrow on-dark">Why Bates Roofing</p>
+    <h2>Why Macon <span class="serif">calls us first</span></h2>
+  </div>
+  <div class="pdf-why-points">
+    <article class="pdf-why-point">
+      <figure><img src="https://cdn.website.thryv.com/78aa0abcde644e748e73a586627250fb/DESKTOP/jpg/2208b1d.jpg?sitetimestamp=636566502100000000" alt="Bates Roofing contractor at work on a roof"></figure>
+      <div>
+        <p class="why-idx">Point 01 / 03</p>
+        <h3>In business since <span class="serif">1968</span></h3>
+        <p>For over 50 years, Bates Roofing has been the company Macon businesses turn to first for commercial and industrial roofing, and the roofers they trust.</p>
+      </div>
+    </article>
+    <article class="pdf-why-point">
+      <figure><img src="https://cdn.website.thryv.com/78aa0abcde644e748e73a586627250fb/DESKTOP/jpg/2358b1d.jpg?sitetimestamp=636566502100000000" alt="Metal roofing installed by Bates Roofing"></figure>
+      <div>
+        <p class="why-idx">Point 02 / 03</p>
+        <h3>Locally owned and <span class="serif">operated</span></h3>
+        <p>We opened so this community would have a roofing company it could turn to first, one built on dependable quality roofs and real customer satisfaction.</p>
+      </div>
+    </article>
+    <article class="pdf-why-point">
+      <figure><img src="https://cdn.website.thryv.com/78aa0abcde644e748e73a586627250fb/DESKTOP/jpg/4668b1d.jpg?sitetimestamp=636566502100000000" alt="Building roof finishing work by Bates Roofing in Macon, Georgia"></figure>
+      <div>
+        <p class="why-idx">Point 03 / 03</p>
+        <h3>A+ rated, fully <span class="serif">covered</span></h3>
+        <p>Licensed, insured and bonded, with an A+ BBB rating and free estimates, and a simple promise: honesty and integrity come first on every job.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="work">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <h2>Recent work</h2>
+      <p class="sec-tag">Commercial &middot; Industrial &middot; Macon</p>
+    </div>
+    <div class="work-grid">
+      <div class="work-item" data-reveal>
+        <figure><img data-parallax src="https://cdn.website.thryv.com/78aa0abcde644e748e73a586627250fb/DESKTOP/jpg/2178b1d.jpg?sitetimestamp=636566502100000000" alt="Commercial building roof in Macon, Georgia"></figure>
+        <figcaption><span>Commercial building roof</span><span>Macon, GA</span></figcaption>
+      </div>
+      <div class="work-item" data-reveal>
+        <figure><img data-parallax src="https://cdn.website.thryv.com/78aa0abcde644e748e73a586627250fb/DESKTOP/jpg/2208b1d.jpg?sitetimestamp=636566502100000000" alt="Roofing worker on a job site"></figure>
+        <figcaption><span>On the tools</span><span>Roofing crew</span></figcaption>
+      </div>
+      <div class="work-item" data-reveal>
+        <figure><img data-parallax src="https://cdn.website.thryv.com/78aa0abcde644e748e73a586627250fb/DESKTOP/jpg/2358b1d.jpg?sitetimestamp=636566502100000000" alt="Metal roofing work"></figure>
+        <figcaption><span>Metal roofing</span><span>Installation</span></figcaption>
+      </div>
+      <div class="work-item" data-reveal>
+        <figure><img data-parallax src="https://cdn.website.thryv.com/78aa0abcde644e748e73a586627250fb/DESKTOP/jpg/4668b1d.jpg?sitetimestamp=636566502100000000" alt="Building roof finishing on a new construction roof"></figure>
+        <figcaption><span>Roof finishing</span><span>New construction</span></figcaption>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="wrap">
+    <div class="stats-in">
+      <div class="stat" data-reveal><b>58</b><span>Years in business, since 1968</span></div>
+      <div class="stat" data-reveal><b>100+</b><span>Years of combined experience</span></div>
+      <div class="stat" data-reveal><b>A+</b><span>BBB rating</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="wrap">
+    <p class="eyebrow">Free estimates &middot; Mon to Fri, 7am to 5pm &middot; Emergency services available</p>
+    <h2 data-reveal>Need a roofer in <span class="serif">Macon</span>?</h2>
+    <a class="cta-phone" href="tel:+14787886208" data-reveal>(478) 788-6208</a>
+    <a class="cta-mail" href="mailto:info@batesroofingllc.net" data-reveal>info@batesroofingllc.net</a>
+    <p class="cta-meta">4168 Broadway &middot; Macon, GA 31206</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <p class="foot-name">Bates Roofing LLC</p>
+    <div class="foot-grid">
+      <p><b>Call</b><br>(478) 788-6208</p>
+      <p><b>Email</b><br>info@batesroofingllc.net</p>
+      <p><b>Visit</b><br>4168 Broadway, Macon, GA 31206</p>
+      <p><b>Hours</b><br>Monday to Friday, 7:00 am to 5:00 pm</p>
+    </div>
+    <p class="concept">Concept homepage design prepared for Bates Roofing LLC</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+<script>
+(function(){
+  if (typeof gsap === 'undefined') {
+    document.body.classList.add('static-mode');
+    return;
+  }
+  gsap.registerPlugin(ScrollTrigger);
+
+  var lenis = null;
+  if (typeof Lenis !== 'undefined') {
+    lenis = new Lenis({ duration: 1.15, smoothWheel: true });
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add(function(time){ lenis.raf(time * 1000); });
+    gsap.ticker.lagSmoothing(0);
+  }
+
+  /* Hero: pinned zoom sequence */
+  gsap.set('.hero-state-2', { opacity: 0, y: 40 });
+  var heroTl = gsap.timeline({
+    scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom bottom', scrub: 0.6 }
+  });
+  heroTl
+    .to('#heroImg', { scale: 1.28, ease: 'none' }, 0)
+    .to('.hero-shade', { opacity: 0.35, ease: 'none' }, 0)
+    .to('.hero-state-1', { opacity: 0, y: -90, ease: 'power1.in' }, 0.05)
+    .to('.hero-state-2', { opacity: 1, y: 0, ease: 'power1.out' }, 0.55);
+
+  /* Why us: pinned crossfade */
+  var points = gsap.utils.toArray('.why-point');
+  if (points.length > 1) {
+    points.forEach(function(p, i){ if (i > 0) gsap.set(p, { opacity: 0, y: 30 }); });
+    var whyTl = gsap.timeline({
+      scrollTrigger: { trigger: '.why', start: 'top top', end: 'bottom bottom', scrub: 0.6 }
+    });
+    for (var i = 0; i < points.length - 1; i++) {
+      whyTl
+        .to(points[i], { opacity: 0, y: -30, ease: 'power1.in' }, i)
+        .to(points[i + 1], { opacity: 1, y: 0, ease: 'power1.out' }, i + 0.35)
+        .to({}, { duration: 0.35 });
+    }
+  }
+
+  /* Reveals */
+  gsap.utils.toArray('[data-reveal]').forEach(function(el){
+    gsap.fromTo(el, { opacity: 0, y: 36 }, {
+      opacity: 1, y: 0, duration: 1, ease: 'power3.out',
+      scrollTrigger: { trigger: el, start: 'top 86%' }
+    });
+  });
+
+  /* Gentle parallax on work photos */
+  gsap.utils.toArray('[data-parallax]').forEach(function(img){
+    gsap.fromTo(img, { yPercent: -6, scale: 1.12 }, {
+      yPercent: 6, scale: 1.12, ease: 'none',
+      scrollTrigger: { trigger: img.closest('figure'), start: 'top bottom', end: 'bottom top', scrub: true }
+    });
+  });
+
+  window.addEventListener('load', function(){ ScrollTrigger.refresh(); });
+})();
+</script>
+</body>
+</html>

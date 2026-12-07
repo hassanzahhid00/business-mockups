@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>American Plumbing Service Inc. | Savannah, GA Plumbers Since 1966</title>
+<meta name="description" content="Residential and commercial plumbing in Savannah, Georgia since 1966. Licensed, insured and bonded. Free estimates. Call (912) 355-7691.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Playfair+Display:ital,wght@1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F6F1E7;
+    --paper-2:#EFE7D6;
+    --ink:#131720;
+    --ink-2:#1C222E;
+    --accent:#B4551D;
+    --accent-dark:#93430F;
+    --on-accent:#FFF8F0;
+    --line:rgba(19,23,32,.16);
+    --line-light:rgba(246,241,231,.18);
+    --muted:#5A5E66;
+    --muted-light:#B9BDC6;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:auto;}
+  html.lenis, html.lenis body{height:auto;}
+  .lenis.lenis-smooth{scroll-behavior:auto !important;}
+  body{
+    font-family:'Inter',Helvetica,Arial,sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    font-size:17px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{display:block;max-width:100%;}
+  a{color:inherit;text-decoration:none;}
+  .wrap{max-width:1300px;margin:0 auto;padding:0 5vw;}
+  .eyebrow{
+    font-size:11.5px;letter-spacing:.32em;text-transform:uppercase;
+    color:var(--accent);font-weight:600;margin-bottom:26px;
+  }
+  .eyebrow.on-dark{color:#E08A4C;}
+  h1,h2,.display{font-family:'Archivo',sans-serif;line-height:.98;letter-spacing:-.01em;}
+  .serif{font-family:'Playfair Display',serif;font-style:italic;font-weight:500;letter-spacing:0;text-transform:none;}
+
+  /* ---------- header ---------- */
+  header{
+    position:fixed;top:0;left:0;right:0;z-index:60;
+    background:var(--paper);border-bottom:1px solid var(--line);
+  }
+  .header-in{max-width:1300px;margin:0 auto;padding:16px 5vw;display:flex;align-items:center;justify-content:space-between;gap:20px;}
+  .brand{font-family:'Archivo',sans-serif;font-weight:800;font-size:17px;letter-spacing:.02em;text-transform:uppercase;line-height:1.15;}
+  .brand small{display:block;font-family:'Inter',sans-serif;font-weight:500;font-size:10.5px;letter-spacing:.3em;color:var(--muted);text-transform:uppercase;margin-top:3px;}
+  .pill{
+    display:inline-flex;align-items:center;gap:10px;
+    background:var(--accent);color:var(--on-accent);
+    font-weight:600;font-size:15px;padding:13px 26px;border-radius:999px;
+    transition:background .25s ease;
+    white-space:nowrap;
+  }
+  .pill:hover{background:var(--accent-dark);}
+  .pill.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.85);}
+  .pill.ghost:hover{background:rgba(255,255,255,.14);}
+  .pill.light{background:#fff;color:var(--ink);}
+  .pill.light:hover{background:var(--paper-2);}
+
+  /* ---------- hero ---------- */
+  .hero{height:300vh;position:relative;}
+  .hero-sticky{position:sticky;top:0;height:100vh;overflow:hidden;background:var(--ink);}
+  .hero-media{position:absolute;inset:0;}
+  .hero-media img{width:100%;height:100%;object-fit:cover;}
+  .hero-shade{position:absolute;inset:0;background:rgba(10,12,17,.52);}
+  .hero-state{
+    position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;
+    padding:120px 5vw 60px;color:#fff;max-width:1300px;margin:0 auto;width:100%;
+  }
+  .hero-state .eyebrow{color:#F0A56B;}
+  .hero h1{font-size:clamp(52px,8.6vw,124px);font-weight:900;text-transform:uppercase;}
+  .hero h1 .serif{font-size:.92em;}
+  .hero-sub{margin-top:30px;font-size:clamp(17px,1.6vw,21px);max-width:560px;color:rgba(255,255,255,.88);line-height:1.55;}
+  .hero-welcome{font-family:'Archivo',sans-serif;font-size:clamp(34px,4.6vw,64px);font-weight:800;line-height:1.05;max-width:820px;}
+  .hero-welcome .serif{font-family:'Playfair Display',serif;font-weight:500;}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:16px;margin-top:42px;}
+  .hero-meta{margin-top:34px;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:rgba(255,255,255,.75);font-weight:600;}
+
+  /* ---------- marquee ---------- */
+  .marquee{background:var(--accent);color:var(--on-accent);overflow:hidden;padding:20px 0;}
+  .marquee-track{display:flex;width:max-content;animation:marquee 26s linear infinite;}
+  .marquee-group{display:flex;align-items:center;flex-shrink:0;}
+  .marquee-group span{
+    font-family:'Archivo',sans-serif;font-weight:700;font-size:19px;letter-spacing:.14em;
+    text-transform:uppercase;padding:0 26px;white-space:nowrap;
+  }
+  .marquee-group i{font-style:normal;opacity:.65;font-size:13px;}
+  @keyframes marquee{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+  /* ---------- statement ---------- */
+  .statement{padding:150px 0 130px;background:var(--paper);}
+  .statement p{
+    font-family:'Archivo',sans-serif;font-weight:800;
+    font-size:clamp(38px,5.6vw,82px);line-height:1.04;letter-spacing:-.01em;max-width:1150px;
+  }
+  .statement p .serif{font-weight:500;}
+  .statement .note{margin-top:36px;max-width:620px;color:var(--muted);font-size:18px;}
+
+  /* ---------- services ---------- */
+  .services{padding:40px 0 140px;background:var(--paper);}
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:30px;border-top:2px solid var(--ink);padding-top:28px;margin-bottom:20px;}
+  .sec-head h2{font-size:clamp(34px,4.4vw,58px);font-weight:800;text-transform:uppercase;}
+  .sec-head .sec-tag{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);font-weight:600;white-space:nowrap;}
+  .svc-row{
+    display:grid;grid-template-columns:110px 1fr 1.2fr;gap:30px;align-items:baseline;
+    padding:38px 0;border-bottom:1px solid var(--line);
+  }
+  .svc-num{font-family:'Archivo',sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.1em;}
+  .svc-name{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(24px,2.6vw,36px);line-height:1.1;text-transform:uppercase;}
+  .svc-desc{color:var(--muted);font-size:16.5px;max-width:520px;}
+
+  /* ---------- why us (pinned) ---------- */
+  .why{height:300vh;background:var(--ink);color:var(--paper);position:relative;}
+  .why-sticky{position:sticky;top:0;min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:110px 0 80px;overflow:hidden;}
+  .why-head{max-width:1300px;margin:0 auto;padding:0 5vw;width:100%;}
+  .why-head h2{font-size:clamp(36px,4.8vw,64px);font-weight:800;text-transform:uppercase;}
+  .why-points{position:relative;max-width:1300px;margin:56px auto 0;padding:0 5vw;width:100%;flex:1;}
+  .why-point{
+    position:absolute;left:5vw;right:5vw;top:0;
+    display:grid;grid-template-columns:1.05fr 1fr;gap:60px;align-items:center;
+  }
+  .why-point figure{overflow:hidden;}
+  .why-point img{width:100%;height:46vh;object-fit:cover;}
+  .why-idx{font-family:'Archivo',sans-serif;color:#E08A4C;font-weight:700;letter-spacing:.2em;font-size:13px;text-transform:uppercase;}
+  .why-point h3{font-family:'Archivo',sans-serif;font-size:clamp(30px,3.6vw,50px);font-weight:800;line-height:1.02;margin:18px 0 20px;text-transform:uppercase;}
+  .why-point h3 .serif{text-transform:none;}
+  .why-point p{color:var(--muted-light);font-size:18px;max-width:480px;}
+
+  /* ---------- work ---------- */
+  .work{padding:140px 0 120px;background:var(--paper-2);}
+  .work-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:56px;}
+  .work-item figure{overflow:hidden;}
+  .work-item img{width:100%;height:420px;object-fit:cover;}
+  .work-item figcaption{
+    display:flex;justify-content:space-between;gap:16px;padding-top:14px;
+    font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--ink);
+  }
+  .work-item figcaption span:last-child{color:var(--muted);letter-spacing:.14em;}
+
+  /* ---------- stats ---------- */
+  .stats{background:var(--paper-2);padding:0 0 130px;}
+  .stats-in{border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);}
+  .stat{padding:52px 40px 48px;border-left:1px solid var(--line);}
+  .stat:first-child{border-left:none;padding-left:0;}
+  .stat b{display:block;font-family:'Archivo',sans-serif;font-weight:500;font-size:clamp(58px,7vw,104px);line-height:1;letter-spacing:-.02em;}
+  .stat span{display:block;margin-top:14px;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);font-weight:600;}
+
+  /* ---------- cta ---------- */
+  .cta{background:var(--accent);color:var(--on-accent);padding:130px 0 120px;}
+  .cta .eyebrow{color:rgba(255,248,240,.75);}
+  .cta h2{font-size:clamp(34px,4.6vw,62px);font-weight:800;text-transform:uppercase;max-width:760px;}
+  .cta-phone{
+    display:block;font-family:'Archivo',sans-serif;font-weight:900;
+    font-size:clamp(42px,7.4vw,108px);line-height:1;margin:44px 0 10px;letter-spacing:-.01em;
+  }
+  .cta-mail{font-size:clamp(18px,2.2vw,26px);font-weight:500;text-decoration:underline;text-underline-offset:6px;}
+  .cta-meta{margin-top:40px;font-size:13px;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:rgba(255,248,240,.8);}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--ink);color:var(--paper);padding:100px 0 54px;}
+  .foot-name{
+    font-family:'Archivo',sans-serif;font-weight:900;text-transform:uppercase;
+    font-size:clamp(40px,7.6vw,118px);line-height:.96;letter-spacing:-.01em;
+  }
+  .foot-grid{display:flex;flex-wrap:wrap;gap:14px 60px;margin-top:56px;padding-top:34px;border-top:1px solid var(--line-light);font-size:15.5px;color:var(--muted-light);}
+  .foot-grid b{color:var(--paper);font-weight:600;}
+  .concept{margin-top:44px;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted-light);}
+
+  @media (max-width:860px){
+    .svc-row{grid-template-columns:64px 1fr;}
+    .svc-desc{grid-column:2;}
+    .why-point{grid-template-columns:1fr;gap:26px;}
+    .why-point img{height:30vh;}
+    .work-grid{grid-template-columns:1fr;}
+    .work-item img{height:300px;}
+    .stats-in{grid-template-columns:1fr;}
+    .stat{border-left:none;border-top:1px solid var(--line);padding-left:0;}
+    .stat:first-child{border-top:none;}
+    .brand small{display:none;}
+  }
+
+  /* ---------- print-only why us (static replacement for the pinned crossfade) ---------- */
+  .pdf-why{display:none;background:var(--ink);color:var(--paper);padding:110px 0 90px;}
+  .pdf-why-points{max-width:1300px;margin:56px auto 0;padding:0 5vw;}
+  .pdf-why-point{display:grid;grid-template-columns:1.05fr 1fr;gap:60px;align-items:center;margin-bottom:56px;}
+  .pdf-why-point:last-child{margin-bottom:0;}
+  .pdf-why-point figure{overflow:hidden;}
+  .pdf-why-point img{width:100%;height:340px;object-fit:cover;}
+  .pdf-why-point h3{font-family:'Archivo',sans-serif;font-size:clamp(30px,3.6vw,50px);font-weight:800;line-height:1.02;margin:18px 0 20px;text-transform:uppercase;}
+  .pdf-why-point h3 .serif{text-transform:none;}
+  .pdf-why-point p{color:var(--muted-light);font-size:18px;max-width:480px;}
+  @media (max-width:860px){
+    .pdf-why-point{grid-template-columns:1fr;gap:26px;}
+  }
+
+  /* ---------- pdf / static mode ---------- */
+  @media print{
+    header{position:static;}
+    .hero,.why{height:auto !important;min-height:0 !important;}
+    .hero-sticky,.why-sticky{position:static !important;height:auto !important;min-height:0 !important;overflow:visible !important;}
+    .hero-state{position:static !important;opacity:1 !important;transform:none !important;visibility:visible !important;}
+    .hero-media{position:static !important;height:620px !important;max-height:620px !important;overflow:hidden !important;}
+    .hero-media img{height:620px !important;max-height:620px !important;object-fit:cover;}
+    .hero-shade{display:none !important;}
+    .hero-state{padding:60px 5vw;}
+    .hero-state-1,.hero-state-2{background:var(--ink);}
+    .hero h1,.hero-sub,.hero-welcome,.hero-meta,.hero-ctas,.hero-state .eyebrow{opacity:1 !important;transform:none !important;visibility:visible !important;}
+    .why{display:none !important;}
+    .pdf-why{display:block !important;}
+    .marquee-track{animation:none !important;transform:none !important;width:auto;flex-wrap:wrap;}
+    *{transform:none !important;opacity:1 !important;visibility:visible !important;animation:none !important;transition:none !important;}
+    .pin-spacer{height:auto !important;}
+  }
+  body.pdf-mode header, body.static-mode header{position:static;}
+  body.pdf-mode .hero, body.static-mode .hero,
+  body.pdf-mode .why, body.static-mode .why{height:auto !important;min-height:0 !important;}
+  body.pdf-mode .hero-sticky, body.static-mode .hero-sticky,
+  body.pdf-mode .why-sticky, body.static-mode .why-sticky{position:static !important;height:auto !important;min-height:0 !important;overflow:visible !important;}
+  body.pdf-mode .hero-state, body.static-mode .hero-state{position:static !important;opacity:1 !important;transform:none !important;visibility:visible !important;}
+  body.pdf-mode .hero-media, body.static-mode .hero-media{position:static !important;height:620px !important;max-height:620px !important;overflow:hidden !important;}
+  body.pdf-mode .hero-media img, body.static-mode .hero-media img{height:620px !important;max-height:620px !important;object-fit:cover;}
+  body.pdf-mode .hero-shade, body.static-mode .hero-shade{display:none !important;}
+  body.pdf-mode .hero-state, body.static-mode .hero-state{padding:60px 5vw;}
+  body.pdf-mode .hero-state-1, body.static-mode .hero-state-1,
+  body.pdf-mode .hero-state-2, body.static-mode .hero-state-2{background:var(--ink);}
+  body.pdf-mode .hero h1, body.static-mode .hero h1,
+  body.pdf-mode .hero-sub, body.static-mode .hero-sub,
+  body.pdf-mode .hero-welcome, body.static-mode .hero-welcome,
+  body.pdf-mode .hero-meta, body.static-mode .hero-meta,
+  body.pdf-mode .hero-ctas, body.static-mode .hero-ctas{opacity:1 !important;transform:none !important;visibility:visible !important;}
+  body.pdf-mode .why, body.static-mode .why{display:none !important;}
+  body.pdf-mode .pdf-why, body.static-mode .pdf-why{display:block !important;}
+  body.pdf-mode .marquee-track, body.static-mode .marquee-track{animation:none !important;transform:none !important;width:auto;flex-wrap:wrap;}
+  body.pdf-mode *, body.static-mode *{transform:none !important;opacity:1 !important;visibility:visible !important;animation:none !important;transition:none !important;}
+  body.pdf-mode .pin-spacer, body.static-mode .pin-spacer{height:auto !important;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <a class="brand" href="#top">American Plumbing Service Inc.<small>Savannah, Georgia</small></a>
+    <a class="pill" href="tel:+19123557691">Call (912) 355-7691</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-sticky">
+    <div class="hero-media">
+      <img id="heroImg" src="https://irp.cdn-website.com/56f8a304/dms3rep/multi/opt/American-Plumbing-Service-7-1920w.jpg" alt="American Plumbing Service plumber working under a kitchen sink in Savannah, Georgia">
+    </div>
+    <div class="hero-shade"></div>
+    <div class="hero-state hero-state-1">
+      <p class="eyebrow">Savannah, Georgia &middot; Est. 1966</p>
+      <h1>The plumbers Savannah has <span class="serif">trusted</span> for sixty years</h1>
+      <p class="hero-sub">Residential and commercial plumbing, done right the first time, by certified plumbers who arrive on time.</p>
+    </div>
+    <div class="hero-state hero-state-2">
+      <p class="eyebrow">Welcome in</p>
+      <p class="hero-welcome">A leak, a clog, a broken pipe? Consider it <span class="serif">handled</span>.</p>
+      <div class="hero-ctas">
+        <a class="pill light" href="tel:+19123557691">Call (912) 355-7691</a>
+        <a class="pill ghost" href="https://www.americanplumbingsav.com/contact-us">Get a Free Estimate</a>
+      </div>
+      <p class="hero-meta">Licensed &middot; Insured &middot; Bonded &middot; Free Estimates</p>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marqueeTrack">
+    <div class="marquee-group">
+      <span>Residential Plumbing</span><i>&#9679;</i><span>Commercial Plumbing</span><i>&#9679;</i><span>Leak Repair</span><i>&#9679;</i><span>Clogged Drains</span><i>&#9679;</i><span>Broken Pipes</span><i>&#9679;</i><span>Free Estimates</span><i>&#9679;</i><span>Savannah, Georgia</span><i>&#9679;</i>
+    </div>
+    <div class="marquee-group">
+      <span>Residential Plumbing</span><i>&#9679;</i><span>Commercial Plumbing</span><i>&#9679;</i><span>Leak Repair</span><i>&#9679;</i><span>Clogged Drains</span><i>&#9679;</i><span>Broken Pipes</span><i>&#9679;</i><span>Free Estimates</span><i>&#9679;</i><span>Savannah, Georgia</span><i>&#9679;</i>
+    </div>
+  </div>
+</div>
+
+<!-- STATEMENT -->
+<section class="statement">
+  <div class="wrap">
+    <p data-reveal>Customer service is our top <span class="serif">priority</span>. It has been since 1966.</p>
+    <p class="note" data-reveal>When you call, you are greeted by friendly, knowledgeable staff who arrange a visit around your schedule. Then a certified plumber shows up on time, in a clean late model truck, with the tools to finish the job in a single visit.</p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <h2>What we do</h2>
+      <p class="sec-tag">Homes &middot; Businesses &middot; Savannah</p>
+    </div>
+
+    <div class="svc-row" data-reveal>
+      <p class="svc-num">01</p>
+      <h3 class="svc-name">Residential Plumbing</h3>
+      <p class="svc-desc">Repairs and installations for Savannah homes, handled with the same care we would give our own.</p>
+    </div>
+    <div class="svc-row" data-reveal>
+      <p class="svc-num">02</p>
+      <h3 class="svc-name">Commercial Plumbing</h3>
+      <p class="svc-desc">Dependable plumbing for Savannah businesses, scheduled around your working day.</p>
+    </div>
+    <div class="svc-row" data-reveal>
+      <p class="svc-num">03</p>
+      <h3 class="svc-name">Leaks, Faucets &amp; Toilets</h3>
+      <p class="svc-desc">Leaky faucets and running toilets found and fixed properly, before a small drip becomes water damage.</p>
+    </div>
+    <div class="svc-row" data-reveal>
+      <p class="svc-num">04</p>
+      <h3 class="svc-name">Broken Pipes</h3>
+      <p class="svc-desc">Broken pipes repaired by certified, insured plumbers who diagnose the problem quickly.</p>
+    </div>
+    <div class="svc-row" data-reveal>
+      <p class="svc-num">05</p>
+      <h3 class="svc-name">Clogged Lines &amp; Drains</h3>
+      <p class="svc-desc">Clogged lines cleared with the latest equipment, carried on the truck so most jobs finish in one visit.</p>
+    </div>
+    <div class="svc-row" data-reveal>
+      <p class="svc-num">06</p>
+      <h3 class="svc-name">Free Estimates</h3>
+      <p class="svc-desc">Free estimates on the work, with senior citizen and military discounts available. Just ask.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why">
+  <div class="why-sticky">
+    <div class="why-head">
+      <p class="eyebrow on-dark">Why American Plumbing</p>
+      <h2>Why Savannah <span class="serif">calls us</span></h2>
+    </div>
+    <div class="why-points">
+      <article class="why-point">
+        <figure><img src="https://irp.cdn-website.com/56f8a304/dms3rep/multi/opt/American-Plumbing-Service-5-1920w.jpg" alt="Plumber tightening a pipe under a bathroom sink"></figure>
+        <div>
+          <p class="why-idx">Point 01 / 03</p>
+          <h3>On time, <span class="serif">every time</span></h3>
+          <p>We guarantee our plumbers arrive on time. In the unlikely event we are unavoidably delayed, you hear from us as soon as possible, not after the fact.</p>
+        </div>
+      </article>
+      <article class="why-point">
+        <figure><img src="https://irp.cdn-website.com/56f8a304/dms3rep/multi/opt/American-Plumbing-Service-6-1920w.jpg" alt="Plumber in blue overalls working under a kitchen cabinet"></figure>
+        <div>
+          <p class="why-idx">Point 02 / 03</p>
+          <h3>Certified, insured, <span class="serif">bonded</span></h3>
+          <p>Every plumber is certified, insured and well trained, and the company is licensed, insured and bonded, with membership in the Georgia Plumber Trade Association.</p>
+        </div>
+      </article>
+      <article class="why-point">
+        <figure><img src="https://irp.cdn-website.com/56f8a304/dms3rep/multi/opt/American-Plumbing-Service-1-1920w.jpg" alt="Plumber in gloves working on chrome sink pipes with a wrench"></figure>
+        <div>
+          <p class="why-idx">Point 03 / 03</p>
+          <h3>Your home, treated like <span class="serif">our own</span></h3>
+          <p>Protective shoe covers on and drop cloths down. Our job is to clean up messes, not make them, and we leave your home the way we found it.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US (print / pdf only: static replacement for the pinned crossfade) -->
+<section class="pdf-why" aria-hidden="true">
+  <div class="why-head">
+    <p class="eyebrow on-dark">Why American Plumbing</p>
+    <h2>Why Savannah <span class="serif">calls us</span></h2>
+  </div>
+  <div class="pdf-why-points">
+    <article class="pdf-why-point">
+      <figure><img src="https://irp.cdn-website.com/56f8a304/dms3rep/multi/opt/American-Plumbing-Service-5-1920w.jpg" alt="Plumber tightening a pipe under a bathroom sink"></figure>
+      <div>
+        <p class="why-idx">Point 01 / 03</p>
+        <h3>On time, <span class="serif">every time</span></h3>
+        <p>We guarantee our plumbers arrive on time. In the unlikely event we are unavoidably delayed, you hear from us as soon as possible, not after the fact.</p>
+      </div>
+    </article>
+    <article class="pdf-why-point">
+      <figure><img src="https://irp.cdn-website.com/56f8a304/dms3rep/multi/opt/American-Plumbing-Service-6-1920w.jpg" alt="Plumber in blue overalls working under a kitchen cabinet"></figure>
+      <div>
+        <p class="why-idx">Point 02 / 03</p>
+        <h3>Certified, insured, <span class="serif">bonded</span></h3>
+        <p>Every plumber is certified, insured and well trained, and the company is licensed, insured and bonded, with membership in the Georgia Plumber Trade Association.</p>
+      </div>
+    </article>
+    <article class="pdf-why-point">
+      <figure><img src="https://irp.cdn-website.com/56f8a304/dms3rep/multi/opt/American-Plumbing-Service-1-1920w.jpg" alt="Plumber in gloves working on chrome sink pipes with a wrench"></figure>
+      <div>
+        <p class="why-idx">Point 03 / 03</p>
+        <h3>Your home, treated like <span class="serif">our own</span></h3>
+        <p>Protective shoe covers on and drop cloths down. Our job is to clean up messes, not make them, and we leave your home the way we found it.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="work">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <h2>On the job</h2>
+      <p class="sec-tag">Real work &middot; Savannah homes</p>
+    </div>
+    <div class="work-grid">
+      <div class="work-item" data-reveal>
+        <figure><img data-parallax src="https://irp.cdn-website.com/56f8a304/dms3rep/multi/opt/American-Plumbing-Service-7-1920w.jpg" alt="Plumber working under a kitchen sink, using tools to unclog a drain"></figure>
+        <figcaption><span>Kitchen sink drain</span><span>Unclog &amp; repair</span></figcaption>
+      </div>
+      <div class="work-item" data-reveal>
+        <figure><img data-parallax src="https://irp.cdn-website.com/56f8a304/dms3rep/multi/opt/American-Plumbing-Service-5-1920w.jpg" alt="Plumber using a wrench to tighten a pipe under a bathroom sink"></figure>
+        <figcaption><span>Bathroom sink pipe</span><span>Repair</span></figcaption>
+      </div>
+      <div class="work-item" data-reveal>
+        <figure><img data-parallax src="https://irp.cdn-website.com/56f8a304/dms3rep/multi/opt/American-Plumbing-Service-6-1920w.jpg" alt="Plumber in blue overalls under a kitchen cabinet, using pliers, toolbox nearby"></figure>
+        <figcaption><span>Under cabinet work</span><span>Installation</span></figcaption>
+      </div>
+      <div class="work-item" data-reveal>
+        <figure><img data-parallax src="https://irp.cdn-website.com/56f8a304/dms3rep/multi/opt/American-Plumbing-Service-1-1920w.jpg" alt="Plumber in gloves working on chrome sink pipes with a wrench"></figure>
+        <figcaption><span>Chrome pipe work</span><span>Fixture repair</span></figcaption>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="wrap">
+    <div class="stats-in">
+      <div class="stat" data-reveal><b>60</b><span>Years in business, since 1966</span></div>
+      <div class="stat" data-reveal><b>19</b><span>Google reviews</span></div>
+      <div class="stat" data-reveal><b>3.8</b><span>Google rating</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="wrap">
+    <p class="eyebrow">Free estimates &middot; Mon to Fri, 8am to 4pm</p>
+    <h2 data-reveal>Need a plumber in <span class="serif">Savannah</span>?</h2>
+    <a class="cta-phone" href="tel:+19123557691" data-reveal>(912) 355-7691</a>
+    <a class="cta-mail" href="mailto:americanplumbing@bellsouth.net" data-reveal>americanplumbing@bellsouth.net</a>
+    <p class="cta-meta">2106 Sunset Blvd &middot; Savannah, GA 31404</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <p class="foot-name">American Plumbing Service Inc.</p>
+    <div class="foot-grid">
+      <p><b>Call</b><br>(912) 355-7691</p>
+      <p><b>Email</b><br>americanplumbing@bellsouth.net</p>
+      <p><b>Visit</b><br>2106 Sunset Blvd, Savannah, GA 31404</p>
+      <p><b>Hours</b><br>Monday to Friday, 8:00 am to 4:00 pm</p>
+    </div>
+    <p class="concept">Concept homepage design prepared for American Plumbing Service Inc.</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+<script>
+(function(){
+  if (typeof gsap === 'undefined') {
+    document.body.classList.add('static-mode');
+    return;
+  }
+  gsap.registerPlugin(ScrollTrigger);
+
+  var lenis = null;
+  if (typeof Lenis !== 'undefined') {
+    lenis = new Lenis({ duration: 1.15, smoothWheel: true });
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add(function(time){ lenis.raf(time * 1000); });
+    gsap.ticker.lagSmoothing(0);
+  }
+
+  /* Hero: pinned zoom sequence */
+  gsap.set('.hero-state-2', { opacity: 0, y: 40 });
+  var heroTl = gsap.timeline({
+    scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom bottom', scrub: 0.6 }
+  });
+  heroTl
+    .to('#heroImg', { scale: 1.28, ease: 'none' }, 0)
+    .to('.hero-shade', { opacity: 0.35, ease: 'none' }, 0)
+    .to('.hero-state-1', { opacity: 0, y: -90, ease: 'power1.in' }, 0.05)
+    .to('.hero-state-2', { opacity: 1, y: 0, ease: 'power1.out' }, 0.55);
+
+  /* Why us: pinned crossfade */
+  var points = gsap.utils.toArray('.why-point');
+  if (points.length > 1) {
+    points.forEach(function(p, i){ if (i > 0) gsap.set(p, { opacity: 0, y: 30 }); });
+    var whyTl = gsap.timeline({
+      scrollTrigger: { trigger: '.why', start: 'top top', end: 'bottom bottom', scrub: 0.6 }
+    });
+    for (var i = 0; i < points.length - 1; i++) {
+      whyTl
+        .to(points[i], { opacity: 0, y: -30, ease: 'power1.in' }, i)
+        .to(points[i + 1], { opacity: 1, y: 0, ease: 'power1.out' }, i + 0.35)
+        .to({}, { duration: 0.35 });
+    }
+  }
+
+  /* Reveals */
+  gsap.utils.toArray('[data-reveal]').forEach(function(el){
+    gsap.fromTo(el, { opacity: 0, y: 36 }, {
+      opacity: 1, y: 0, duration: 1, ease: 'power3.out',
+      scrollTrigger: { trigger: el, start: 'top 86%' }
+    });
+  });
+
+  /* Gentle parallax on work photos */
+  gsap.utils.toArray('[data-parallax]').forEach(function(img){
+    gsap.fromTo(img, { yPercent: -6, scale: 1.12 }, {
+      yPercent: 6, scale: 1.12, ease: 'none',
+      scrollTrigger: { trigger: img.closest('figure'), start: 'top bottom', end: 'bottom top', scrub: true }
+    });
+  });
+
+  window.addEventListener('load', function(){ ScrollTrigger.refresh(); });
+})();
+</script>
+</body>
+</html>

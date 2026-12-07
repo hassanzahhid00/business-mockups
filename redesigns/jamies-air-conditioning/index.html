@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jamie's Air Conditioning Co | Brandon, FL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F5F1E8;
+  --ink:#0E1B26;
+  --ink2:#122634;
+  --accent:#1668B4;
+  --accent-soft:#DCE9F5;
+  --line:rgba(14,27,38,.16);
+  --line-light:rgba(245,241,232,.18);
+  --muted:#5A6B76;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:auto;}
+body{background:var(--paper);color:var(--ink);font-family:'Inter',sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;}
+img{display:block;max-width:100%;}
+a{color:inherit;text-decoration:none;}
+.wrap{max-width:1300px;margin:0 auto;padding:0 32px;}
+.eyebrow{font-size:11.5px;letter-spacing:2.6px;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:22px;}
+.display{font-family:'Sora',sans-serif;font-weight:800;line-height:.98;letter-spacing:-1.5px;text-transform:uppercase;}
+.display em{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;text-transform:none;letter-spacing:0;color:var(--accent);}
+section{padding:120px 0;}
+.sec-head{margin-bottom:60px;}
+.sec-head h2{font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(38px,4.6vw,64px);line-height:1.02;letter-spacing:-1px;text-transform:uppercase;}
+.sec-head h2 em{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;text-transform:none;letter-spacing:0;color:var(--accent);}
+
+/* header */
+.site-header{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;justify-content:space-between;align-items:center;padding:20px 32px;background:rgba(245,241,232,.92);border-bottom:1px solid var(--line);}
+.brand{font-family:'Sora',sans-serif;font-weight:800;font-size:19px;letter-spacing:-.4px;text-transform:uppercase;}
+.brand span{color:var(--accent);}
+.head-actions{display:flex;align-items:center;gap:22px;}
+.head-phone{font-weight:600;font-size:15.5px;}
+.pill{display:inline-block;background:var(--accent);color:#fff;font-family:'Sora',sans-serif;font-weight:700;font-size:15px;padding:13px 28px;border-radius:999px;transition:background .25s ease,transform .25s ease;}
+.pill:hover{background:var(--ink);}
+.pill:active{transform:scale(.97);}
+.pill.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.85);}
+.pill.ghost:hover{background:rgba(255,255,255,.14);}
+
+/* hero */
+.hero{position:relative;min-height:100vh;background:var(--ink);color:var(--paper);overflow:hidden;display:flex;flex-direction:column;justify-content:center;padding:150px 0 90px;}
+.hero-type-bg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;}
+.hero-type-bg span{font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(200px,34vw,520px);letter-spacing:-8px;color:transparent;-webkit-text-stroke:2px rgba(245,241,232,.13);text-transform:uppercase;line-height:1;}
+.hero-inner{position:relative;z-index:2;width:100%;}
+.hero .eyebrow{color:#7FB3E0;}
+.hero h1{font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(52px,8.2vw,124px);line-height:.96;letter-spacing:-2.5px;text-transform:uppercase;max-width:1050px;}
+.hero h1 em{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;text-transform:none;letter-spacing:0;color:#7FB3E0;}
+.hero-sub{margin-top:30px;font-size:19px;max-width:560px;color:rgba(245,241,232,.82);}
+.hero-state-2{margin-top:56px;}
+.js .hero-state-2{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);opacity:0;margin-top:0;padding:0 32px;}
+.hero-state-2 .welcome{font-family:'Sora',sans-serif;font-weight:700;font-size:clamp(28px,3.6vw,48px);line-height:1.15;letter-spacing:-.8px;max-width:820px;}
+.hero-state-2 .welcome em{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;color:#7FB3E0;}
+.hero-cta{display:flex;gap:16px;flex-wrap:wrap;margin-top:36px;}
+.hero-badges{display:flex;gap:34px;flex-wrap:wrap;margin-top:64px;padding-top:24px;border-top:1px solid var(--line-light);font-size:13px;letter-spacing:1.8px;text-transform:uppercase;color:rgba(245,241,232,.75);font-weight:600;}
+.hero-badges b{color:#fff;}
+
+/* marquee */
+.marquee{background:var(--accent);color:#fff;overflow:hidden;padding:20px 0;}
+.marquee-track{display:flex;width:max-content;animation:mq 26s linear infinite;}
+.marquee-track span{font-family:'Sora',sans-serif;font-weight:700;font-size:19px;letter-spacing:1.6px;text-transform:uppercase;white-space:nowrap;padding-right:18px;}
+@keyframes mq{to{transform:translateX(-50%);}}
+
+/* statement */
+.statement{background:var(--paper);}
+.statement p{font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(40px,6vw,88px);line-height:1.04;letter-spacing:-1.8px;text-transform:uppercase;max-width:1150px;}
+.statement p em{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;text-transform:none;letter-spacing:0;color:var(--accent);}
+.statement .sub{margin-top:34px;font-size:19px;color:var(--muted);max-width:640px;text-transform:none;letter-spacing:0;font-weight:400;font-family:'Inter',sans-serif;line-height:1.6;}
+
+/* services */
+.services{background:var(--paper);padding-top:30px;}
+.svc-row{display:flex;align-items:baseline;gap:34px;padding:34px 0;border-top:1px solid var(--line);}
+.svc-row:last-child{border-bottom:1px solid var(--line);}
+.svc-num{font-family:'Sora',sans-serif;font-weight:800;font-size:15px;color:var(--accent);letter-spacing:2px;min-width:52px;}
+.svc-name{font-family:'Sora',sans-serif;font-weight:700;font-size:clamp(24px,3vw,38px);letter-spacing:-.6px;text-transform:uppercase;min-width:42%;}
+.svc-line{color:var(--muted);font-size:16.5px;max-width:520px;}
+
+/* why us */
+.why{background:var(--ink);color:var(--paper);}
+.why .eyebrow{color:#7FB3E0;}
+.why-stage{position:relative;}
+.js .why-stage{height:82vh;min-height:560px;}
+.why-panel{padding:44px 0;}
+.js .why-panel{position:absolute;inset:0;display:flex;align-items:center;padding:0;opacity:0;}
+.js .why-panel:first-child{opacity:1;}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;width:100%;}
+.why-num{font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(90px,11vw,170px);line-height:1;color:transparent;-webkit-text-stroke:2px var(--accent);}
+.why-panel h3{font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(30px,3.6vw,50px);line-height:1.05;letter-spacing:-1px;text-transform:uppercase;margin-bottom:18px;}
+.why-panel h3 em{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;text-transform:none;letter-spacing:0;color:#7FB3E0;}
+.why-panel p{color:rgba(245,241,232,.8);font-size:18px;max-width:480px;}
+.why-card{background:var(--ink2);border:1px solid var(--line-light);padding:52px 44px;}
+.why-card .big{font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(34px,4vw,54px);line-height:1.05;letter-spacing:-1px;}
+.why-card .small{margin-top:14px;color:rgba(245,241,232,.7);font-size:15.5px;}
+
+/* area grid */
+.area{background:var(--paper);}
+.area-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
+.area-cell{background:var(--paper);padding:30px 28px;}
+.area-cell .town{font-family:'Sora',sans-serif;font-weight:700;font-size:21px;letter-spacing:-.3px;text-transform:uppercase;}
+.area-cell .county{font-size:13px;letter-spacing:1.8px;text-transform:uppercase;color:var(--accent);font-weight:600;margin-top:6px;}
+
+/* stats */
+.stats{background:var(--paper);padding:0;}
+.stats-in{border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr);}
+.stat{padding:52px 30px;border-left:1px solid var(--line);}
+.stat:first-child{border-left:none;}
+.stat .num{font-family:'Sora',sans-serif;font-weight:300;font-size:clamp(48px,5.6vw,84px);line-height:1;letter-spacing:-2px;}
+.stat .num b{font-weight:800;color:var(--accent);}
+.stat .lbl{margin-top:12px;font-size:12.5px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);font-weight:600;}
+
+/* reviews band */
+.reviews{background:var(--accent-soft);}
+.reviews .big{font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(34px,4.6vw,64px);line-height:1.05;letter-spacing:-1.2px;text-transform:uppercase;max-width:980px;}
+.reviews .big em{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;text-transform:none;letter-spacing:0;color:var(--accent);}
+.reviews p{margin-top:26px;font-size:18px;color:#33505F;max-width:620px;}
+
+/* cta */
+.cta{background:var(--ink);color:var(--paper);text-align:left;}
+.cta .eyebrow{color:#7FB3E0;}
+.cta h2{font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(36px,4.6vw,64px);text-transform:uppercase;letter-spacing:-1px;line-height:1.02;}
+.cta h2 em{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;text-transform:none;letter-spacing:0;color:#7FB3E0;}
+.cta .phone{display:block;font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(44px,7.4vw,110px);letter-spacing:-2.5px;line-height:1;margin:36px 0 10px;color:#fff;}
+.cta .mail{font-size:20px;color:#7FB3E0;font-weight:600;}
+.cta .addr{margin-top:30px;font-size:14px;letter-spacing:1.8px;text-transform:uppercase;color:rgba(245,241,232,.65);font-weight:600;}
+
+/* footer */
+footer{background:var(--ink);color:var(--paper);border-top:1px solid var(--line-light);padding:70px 0 46px;}
+.foot-name{font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(40px,7.6vw,112px);line-height:.96;letter-spacing:-2.5px;text-transform:uppercase;}
+.foot-name span{color:var(--accent);}
+.foot-line{margin-top:36px;padding-top:26px;border-top:1px solid var(--line-light);display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:14.5px;color:rgba(245,241,232,.72);}
+.foot-line a{color:#fff;font-weight:600;}
+
+@media(max-width:860px){
+  section{padding:84px 0;}
+  .svc-row{flex-direction:column;gap:8px;}
+  .svc-name{min-width:0;}
+  .why-grid{grid-template-columns:1fr;gap:28px;}
+  .area-grid{grid-template-columns:1fr 1fr;}
+  .stats-in{grid-template-columns:1fr 1fr;}
+  .stat{border-left:none;border-top:1px solid var(--line);}
+  .head-phone{display:none;}
+}
+
+/* PDF mode: pinned sections static, everything visible, in order */
+@media print{
+  *{animation:none !important;transition:none !important;}
+  .pin-spacer{height:auto !important;padding:0 !important;margin:0 !important;}
+  .site-header{position:static !important;}
+  .hero{min-height:0 !important;height:auto !important;padding:70px 0;}
+  .hero-state-2{position:static !important;transform:none !important;opacity:1 !important;margin-top:48px;padding:0;}
+  .why-stage{height:auto !important;min-height:0 !important;}
+  .why-panel{position:static !important;opacity:1 !important;transform:none !important;padding:40px 0;}
+  [data-reveal],.reveal{opacity:1 !important;transform:none !important;}
+  .hero-type-bg span{transform:none !important;}
+  .marquee-track{transform:none !important;}
+}
+body.pdf-mode *{animation:none !important;transition:none !important;}
+body.pdf-mode .pin-spacer{height:auto !important;padding:0 !important;margin:0 !important;}
+body.pdf-mode .site-header{position:static !important;}
+body.pdf-mode .hero{min-height:0 !important;height:auto !important;padding:70px 0;}
+body.pdf-mode .hero-state-2{position:static !important;transform:none !important;opacity:1 !important;margin-top:48px;padding:0;}
+body.pdf-mode .why-stage{height:auto !important;min-height:0 !important;}
+body.pdf-mode .why-panel{position:static !important;opacity:1 !important;transform:none !important;padding:40px 0;}
+body.pdf-mode [data-reveal],body.pdf-mode .reveal{opacity:1 !important;transform:none !important;}
+body.pdf-mode .marquee-track{transform:none !important;}
+
+/* Print-only static hero and why blocks: hidden on screen, shown in pdf mode
+   while the animated hero and pinned why sections are hidden entirely. */
+.pdf-hero,.pdf-why{display:none;}
+.pdf-hero{background:var(--ink);color:var(--paper);padding:84px 0 92px;}
+.pdf-hero-word{display:block;font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(150px,25vw,360px);letter-spacing:-6px;line-height:.92;color:transparent;-webkit-text-stroke:2px rgba(245,241,232,.16);text-transform:uppercase;margin-bottom:30px;}
+.pdf-hero .eyebrow{color:#7FB3E0;}
+.pdf-hero h1{font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(46px,6.6vw,96px);line-height:.98;letter-spacing:-2px;text-transform:uppercase;max-width:1000px;}
+.pdf-hero h1 em{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;text-transform:none;letter-spacing:0;color:#7FB3E0;}
+.pdf-hero .welcome{font-family:'Sora',sans-serif;font-weight:700;font-size:clamp(26px,3.2vw,42px);line-height:1.15;letter-spacing:-.8px;max-width:820px;margin-top:54px;}
+.pdf-hero .welcome em{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;color:#7FB3E0;}
+.pdf-why{background:var(--ink);color:var(--paper);padding:110px 0;}
+.pdf-why .eyebrow{color:#7FB3E0;}
+.pdf-why-panel{padding:44px 0;border-top:1px solid var(--line-light);}
+.pdf-why-panel:first-of-type{border-top:none;padding-top:6px;}
+.pdf-why-panel h3{font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(30px,3.6vw,50px);line-height:1.05;letter-spacing:-1px;text-transform:uppercase;margin-bottom:18px;}
+.pdf-why-panel h3 em{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;text-transform:none;letter-spacing:0;color:#7FB3E0;}
+.pdf-why-panel p{color:rgba(245,241,232,.8);font-size:18px;max-width:480px;}
+@media print{
+  .hero,.why{display:none !important;}
+  .pdf-hero,.pdf-why{display:block !important;}
+  section,footer{position:static !important;opacity:1 !important;transform:none !important;}
+}
+body.pdf-mode .hero,body.pdf-mode .why{display:none !important;}
+body.pdf-mode .pdf-hero,body.pdf-mode .pdf-why{display:block !important;}
+body.pdf-mode section,body.pdf-mode footer{position:static !important;opacity:1 !important;transform:none !important;}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="brand">Jamie's <span>Air Conditioning</span> Co</div>
+  <div class="head-actions">
+    <a class="head-phone" href="tel:+18136858027">(813) 685-8027</a>
+    <a class="pill" href="tel:+18136858027">Free Estimate</a>
+  </div>
+</header>
+
+<!-- PRINT-ONLY HERO (pdf mode only, replaces the pinned hero) -->
+<section class="pdf-hero" aria-hidden="true">
+  <div class="wrap">
+    <span class="pdf-hero-word">Cool</span>
+    <div class="eyebrow">Family owned · Brandon, Florida · Since 1991</div>
+    <h1>Cool air, from a family you can <em>trust.</em></h1>
+    <p class="hero-sub">Jamie's Air Conditioning Co has kept Brandon homes comfortable since 1991. Repairs, new systems and maintenance, done by the family whose name is on the truck.</p>
+    <p class="welcome">Welcome to Jamie's. When the Florida heat wins, <em>we answer.</em></p>
+    <div class="hero-cta">
+      <a class="pill" href="tel:+18136858027">Call (813) 685-8027</a>
+      <a class="pill ghost" href="mailto:jamiesairco@gmail.com">Free Estimate</a>
+    </div>
+  </div>
+</section>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-type-bg"><span id="heroBgWord">Cool</span></div>
+  <div class="wrap hero-inner">
+    <div class="hero-state hero-state-1" id="heroState1">
+      <div class="eyebrow">Family owned · Brandon, Florida · Since 1991</div>
+      <h1>Cool air, from a family you can <em>trust.</em></h1>
+      <p class="hero-sub">Jamie's Air Conditioning Co has kept Brandon homes comfortable since 1991. Repairs, new systems and maintenance, done by the family whose name is on the truck.</p>
+      <div class="hero-badges">
+        <div><b>35+</b> Years experience</div>
+        <div><b>Licensed</b> CAC1820609</div>
+        <div><b>3</b> Counties served</div>
+      </div>
+    </div>
+    <div class="hero-state hero-state-2" id="heroState2">
+      <p class="welcome">Welcome to Jamie's. When the Florida heat wins, <em>we answer.</em></p>
+      <div class="hero-cta">
+        <a class="pill" href="tel:+18136858027">Call (813) 685-8027</a>
+        <a class="pill ghost" href="mailto:jamiesairco@gmail.com">Free Estimate</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marqueeTrack">
+    <span>AC Repair · Brandon · New Systems · Maintenance Plans · Emergency Service · Heat Pumps · Duct Sanitation · Tampa · Riverview · Valrico ·&nbsp;</span>
+    <span>AC Repair · Brandon · New Systems · Maintenance Plans · Emergency Service · Heat Pumps · Duct Sanitation · Tampa · Riverview · Valrico ·&nbsp;</span>
+  </div>
+</div>
+
+<!-- STATEMENT -->
+<section class="statement">
+  <div class="wrap">
+    <p class="reveal">Thirty five years of keeping Brandon <em>cool,</em> one home at a time.</p>
+    <p class="sub reveal">Founded by Jamie Tucker in 1991 and still family operated today. Jamie learned the trade at Tampa Electric Co., holds a mechanical engineering degree, and still comes out to give estimates himself.</p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">What we do</div>
+      <h2>Every service, <em>listed plainly.</em></h2>
+    </div>
+    <div class="svc-row reveal"><div class="svc-num">01</div><div class="svc-name">AC Repair</div><p class="svc-line">Compressors, capacitors and refrigerant leaks diagnosed honestly, with cost effective fixes that restore your comfort fast.</p></div>
+    <div class="svc-row reveal"><div class="svc-num">02</div><div class="svc-name">Installation &amp; Replacement</div><p class="svc-line">New systems sized for your home and installed by our own team, with extended warranties and financing available.</p></div>
+    <div class="svc-row reveal"><div class="svc-num">03</div><div class="svc-name">Heat Pump Installation</div><p class="svc-line">Energy efficient heating and cooling in one system, set up for Florida weather and sized to your home.</p></div>
+    <div class="svc-row reveal"><div class="svc-num">04</div><div class="svc-name">Maintenance Plans</div><p class="svc-line">Custom plans for homes and businesses, with cleaning, inspections and performance tuning that keep systems running longer.</p></div>
+    <div class="svc-row reveal"><div class="svc-num">05</div><div class="svc-name">Emergency Service</div><p class="svc-line">When the system quits in the middle of a Florida summer, we respond promptly and get your comfort back.</p></div>
+    <div class="svc-row reveal"><div class="svc-num">06</div><div class="svc-name">Duct Sanitation</div><p class="svc-line">Thorough duct cleaning that clears out contaminants and allergens and helps the whole system breathe easier.</p></div>
+    <div class="svc-row reveal"><div class="svc-num">07</div><div class="svc-name">Commercial HVAC</div><p class="svc-line">Repair, installation and maintenance for businesses across Hillsborough, Pasco and Polk counties.</p></div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="eyebrow">Why Jamie's</div>
+    <div class="why-stage" id="whyStage">
+      <div class="why-panel">
+        <div class="why-grid">
+          <div>
+            <div class="why-num">01</div>
+            <h3>Family operated, <em>since 1991.</em></h3>
+            <p>Founded by Jamie Tucker and still run by the family today. Jamie trained at Tampa Electric Co. and holds a mechanical engineering degree, so the person quoting your job knows the trade inside out.</p>
+          </div>
+          <div class="why-card">
+            <div class="big">The owner still gives the estimate.</div>
+            <p class="small">Customers say it plainly: Jamie himself comes out, explains the options, and follows through on the work.</p>
+          </div>
+        </div>
+      </div>
+      <div class="why-panel">
+        <div class="why-grid">
+          <div>
+            <div class="why-num">02</div>
+            <h3>Licensed &amp; <em>insured.</em></h3>
+            <p>Fully credentialed Florida air conditioning contractors, license CAC1820609. Complete peace of mind on every repair, replacement and maintenance visit.</p>
+          </div>
+          <div class="why-card">
+            <div class="big">Florida license CAC1820609.</div>
+            <p class="small">State licensed and insured, with technicians trained to service all major brands, including Trane, Rheem, Carrier and Goodman.</p>
+          </div>
+        </div>
+      </div>
+      <div class="why-panel">
+        <div class="why-grid">
+          <div>
+            <div class="why-num">03</div>
+            <h3>Prompt, honest <em>response.</em></h3>
+            <p>We value your time. Honest assessments, fair pricing, and a fleet that is always nearby across the Tampa Bay region, ready to restore your comfort quickly.</p>
+          </div>
+          <div class="why-card">
+            <div class="big">Financing that fits the job.</div>
+            <p class="small">Flexible financing through Wisetack, with projects up to $25,000 and a one minute prequalification that does not touch your credit score.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRINT-ONLY WHY US (pdf mode only, replaces the pinned crossfade) -->
+<section class="pdf-why" aria-hidden="true">
+  <div class="wrap">
+    <div class="eyebrow">Why Jamie's</div>
+    <div class="pdf-why-panel">
+      <div class="why-grid">
+        <div>
+          <div class="why-num">01</div>
+          <h3>Family operated, <em>since 1991.</em></h3>
+          <p>Founded by Jamie Tucker and still run by the family today. Jamie trained at Tampa Electric Co. and holds a mechanical engineering degree, so the person quoting your job knows the trade inside out.</p>
+        </div>
+        <div class="why-card">
+          <div class="big">The owner still gives the estimate.</div>
+          <p class="small">Customers say it plainly: Jamie himself comes out, explains the options, and follows through on the work.</p>
+        </div>
+      </div>
+    </div>
+    <div class="pdf-why-panel">
+      <div class="why-grid">
+        <div>
+          <div class="why-num">02</div>
+          <h3>Licensed &amp; <em>insured.</em></h3>
+          <p>Fully credentialed Florida air conditioning contractors, license CAC1820609. Complete peace of mind on every repair, replacement and maintenance visit.</p>
+        </div>
+        <div class="why-card">
+          <div class="big">Florida license CAC1820609.</div>
+          <p class="small">State licensed and insured, with technicians trained to service all major brands, including Trane, Rheem, Carrier and Goodman.</p>
+        </div>
+      </div>
+    </div>
+    <div class="pdf-why-panel">
+      <div class="why-grid">
+        <div>
+          <div class="why-num">03</div>
+          <h3>Prompt, honest <em>response.</em></h3>
+          <p>We value your time. Honest assessments, fair pricing, and a fleet that is always nearby across the Tampa Bay region, ready to restore your comfort quickly.</p>
+        </div>
+        <div class="why-card">
+          <div class="big">Financing that fits the job.</div>
+          <p class="small">Flexible financing through Wisetack, with projects up to $25,000 and a one minute prequalification that does not touch your credit score.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE AREA -->
+<section class="area">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Where we work</div>
+      <h2>Three counties, <em>one family.</em></h2>
+    </div>
+    <div class="area-grid reveal">
+      <div class="area-cell"><div class="town">Brandon</div><div class="county">Hillsborough County</div></div>
+      <div class="area-cell"><div class="town">Tampa</div><div class="county">Hillsborough County</div></div>
+      <div class="area-cell"><div class="town">Riverview</div><div class="county">Hillsborough County</div></div>
+      <div class="area-cell"><div class="town">Valrico</div><div class="county">Hillsborough County</div></div>
+      <div class="area-cell"><div class="town">Plant City</div><div class="county">Hillsborough County</div></div>
+      <div class="area-cell"><div class="town">Lakeland</div><div class="county">Polk County</div></div>
+      <div class="area-cell"><div class="town">Wesley Chapel</div><div class="county">Pasco County</div></div>
+      <div class="area-cell"><div class="town">Lutz</div><div class="county">Pasco County</div></div>
+      <div class="area-cell"><div class="town">Sun City Center</div><div class="county">Hillsborough County</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="wrap">
+    <div class="stats-in reveal">
+      <div class="stat"><div class="num">35<b>+</b></div><div class="lbl">Years of experience</div></div>
+      <div class="stat"><div class="num">1991</div><div class="lbl">Family owned since</div></div>
+      <div class="stat"><div class="num">3</div><div class="lbl">Counties served</div></div>
+      <div class="stat"><div class="num">25</div><div class="lbl">Towns on the route</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews">
+  <div class="wrap">
+    <div class="eyebrow reveal">What our customers are saying</div>
+    <p class="big reveal">Our customers say it <em>better</em> than we can.</p>
+    <p class="reveal">Brandon homeowners have left 17 reviews for Jamie's on Yelp, and this is where those words belong: right here on the homepage, where the next customer can read them. Honest input, reasonable prices, and a team that shows up when it says it will.</p>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="wrap">
+    <div class="eyebrow reveal">Get in touch today</div>
+    <h2 class="reveal">Ready when <em>you are.</em></h2>
+    <a class="phone reveal" href="tel:+18136858027">(813) 685-8027</a>
+    <a class="mail reveal" href="mailto:jamiesairco@gmail.com">jamiesairco@gmail.com</a>
+    <div class="addr reveal">207 Lithia Pinecrest Rd, Brandon, FL 33511 · Mon to Fri, 8:00 am to 5:00 pm</div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-name">Jamie's Air<br>Conditioning <span>Co</span></div>
+    <div class="foot-line">
+      <div>Concept homepage design prepared for Jamie's Air Conditioning Co</div>
+      <div><a href="tel:+18136858027">(813) 685-8027</a> · <a href="mailto:jamiesairco@gmail.com">jamiesairco@gmail.com</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+<script>
+document.body.classList.add('js');
+window.addEventListener('beforeprint', function(){ document.body.classList.add('pdf-mode'); });
+if (window.gsap && window.ScrollTrigger) {
+  gsap.registerPlugin(ScrollTrigger);
+  var lenis = null;
+  if (typeof Lenis !== 'undefined') {
+    lenis = new Lenis({ duration: 1.15, smoothWheel: true });
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add(function(time){ lenis.raf(time * 1000); });
+    gsap.ticker.lagSmoothing(0);
+  }
+  /* Hero: pinned zoom sequence, headline out, second state in */
+  var heroTl = gsap.timeline({
+    scrollTrigger: { trigger: '#hero', start: 'top top', end: '+=200%', pin: true, scrub: 0.6 }
+  });
+  heroTl.to('#heroBgWord', { scale: 1.35, ease: 'none' }, 0)
+        .to('#heroState1', { y: -70, opacity: 0, ease: 'power1.in' }, 0)
+        .fromTo('#heroState2', { opacity: 0, y: 40 }, { opacity: 1, y: 0, ease: 'power2.out' }, 0.45);
+  /* Why us: pinned crossfade through 3 points */
+  var panels = gsap.utils.toArray('.why-panel');
+  if (panels.length > 1) {
+    var whyTl = gsap.timeline({
+      scrollTrigger: { trigger: '#why', start: 'top top', end: '+=200%', pin: true, scrub: 0.6 }
+    });
+    panels.forEach(function(panel, i){
+      if (i === 0) return;
+      whyTl.to(panels[i - 1], { opacity: 0, y: -30, ease: 'power1.in' }, i)
+           .fromTo(panel, { opacity: 0, y: 40 }, { opacity: 1, y: 0, ease: 'power2.out' }, i + 0.05);
+    });
+  }
+  /* Reveals */
+  gsap.utils.toArray('.reveal').forEach(function(el){
+    gsap.fromTo(el, { opacity: 0, y: 36 }, {
+      opacity: 1, y: 0, duration: 0.9, ease: 'power2.out',
+      scrollTrigger: { trigger: el, start: 'top 88%' }
+    });
+  });
+}
+</script>
+</body>
+</html>

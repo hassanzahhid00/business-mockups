@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cool Kids AC, Heat &amp; Plumbing | AC, Heating &amp; Plumbing in Round Rock, TX</title>
+<script>document.documentElement.classList.add('anim');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F7F5EF; --ink:#0D1420; --accent:#0F76BC; --line:#D9DDE2; --muted:#5A6572;
+    --ink-soft:#131C2B; --paper-dim:#C7D2DE;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Inter',Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;font-size:17px;overflow-x:hidden;}
+  h1,h2,h3,.display{font-family:'Sora',sans-serif;}
+  .serif{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;}
+  a{text-decoration:none;color:inherit;}
+  img{display:block;max-width:100%;}
+  .wrap{max-width:1300px;margin:0 auto;padding:0 32px;}
+  .eyebrow{font-family:'Sora',sans-serif;font-size:11.5px;font-weight:700;letter-spacing:3.5px;text-transform:uppercase;color:var(--accent);}
+  .eyebrow.light{color:#9FD3F5;}
+
+  header{position:fixed;top:0;left:0;right:0;z-index:60;background:rgba(247,245,239,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+  .header-in{max-width:1300px;margin:0 auto;padding:16px 32px;display:flex;align-items:center;justify-content:space-between;gap:16px;}
+  .wordmark{font-family:'Sora',sans-serif;font-weight:800;font-size:18px;letter-spacing:.2px;text-transform:uppercase;}
+  .wordmark span{color:var(--accent);}
+  .header-pill{font-family:'Sora',sans-serif;font-weight:700;font-size:14.5px;background:var(--ink);color:var(--paper);padding:11px 22px;border-radius:999px;transition:background .25s ease;}
+  .header-pill:hover{background:var(--accent);}
+
+  /* HERO */
+  .hero-pin{position:relative;background:var(--ink);}
+  .hero-media{position:relative;height:74vh;overflow:hidden;}
+  .hero-media img{width:100%;height:100%;object-fit:cover;}
+  .hero-shade{position:absolute;inset:0;background:rgba(9,15,26,.45);}
+  .hero-state{position:relative;background:var(--ink);color:#fff;padding:64px 0;}
+  .hero-state .wrap{position:relative;z-index:2;}
+  .hero-state-1 h1{font-size:clamp(46px,6.8vw,96px);line-height:1.0;font-weight:800;letter-spacing:-1.6px;max-width:1020px;margin:24px 0 26px;}
+  .hero-state-1 h1 .serif{font-size:1.06em;letter-spacing:-1px;color:#9FD3F5;}
+  .hero-sub{font-size:20px;line-height:1.55;color:var(--paper-dim);max-width:620px;}
+  .hero-welcome{font-size:clamp(28px,3.6vw,48px);font-family:'Sora',sans-serif;font-weight:700;line-height:1.15;letter-spacing:-.6px;max-width:760px;margin-bottom:34px;}
+  .hero-welcome .serif{color:#9FD3F5;font-size:1.08em;}
+  .pill-row{display:flex;gap:16px;flex-wrap:wrap;}
+  .pill{display:inline-block;font-family:'Sora',sans-serif;font-weight:700;font-size:16px;padding:17px 32px;border-radius:999px;transition:transform .25s ease,background .25s ease;}
+  .pill:active{transform:scale(.97);}
+  .pill-solid{background:var(--accent);color:#fff;}
+  .pill-solid:hover{background:#0B5E95;}
+  .pill-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45);}
+  .pill-ghost:hover{background:rgba(255,255,255,.22);}
+  html.anim .hero-pin{height:100vh;overflow:hidden;}
+  html.anim .hero-media{position:absolute;inset:0;height:100%;}
+  html.anim .hero-state{position:absolute;inset:0;display:flex;align-items:center;padding:0;background:transparent;}
+  html.anim .hero-state-2{opacity:0;}
+
+  /* MARQUEE */
+  .marquee{background:var(--accent);color:#fff;overflow:hidden;padding:20px 0;}
+  .marquee-track{display:flex;width:max-content;animation:tick 30s linear infinite;}
+  .marquee-track span{font-family:'Sora',sans-serif;font-weight:700;font-size:15px;letter-spacing:2.6px;text-transform:uppercase;white-space:nowrap;padding-right:18px;}
+  @keyframes tick{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+  section{padding:120px 0;}
+  .statement{padding:130px 0 40px;}
+  .statement p{font-family:'Sora',sans-serif;font-size:clamp(36px,5.2vw,72px);font-weight:700;line-height:1.12;letter-spacing:-1.2px;max-width:1080px;}
+  .statement p .serif{color:var(--accent);font-size:1.07em;}
+
+  .sec-head{margin-bottom:58px;}
+  .sec-head h2{font-size:clamp(34px,4.4vw,58px);font-weight:800;line-height:1.05;letter-spacing:-.9px;margin-top:16px;}
+  .sec-head h2 .serif{color:var(--accent);font-size:1.06em;}
+
+  .svc-list{border-top:1px solid var(--line);}
+  .svc{display:grid;grid-template-columns:80px 1fr 1.3fr;gap:26px;align-items:baseline;padding:32px 0;border-bottom:1px solid var(--line);}
+  .svc .n{font-family:'Sora',sans-serif;font-weight:700;color:var(--accent);font-size:15px;}
+  .svc h3{font-size:clamp(21px,2.4vw,29px);font-weight:700;line-height:1.15;}
+  .svc p{color:#3D4652;font-size:16.5px;}
+  @media(max-width:820px){.svc{grid-template-columns:48px 1fr;}.svc p{grid-column:2;}}
+
+  /* WHY pinned crossfade */
+  .why-pin{background:var(--ink);color:var(--paper);}
+  .why-head{padding:100px 0 10px;}
+  .why-head h2{font-size:clamp(34px,4.4vw,58px);font-weight:800;line-height:1.05;letter-spacing:-.9px;margin-top:16px;color:#fff;}
+  .why-head h2 .serif{color:#9FD3F5;font-size:1.06em;}
+  .why-stage{position:relative;}
+  .why-slide{padding:44px 0 110px;}
+  .why-slide .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center;}
+  @media(max-width:900px){.why-slide .grid{grid-template-columns:1fr;}}
+  .why-slide img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+  .why-slide .num{font-family:'Sora',sans-serif;font-weight:800;font-size:15px;color:#9FD3F5;letter-spacing:2px;margin-bottom:18px;}
+  .why-slide h3{font-size:clamp(28px,3.4vw,44px);font-weight:800;line-height:1.1;letter-spacing:-.6px;color:#fff;margin-bottom:16px;}
+  .why-slide p{color:var(--paper-dim);font-size:18px;max-width:480px;}
+  html.anim .why-pin{height:100vh;display:flex;flex-direction:column;overflow:hidden;}
+  html.anim .why-head{padding:84px 0 0;}
+  html.anim .why-stage{flex:1;}
+  html.anim .why-slide{position:absolute;inset:0;padding:36px 0 70px;opacity:0;}
+  html.anim .why-slide:first-child{opacity:1;}
+
+  .work-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;}
+  @media(max-width:820px){.work-grid{grid-template-columns:1fr;}}
+  .work-grid figure img{width:100%;aspect-ratio:3/2;object-fit:cover;}
+  .img-caption{margin-top:12px;font-size:12.5px;letter-spacing:1.8px;text-transform:uppercase;color:var(--muted);font-weight:600;}
+
+  .stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:64px 0;}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:34px;}
+  @media(max-width:900px){.stats-grid{grid-template-columns:repeat(2,1fr);}}
+  .stat .big{font-family:'Sora',sans-serif;font-weight:300;font-size:clamp(52px,6vw,84px);line-height:1;letter-spacing:-1.5px;}
+  .stat .big b{font-weight:800;color:var(--accent);}
+  .stat .lbl{margin-top:10px;font-size:12.5px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);font-weight:600;}
+
+  .reviews{background:var(--ink-soft);color:var(--paper);}
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:44px;margin-top:10px;}
+  @media(max-width:900px){.rev-grid{grid-template-columns:1fr;}}
+  .rev .stars{color:var(--accent);font-size:19px;letter-spacing:4px;margin-bottom:18px;}
+  .rev blockquote{font-family:'Sora',sans-serif;font-size:20.5px;font-weight:600;line-height:1.45;letter-spacing:-.2px;}
+  .rev .who{margin-top:18px;font-size:13px;letter-spacing:1.8px;text-transform:uppercase;color:var(--paper-dim);font-weight:600;}
+
+  .cta-band{background:var(--accent);color:#fff;padding:120px 0;}
+  .cta-band h2{font-size:clamp(38px,5.6vw,78px);font-weight:800;line-height:1.02;letter-spacing:-1.2px;max-width:900px;margin-bottom:22px;}
+  .cta-band h2 .serif{font-size:1.06em;}
+  .cta-band p{font-size:19px;max-width:560px;color:#DCEFFB;margin-bottom:38px;}
+  .cta-band .phone{font-family:'Sora',sans-serif;font-size:clamp(32px,5.4vw,68px);font-weight:800;letter-spacing:-1px;border-bottom:3px solid #fff;padding-bottom:4px;}
+  .cta-band .mail{display:block;margin-top:30px;font-size:16px;font-weight:600;color:#DCEFFB;}
+
+  footer{background:var(--ink);color:#93A3B5;padding:84px 0 46px;}
+  .foot-name{font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(34px,6.4vw,88px);line-height:1.0;letter-spacing:-1.6px;color:#fff;text-transform:uppercase;margin-bottom:44px;}
+  .foot-name span{color:var(--accent);}
+  .foot-grid{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;border-top:1px solid #26334A;padding-top:30px;font-size:15.5px;}
+  .foot-grid a{color:#fff;font-weight:600;}
+  .concept{margin-top:44px;font-size:12.5px;letter-spacing:1.6px;text-transform:uppercase;color:#64748C;}
+
+  @media(max-width:640px){section{padding:78px 0;}.wrap{padding:0 22px;}.header-in{padding:14px 22px;}.statement{padding:84px 0 20px;}}
+
+  /* PDF MODE: static, everything visible once, in order */
+  @media print{
+    *{-webkit-print-color-adjust:exact;print-color-adjust:exact;animation:none !important;transition:none !important;}
+    header{position:static !important;}
+    .pin-spacer{height:auto !important;padding:0 !important;margin:0 !important;}
+    .hero-pin{height:auto !important;overflow:visible !important;}
+    .hero-media{position:relative !important;height:52vh !important;}
+    .hero-media img{transform:none !important;}
+    .hero-state{position:relative !important;opacity:1 !important;transform:none !important;padding:52px 0 !important;}
+    .why-pin{height:auto !important;display:block !important;overflow:visible !important;}
+    .why-slide{position:relative !important;opacity:1 !important;transform:none !important;padding:40px 0 !important;}
+    .marquee-track{animation:none !important;transform:none !important;flex-wrap:wrap;width:auto;}
+    [data-reveal]{opacity:1 !important;transform:none !important;}
+  }
+  body.pdf-mode *{animation:none !important;transition:none !important;}
+  body.pdf-mode header{position:static;}
+  body.pdf-mode .pin-spacer{height:auto !important;padding:0 !important;margin:0 !important;}
+  body.pdf-mode .hero-pin{height:auto;overflow:visible;}
+  body.pdf-mode .hero-media{position:relative;height:52vh;}
+  body.pdf-mode .hero-media img{transform:none;}
+  body.pdf-mode .hero-state{position:relative;opacity:1;transform:none;padding:52px 0;}
+  body.pdf-mode .why-pin{height:auto;display:block;overflow:visible;}
+  body.pdf-mode .why-slide{position:relative;opacity:1;transform:none;padding:40px 0;}
+  body.pdf-mode .marquee-track{animation:none;transform:none;flex-wrap:wrap;width:auto;}
+  body.pdf-mode [data-reveal]{opacity:1;transform:none;}
+
+  /* PRINT-ONLY STATIC HERO + WHY: hidden on screen, replace the pinned
+     animated blocks in pdf-mode / print so nothing can overlap */
+  .pdf-hero,.pdf-why{display:none;}
+  .pdf-hero{background:var(--ink);color:#fff;padding:0;}
+  .pdf-hero-img{display:block;width:100%;height:620px;object-fit:cover;}
+  .pdf-hero-body{padding:64px 0 72px;}
+  .pdf-hero h1{font-size:clamp(46px,6.8vw,96px);line-height:1.0;font-weight:800;letter-spacing:-1.6px;max-width:1020px;margin:24px 0 26px;}
+  .pdf-hero h1 .serif{font-size:1.06em;letter-spacing:-1px;color:#9FD3F5;}
+  .pdf-hero .hero-welcome{margin-top:48px;}
+  .pdf-why{background:var(--ink);color:var(--paper);padding:100px 0 110px;}
+  .pdf-why h2{font-size:clamp(34px,4.4vw,58px);font-weight:800;line-height:1.05;letter-spacing:-.9px;margin-top:16px;color:#fff;}
+  .pdf-why h2 .serif{color:#9FD3F5;font-size:1.06em;}
+  .pdf-why-row{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center;padding:48px 0 16px;}
+  @media(max-width:900px){.pdf-why-row{grid-template-columns:1fr;}}
+  .pdf-why-row img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+  .pdf-why-row .num{font-family:'Sora',sans-serif;font-weight:800;font-size:15px;color:#9FD3F5;letter-spacing:2px;margin-bottom:18px;}
+  .pdf-why-row h3{font-size:clamp(28px,3.4vw,44px);font-weight:800;line-height:1.1;letter-spacing:-.6px;color:#fff;margin-bottom:16px;}
+  .pdf-why-row p{color:var(--paper-dim);font-size:18px;max-width:480px;}
+
+  @media print{
+    .hero-pin,.why-pin{display:none !important;}
+    .pdf-hero,.pdf-why{display:block !important;}
+    section,.marquee,footer,.stats{position:static !important;opacity:1 !important;transform:none !important;}
+    [data-reveal]{opacity:1 !important;transform:none !important;}
+    .statement{background:var(--paper) !important;color:var(--ink) !important;}
+    .statement p{color:var(--ink) !important;}
+  }
+  body.pdf-mode .hero-pin,body.pdf-mode .why-pin{display:none !important;}
+  body.pdf-mode .pdf-hero,body.pdf-mode .pdf-why{display:block !important;}
+  body.pdf-mode section,body.pdf-mode .marquee,body.pdf-mode footer,body.pdf-mode .stats{position:static !important;opacity:1 !important;transform:none !important;}
+  body.pdf-mode [data-reveal]{opacity:1 !important;transform:none !important;}
+  body.pdf-mode .statement{background:var(--paper);color:var(--ink);}
+  body.pdf-mode .statement p{color:var(--ink);}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <div class="wordmark">Cool Kids <span>AC, Heat &amp; Plumbing</span></div>
+    <a class="header-pill" href="tel:+15125915488">Call (512) 591-5488</a>
+  </div>
+</header>
+
+<section class="pdf-hero" aria-hidden="true">
+  <img class="pdf-hero-img" src="https://coolkidsac.com/wp-content/uploads/2023/09/Commercial-HVAC-2.jpg" alt="Cool Kids technician at work on an HVAC system">
+  <div class="pdf-hero-body">
+    <div class="wrap">
+      <div class="eyebrow light">AC, Heating &amp; Plumbing · Round Rock &amp; Georgetown, TX</div>
+      <h1>Same-day comfort, treated like <span class="serif">family.</span></h1>
+      <p class="hero-sub">Cool Kids AC, Heat &amp; Plumbing repairs, replaces and maintains the systems your home runs on, and treats you like family while we do it.</p>
+      <p class="hero-welcome">AC out, heater down, or a leak that will not wait? <span class="serif">We are already nearby.</span></p>
+      <div class="pill-row">
+        <a class="pill pill-solid" href="tel:+15125915488">Call (512) 591-5488</a>
+        <a class="pill pill-ghost" href="#contact">Free Estimate</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hero-pin">
+  <div class="hero-media">
+    <img class="hero-img" src="https://coolkidsac.com/wp-content/uploads/2023/09/Commercial-HVAC-2.jpg" alt="Cool Kids technician at work on an HVAC system">
+    <div class="hero-shade"></div>
+  </div>
+  <div class="hero-state hero-state-1">
+    <div class="wrap">
+      <div class="eyebrow light">AC, Heating &amp; Plumbing · Round Rock &amp; Georgetown, TX</div>
+      <h1>Same-day comfort, treated like <span class="serif">family.</span></h1>
+      <p class="hero-sub">Cool Kids AC, Heat &amp; Plumbing repairs, replaces and maintains the systems your home runs on, and treats you like family while we do it.</p>
+    </div>
+  </div>
+  <div class="hero-state hero-state-2">
+    <div class="wrap">
+      <p class="hero-welcome">AC out, heater down, or a leak that will not wait? <span class="serif">We are already nearby.</span></p>
+      <div class="pill-row">
+        <a class="pill pill-solid" href="tel:+15125915488">Call (512) 591-5488</a>
+        <a class="pill pill-ghost" href="#contact">Free Estimate</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>AC Repair • Heating • System Replacement • Maintenance Plans • Water Heaters • Plumbing • Round Rock • Georgetown •&nbsp;</span>
+    <span>AC Repair • Heating • System Replacement • Maintenance Plans • Water Heaters • Plumbing • Round Rock • Georgetown •&nbsp;</span>
+  </div>
+</div>
+
+<section class="statement">
+  <div class="wrap">
+    <p data-reveal>Family owned, licensed, and built on one rule: treat every customer like <span class="serif">family.</span></p>
+  </div>
+</section>
+
+<section style="padding-top:60px;">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <div class="eyebrow">What we do</div>
+      <h2>Every system in the house, <span class="serif">covered.</span></h2>
+    </div>
+    <div class="svc-list" data-reveal>
+      <div class="svc"><div class="n">01</div><h3>AC Repair &amp; Service Calls</h3><p>System not cooling, or not running like it should? Trained professionals, available days, nights and weekends.</p></div>
+      <div class="svc"><div class="n">02</div><h3>Heating Service</h3><p>Furnace and heater repair and care, so the rare freezing Texas days never catch your home out.</p></div>
+      <div class="svc"><div class="n">03</div><h3>System Replacement</h3><p>Same-to-next-day installations whenever possible, easy financing, and great warranties with extended cover available.</p></div>
+      <div class="svc"><div class="n">04</div><h3>Maintenance Plans</h3><p>Bi-annual inspections, one in spring and one in fall, with contracts starting as low as $28 a month.</p></div>
+      <div class="svc"><div class="n">05</div><h3>Water Heaters</h3><p>Tank and tankless water heater installation, evaluation and repair, led by our Master Plumber.</p></div>
+      <div class="svc"><div class="n">06</div><h3>Plumbing &amp; Drain Cleaning</h3><p>Clogs, camera inspections, sewer lines, leak detection, slab leaks and hydro-jet cleaning, residential and commercial.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="pdf-why" aria-hidden="true">
+  <div class="wrap">
+    <div class="eyebrow light">Why Cool Kids</div>
+    <h2>Why Round Rock calls <span class="serif">us.</span></h2>
+    <div class="pdf-why-row">
+      <img src="https://coolkidsac.com/wp-content/uploads/2022/03/We-Treat-You-Like-Family-01-1-3.png" alt="Cool Kids, family owned and operated">
+      <div>
+        <div class="num">01 / 03</div>
+        <h3>Family owned, family treated</h3>
+        <p>We are family owned and operated, and it is not just a slogan. Treating you like family is the backbone of who we are, on every call.</p>
+      </div>
+    </div>
+    <div class="pdf-why-row">
+      <img src="https://coolkidsac.com/wp-content/uploads/2022/02/image-43-1-1.png" alt="Cool Kids service work at a customer home">
+      <div>
+        <div class="num">02 / 03</div>
+        <h3>Fast, day or night</h3>
+        <p>Service calls run days, nights and weekends, with same-to-next-day installations whenever possible, so a breakdown never runs your week.</p>
+      </div>
+    </div>
+    <div class="pdf-why-row">
+      <img src="https://coolkidsac.com/wp-content/uploads/2023/11/Plumbing-1-scaled.jpg" alt="Cool Kids plumber at work">
+      <div>
+        <div class="num">03 / 03</div>
+        <h3>A Master Plumber on the team</h3>
+        <p>Our plumbing department is led by a Master Plumber and fully licensed and insured, License TACLB29065E, so your home is safe in our hands.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why-pin">
+  <div class="why-head">
+    <div class="wrap">
+      <div class="eyebrow light">Why Cool Kids</div>
+      <h2>Why Round Rock calls <span class="serif">us.</span></h2>
+    </div>
+  </div>
+  <div class="why-stage">
+    <article class="why-slide">
+      <div class="wrap grid">
+        <img src="https://coolkidsac.com/wp-content/uploads/2022/03/We-Treat-You-Like-Family-01-1-3.png" alt="Cool Kids, family owned and operated">
+        <div>
+          <div class="num">01 / 03</div>
+          <h3>Family owned, family treated</h3>
+          <p>We are family owned and operated, and it is not just a slogan. Treating you like family is the backbone of who we are, on every call.</p>
+        </div>
+      </div>
+    </article>
+    <article class="why-slide">
+      <div class="wrap grid">
+        <img src="https://coolkidsac.com/wp-content/uploads/2022/02/image-43-1-1.png" alt="Cool Kids service work at a customer home">
+        <div>
+          <div class="num">02 / 03</div>
+          <h3>Fast, day or night</h3>
+          <p>Service calls run days, nights and weekends, with same-to-next-day installations whenever possible, so a breakdown never runs your week.</p>
+        </div>
+      </div>
+    </article>
+    <article class="why-slide">
+      <div class="wrap grid">
+        <img src="https://coolkidsac.com/wp-content/uploads/2023/11/Plumbing-1-scaled.jpg" alt="Cool Kids plumber at work">
+        <div>
+          <div class="num">03 / 03</div>
+          <h3>A Master Plumber on the team</h3>
+          <p>Our plumbing department is led by a Master Plumber and fully licensed and insured, License TACLB29065E, so your home is safe in our hands.</p>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <div class="eyebrow">Recent work</div>
+      <h2>On the tools, around <span class="serif">town.</span></h2>
+    </div>
+    <div class="work-grid">
+      <figure data-reveal>
+        <img src="https://coolkidsac.com/wp-content/uploads/2023/09/Commercial-HVAC-2.jpg" alt="Commercial HVAC work by Cool Kids">
+        <figcaption class="img-caption">Commercial HVAC · Austin area</figcaption>
+      </figure>
+      <figure data-reveal>
+        <img src="https://coolkidsac.com/wp-content/uploads/2023/11/Plumbing-2-scaled.jpg" alt="Plumbing installation by Cool Kids">
+        <figcaption class="img-caption">Plumbing installation · Round Rock</figcaption>
+      </figure>
+      <figure data-reveal>
+        <img src="https://coolkidsac.com/wp-content/uploads/2023/11/Plumbing-1-scaled.jpg" alt="Plumbing repair by Cool Kids">
+        <figcaption class="img-caption">Plumbing repair · Georgetown</figcaption>
+      </figure>
+      <figure data-reveal>
+        <img src="https://coolkidsac.com/wp-content/uploads/2022/02/image-43-1-1.png" alt="Cool Kids looking after a customer home">
+        <figcaption class="img-caption">Home service · Greater Austin</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="stats" data-reveal>
+    <div class="stats-grid">
+      <div class="stat"><div class="big">5.0<b>★</b></div><div class="lbl">Google rating</div></div>
+      <div class="stat"><div class="big">156</div><div class="lbl">Google reviews</div></div>
+      <div class="stat"><div class="big">2</div><div class="lbl">Locations, Round Rock &amp; Georgetown</div></div>
+      <div class="stat"><div class="big">$28</div><div class="lbl">Maintenance plans from, per month</div></div>
+    </div>
+  </div>
+</div>
+
+<section class="reviews">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <div class="eyebrow light">Customer reviews</div>
+      <h2 style="color:#fff;">What the neighbours <span class="serif" style="color:#9FD3F5;">say.</span></h2>
+    </div>
+    <div class="rev-grid">
+      <div class="rev" data-reveal>
+        <div class="stars">★★★★★</div>
+        <blockquote>"The best, most reliable company ever! They are always fast and very efficient."</blockquote>
+        <div class="who">Taylor Bachus · Google review</div>
+      </div>
+      <div class="rev" data-reveal>
+        <div class="stars">★★★★★</div>
+        <blockquote>"Fair pricing, prompt service and quality work!"</blockquote>
+        <div class="who">Jasen Scheler · Google review</div>
+      </div>
+      <div class="rev" data-reveal>
+        <div class="stars">★★★★★</div>
+        <blockquote>"Very impressed with the communication of Cool Kids, the efficiency, and the cost. Would recommend to anyone doing an HVAC replacement."</blockquote>
+        <div class="who">Lauren Jepson · Google review</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band" id="contact">
+  <div class="wrap">
+    <h2 data-reveal>Comfort problems do not keep office <span class="serif">hours.</span></h2>
+    <p data-reveal>Call or text us, day, night or weekend. Se habla español.</p>
+    <a class="phone" href="tel:+15125915488" data-reveal>(512) 591-5488</a>
+    <a class="mail" href="mailto:Info@coolkidsac.com" data-reveal>Info@coolkidsac.com · 907 Fieldstone Place, Round Rock, TX 78664</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-name">Cool Kids <span>AC, Heat &amp; Plumbing</span></div>
+    <div class="foot-grid">
+      <div>AC, heating and plumbing in Round Rock, Georgetown and the greater Austin area.<br>Licensed TACLB29065E · Family owned and operated</div>
+      <div>Call <a href="tel:+15125915488">(512) 591-5488</a><br><a href="mailto:Info@coolkidsac.com">Info@coolkidsac.com</a></div>
+    </div>
+    <div class="concept">Concept homepage design prepared for Cool Kids AC, Heat &amp; Plumbing</div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+<script>
+  if (!window.gsap) { document.documentElement.classList.remove('anim'); }
+  if (window.gsap && window.ScrollTrigger) {
+    gsap.registerPlugin(ScrollTrigger);
+    if (window.Lenis) {
+      const lenis = new Lenis({ duration: 1.15, smoothWheel: true });
+      lenis.on('scroll', ScrollTrigger.update);
+      gsap.ticker.add((time) => { lenis.raf(time * 1000); });
+      gsap.ticker.lagSmoothing(0);
+    }
+    gsap.timeline({
+      scrollTrigger: { trigger: '.hero-pin', start: 'top top', end: '+=200%', scrub: true, pin: true, anticipatePin: 1 }
+    })
+    .to('.hero-media img', { scale: 1.28, ease: 'none' }, 0)
+    .to('.hero-state-1', { opacity: 0, y: -70, ease: 'power1.in' }, 0)
+    .fromTo('.hero-state-2', { opacity: 0, y: 50 }, { opacity: 1, y: 0, ease: 'power1.out' }, 0.45);
+
+    const slides = gsap.utils.toArray('.why-slide');
+    const whyTl = gsap.timeline({
+      scrollTrigger: { trigger: '.why-pin', start: 'top top', end: '+=200%', scrub: true, pin: true, anticipatePin: 1 }
+    });
+    slides.forEach((slide, i) => {
+      if (i === 0) { whyTl.to(slide, { opacity: 1, duration: 0.6 }, 0); return; }
+      whyTl.to(slides[i - 1], { opacity: 0, duration: 0.4 }, i);
+      whyTl.fromTo(slide, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.5 }, i);
+    });
+    whyTl.to({}, { duration: 0.6 });
+
+    gsap.utils.toArray('[data-reveal]').forEach((el) => {
+      gsap.fromTo(el, { opacity: 0, y: 34 }, {
+        opacity: 1, y: 0, duration: 0.9, ease: 'power2.out',
+        scrollTrigger: { trigger: el, start: 'top 88%' }
+      });
+    });
+  }
+</script>
+</body>
+</html>

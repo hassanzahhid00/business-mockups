@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Miller &amp; Sons Electric | Mesa, AZ Electrician</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800;900&family=Playfair+Display:ital,wght@1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F7F2E9;
+  --ink:#16130E;
+  --ink2:#221C14;
+  --accent:#E4572E;
+  --accent-soft:#FBE9E1;
+  --line:rgba(22,19,14,.16);
+  --line-light:rgba(247,242,233,.18);
+  --muted:#6E6355;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:auto;}
+body{background:var(--paper);color:var(--ink);font-family:'Inter',sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;}
+img{display:block;max-width:100%;}
+a{color:inherit;text-decoration:none;}
+.wrap{max-width:1300px;margin:0 auto;padding:0 32px;}
+.eyebrow{font-size:11.5px;letter-spacing:2.6px;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:22px;}
+section{padding:120px 0;}
+.sec-head{margin-bottom:60px;}
+.sec-head h2{font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(38px,4.6vw,64px);line-height:1.0;letter-spacing:-1.2px;text-transform:uppercase;}
+.sec-head h2 em{font-family:'Playfair Display',serif;font-style:italic;font-weight:600;text-transform:none;letter-spacing:0;color:var(--accent);}
+
+/* header */
+.site-header{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;justify-content:space-between;align-items:center;padding:20px 32px;background:rgba(247,242,233,.92);border-bottom:1px solid var(--line);}
+.brand{font-family:'Archivo',sans-serif;font-weight:900;font-size:19px;letter-spacing:-.4px;text-transform:uppercase;}
+.brand span{color:var(--accent);}
+.head-actions{display:flex;align-items:center;gap:22px;}
+.head-phone{font-weight:600;font-size:15.5px;}
+.pill{display:inline-block;background:var(--accent);color:#fff;font-family:'Archivo',sans-serif;font-weight:700;font-size:15px;padding:13px 28px;border-radius:999px;transition:background .25s ease,transform .25s ease;}
+.pill:hover{background:var(--ink);}
+.pill:active{transform:scale(.97);}
+.pill.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.85);}
+.pill.ghost:hover{background:rgba(255,255,255,.14);}
+
+/* hero */
+.hero{position:relative;min-height:100vh;color:#fff;overflow:hidden;display:flex;flex-direction:column;justify-content:center;padding:150px 0 90px;background:var(--ink);}
+.hero-media{position:absolute;inset:0;}
+.hero-media img{width:100%;height:100%;object-fit:cover;}
+.hero-shade{position:absolute;inset:0;background:rgba(16,12,7,.55);}
+.hero-inner{position:relative;z-index:2;width:100%;}
+.hero .eyebrow{color:#FFB59D;}
+.hero h1{font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(50px,8vw,118px);line-height:.96;letter-spacing:-2.5px;text-transform:uppercase;max-width:1080px;}
+.hero h1 em{font-family:'Playfair Display',serif;font-style:italic;font-weight:600;text-transform:none;letter-spacing:0;color:#FFB59D;}
+.hero-sub{margin-top:30px;font-size:19px;max-width:580px;color:rgba(255,255,255,.86);}
+.hero-state-2{margin-top:56px;}
+.js .hero-state-2{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);opacity:0;margin-top:0;padding:0 32px;}
+.hero-state-2 .welcome{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(28px,3.6vw,48px);line-height:1.15;letter-spacing:-.8px;max-width:840px;}
+.hero-state-2 .welcome em{font-family:'Playfair Display',serif;font-style:italic;font-weight:600;color:#FFB59D;}
+.hero-cta{display:flex;gap:16px;flex-wrap:wrap;margin-top:36px;}
+.hero-badges{display:flex;gap:34px;flex-wrap:wrap;margin-top:64px;padding-top:24px;border-top:1px solid rgba(255,255,255,.3);font-size:13px;letter-spacing:1.8px;text-transform:uppercase;color:rgba(255,255,255,.8);font-weight:600;}
+.hero-badges b{color:#fff;}
+
+/* marquee */
+.marquee{background:var(--accent);color:#fff;overflow:hidden;padding:20px 0;}
+.marquee-track{display:flex;width:max-content;animation:mq 26s linear infinite;}
+.marquee-track span{font-family:'Archivo',sans-serif;font-weight:800;font-size:19px;letter-spacing:1.6px;text-transform:uppercase;white-space:nowrap;padding-right:18px;}
+@keyframes mq{to{transform:translateX(-50%);}}
+
+/* statement */
+.statement{background:var(--paper);}
+.statement p{font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(40px,6vw,88px);line-height:1.02;letter-spacing:-2px;text-transform:uppercase;max-width:1150px;}
+.statement p em{font-family:'Playfair Display',serif;font-style:italic;font-weight:600;text-transform:none;letter-spacing:0;color:var(--accent);}
+.statement .sub{margin-top:34px;font-size:19px;color:var(--muted);max-width:640px;}
+
+/* services */
+.services{background:var(--paper);padding-top:30px;}
+.svc-row{display:flex;align-items:baseline;gap:34px;padding:34px 0;border-top:1px solid var(--line);}
+.svc-row:last-child{border-bottom:1px solid var(--line);}
+.svc-num{font-family:'Archivo',sans-serif;font-weight:900;font-size:15px;color:var(--accent);letter-spacing:2px;min-width:52px;}
+.svc-name{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(24px,3vw,38px);letter-spacing:-.6px;text-transform:uppercase;min-width:42%;}
+.svc-line{color:var(--muted);font-size:16.5px;max-width:520px;}
+
+/* why us */
+.why{background:var(--ink);color:var(--paper);}
+.why .eyebrow{color:#FFB59D;}
+.why-stage{position:relative;}
+.js .why-stage{height:82vh;min-height:560px;}
+.why-panel{padding:44px 0;}
+.js .why-panel{position:absolute;inset:0;display:flex;align-items:center;padding:0;opacity:0;}
+.js .why-panel:first-child{opacity:1;}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;width:100%;}
+.why-photo{overflow:hidden;}
+.why-photo img{width:100%;height:420px;object-fit:cover;}
+.why-panel h3{font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(30px,3.6vw,50px);line-height:1.03;letter-spacing:-1px;text-transform:uppercase;margin-bottom:18px;}
+.why-panel h3 em{font-family:'Playfair Display',serif;font-style:italic;font-weight:600;text-transform:none;letter-spacing:0;color:#FFB59D;}
+.why-panel p{color:rgba(247,242,233,.82);font-size:18px;max-width:480px;}
+.why-num{font-family:'Archivo',sans-serif;font-weight:900;font-size:15px;color:var(--accent);letter-spacing:2.4px;margin-bottom:18px;}
+
+/* work */
+.work{background:var(--paper);}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;}
+.work-cell .ph{overflow:hidden;}
+.work-cell img{width:100%;height:340px;object-fit:cover;transition:transform .6s ease;}
+.work-cell:hover img{transform:scale(1.04);}
+.work-cell figcaption{margin-top:14px;font-size:13px;letter-spacing:1.8px;text-transform:uppercase;color:var(--muted);font-weight:600;}
+.work-cell figcaption b{color:var(--ink);}
+
+/* stats */
+.stats{background:var(--paper);padding:0;}
+.stats-in{border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr);}
+.stat{padding:52px 30px;border-left:1px solid var(--line);}
+.stat:first-child{border-left:none;}
+.stat .num{font-family:'Archivo',sans-serif;font-weight:300;font-size:clamp(48px,5.6vw,84px);line-height:1;letter-spacing:-2px;}
+.stat .num b{font-weight:900;color:var(--accent);}
+.stat .lbl{margin-top:12px;font-size:12.5px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);font-weight:600;}
+
+/* reviews band */
+.reviews{background:var(--accent-soft);}
+.reviews .big{font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(34px,4.6vw,64px);line-height:1.03;letter-spacing:-1.4px;text-transform:uppercase;max-width:980px;}
+.reviews .big em{font-family:'Playfair Display',serif;font-style:italic;font-weight:600;text-transform:none;letter-spacing:0;color:var(--accent);}
+.reviews p{margin-top:26px;font-size:18px;color:#5F463A;max-width:640px;}
+
+/* cta */
+.cta{background:var(--ink);color:var(--paper);}
+.cta .eyebrow{color:#FFB59D;}
+.cta h2{font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(36px,4.6vw,64px);text-transform:uppercase;letter-spacing:-1.2px;line-height:1.0;}
+.cta h2 em{font-family:'Playfair Display',serif;font-style:italic;font-weight:600;text-transform:none;letter-spacing:0;color:#FFB59D;}
+.cta .phone{display:block;font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(44px,7.4vw,110px);letter-spacing:-2.5px;line-height:1;margin:36px 0 10px;color:#fff;}
+.cta .mail{font-size:20px;color:#FFB59D;font-weight:600;}
+.cta .addr{margin-top:30px;font-size:14px;letter-spacing:1.8px;text-transform:uppercase;color:rgba(247,242,233,.65);font-weight:600;}
+
+/* footer */
+footer{background:var(--ink);color:var(--paper);border-top:1px solid var(--line-light);padding:70px 0 46px;}
+.foot-name{font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(42px,8vw,118px);line-height:.94;letter-spacing:-3px;text-transform:uppercase;}
+.foot-name span{color:var(--accent);}
+.foot-line{margin-top:36px;padding-top:26px;border-top:1px solid var(--line-light);display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:14.5px;color:rgba(247,242,233,.72);}
+.foot-line a{color:#fff;font-weight:600;}
+
+@media(max-width:860px){
+  section{padding:84px 0;}
+  .svc-row{flex-direction:column;gap:8px;}
+  .svc-name{min-width:0;}
+  .why-grid{grid-template-columns:1fr;gap:28px;}
+  .why-photo img{height:260px;}
+  .work-grid{grid-template-columns:1fr;}
+  .stats-in{grid-template-columns:1fr 1fr;}
+  .stat{border-left:none;border-top:1px solid var(--line);}
+  .head-phone{display:none;}
+}
+
+/* PDF mode: pinned sections static, everything visible, in order */
+@media print{
+  *{animation:none !important;transition:none !important;}
+  .pin-spacer{height:auto !important;padding:0 !important;margin:0 !important;}
+  .site-header{position:static !important;}
+  .hero{min-height:0 !important;height:auto !important;padding:70px 0;}
+  .hero-media img{transform:none !important;}
+  .hero-state-2{position:static !important;transform:none !important;opacity:1 !important;margin-top:48px;padding:0;}
+  .why-stage{height:auto !important;min-height:0 !important;}
+  .why-panel{position:static !important;opacity:1 !important;transform:none !important;padding:40px 0;}
+  [data-reveal],.reveal{opacity:1 !important;transform:none !important;}
+  .marquee-track{transform:none !important;}
+  .work-cell img{transform:none !important;}
+}
+body.pdf-mode *{animation:none !important;transition:none !important;}
+body.pdf-mode .pin-spacer{height:auto !important;padding:0 !important;margin:0 !important;}
+body.pdf-mode .site-header{position:static !important;}
+body.pdf-mode .hero{min-height:0 !important;height:auto !important;padding:70px 0;}
+body.pdf-mode .hero-media img{transform:none !important;}
+body.pdf-mode .hero-state-2{position:static !important;transform:none !important;opacity:1 !important;margin-top:48px;padding:0;}
+body.pdf-mode .why-stage{height:auto !important;min-height:0 !important;}
+body.pdf-mode .why-panel{position:static !important;opacity:1 !important;transform:none !important;padding:40px 0;}
+body.pdf-mode [data-reveal],body.pdf-mode .reveal{opacity:1 !important;transform:none !important;}
+body.pdf-mode .marquee-track{transform:none !important;}
+body.pdf-mode .work-cell img{transform:none !important;}
+
+/* Print-only static hero and why blocks: hidden on screen, shown in pdf mode
+   while the animated hero and pinned why sections are hidden entirely. */
+.pdf-hero,.pdf-why{display:none;}
+.pdf-hero{background:var(--ink);color:#fff;padding:0;}
+.pdf-hero-img{display:block;width:100%;height:620px;object-fit:cover;}
+.pdf-hero-body{padding:80px 0 92px;}
+.pdf-hero .eyebrow{color:#FFB59D;}
+.pdf-hero h1{font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(46px,6.6vw,96px);line-height:.98;letter-spacing:-2.2px;text-transform:uppercase;max-width:1040px;}
+.pdf-hero h1 em{font-family:'Playfair Display',serif;font-style:italic;font-weight:600;text-transform:none;letter-spacing:0;color:#FFB59D;}
+.pdf-hero .welcome{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(26px,3.2vw,42px);line-height:1.15;letter-spacing:-.8px;max-width:840px;margin-top:54px;}
+.pdf-hero .welcome em{font-family:'Playfair Display',serif;font-style:italic;font-weight:600;color:#FFB59D;}
+.pdf-why{background:var(--ink);color:var(--paper);padding:110px 0;}
+.pdf-why .eyebrow{color:#FFB59D;}
+.pdf-why-panel{padding:44px 0;border-top:1px solid var(--line-light);}
+.pdf-why-panel:first-of-type{border-top:none;padding-top:6px;}
+.pdf-why-panel h3{font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(30px,3.6vw,50px);line-height:1.03;letter-spacing:-1px;text-transform:uppercase;margin-bottom:18px;}
+.pdf-why-panel h3 em{font-family:'Playfair Display',serif;font-style:italic;font-weight:600;text-transform:none;letter-spacing:0;color:#FFB59D;}
+.pdf-why-panel p{color:rgba(247,242,233,.82);font-size:18px;max-width:480px;}
+/* Print-only plain statement paragraph: the live .sub inherits the big
+   .statement p treatment (Archivo 900, uppercase, -2px tracking), which
+   collapses its word spaces in print. This plain copy replaces it in pdf mode. */
+.statement .pdf-statement-p{display:none;margin-top:34px;font-family:'Inter',sans-serif;font-weight:400;font-size:19px;line-height:1.6;letter-spacing:0;text-transform:none;color:var(--muted);max-width:640px;}
+@media print{
+  .hero,.why{display:none !important;}
+  .pdf-hero,.pdf-why{display:block !important;}
+  .statement .sub{display:none !important;}
+  .statement .pdf-statement-p{display:block !important;}
+  section,footer{position:static !important;opacity:1 !important;transform:none !important;}
+}
+body.pdf-mode .hero,body.pdf-mode .why{display:none !important;}
+body.pdf-mode .pdf-hero,body.pdf-mode .pdf-why{display:block !important;}
+body.pdf-mode .statement .sub{display:none !important;}
+body.pdf-mode .statement .pdf-statement-p{display:block !important;}
+body.pdf-mode section,body.pdf-mode footer{position:static !important;opacity:1 !important;transform:none !important;}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="brand">Miller <span>&amp; Sons</span> Electric</div>
+  <div class="head-actions">
+    <a class="head-phone" href="tel:+16027738048">(602) 773-8048</a>
+    <a class="pill" href="tel:+16027738048">Free Estimate</a>
+  </div>
+</header>
+
+<!-- PRINT-ONLY HERO (pdf mode only, replaces the pinned hero) -->
+<section class="pdf-hero" aria-hidden="true">
+  <img class="pdf-hero-img" src="https://www.millerandsonselectric.com/assets/home-fleet-134727.jpg" alt="">
+  <div class="pdf-hero-body">
+    <div class="wrap">
+      <div class="eyebrow">Family owned electrical contractor · Mesa, AZ</div>
+      <h1>A family you can <em>count on.</em></h1>
+      <p class="hero-sub">Repairs, panel upgrades, EV charging and lighting for homes and businesses in Mesa, Gilbert and Queen Creek, from a family owned crew that puts its name on every job.</p>
+      <p class="welcome">Welcome to Miller &amp; Sons Electric. Tell us about your project, and <em>we will take it from there.</em></p>
+      <div class="hero-cta">
+        <a class="pill" href="tel:+16027738048">Call (602) 773-8048</a>
+        <a class="pill ghost" href="mailto:millerandsonselectric@gmail.com">Free Estimate</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-media"><img id="heroImg" src="https://www.millerandsonselectric.com/assets/home-fleet-134727.jpg" alt="Miller &amp; Sons Electric crew beside the branded service vehicles and trailer"></div>
+  <div class="hero-shade"></div>
+  <div class="wrap hero-inner">
+    <div class="hero-state hero-state-1" id="heroState1">
+      <div class="eyebrow">Family owned electrical contractor · Mesa, AZ</div>
+      <h1>A family you can <em>count on.</em></h1>
+      <p class="hero-sub">Repairs, panel upgrades, EV charging and lighting for homes and businesses in Mesa, Gilbert and Queen Creek, from a family owned crew that puts its name on every job.</p>
+      <div class="hero-badges">
+        <div><b>5.0</b> Stars on Google</div>
+        <div><b>113</b> Google reviews</div>
+        <div><b>Licensed</b> ROC #355720</div>
+      </div>
+    </div>
+    <div class="hero-state hero-state-2" id="heroState2">
+      <p class="welcome">Welcome to Miller &amp; Sons Electric. Tell us about your project, and <em>we will take it from there.</em></p>
+      <div class="hero-cta">
+        <a class="pill" href="tel:+16027738048">Call (602) 773-8048</a>
+        <a class="pill ghost" href="mailto:millerandsonselectric@gmail.com">Free Estimate</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Panel Upgrades · Mesa · EV Chargers · Gilbert · Troubleshooting · Queen Creek · Lighting · Safety Inspections · Free Estimates ·&nbsp;</span>
+    <span>Panel Upgrades · Mesa · EV Chargers · Gilbert · Troubleshooting · Queen Creek · Lighting · Safety Inspections · Free Estimates ·&nbsp;</span>
+  </div>
+</div>
+
+<!-- STATEMENT -->
+<section class="statement">
+  <div class="wrap">
+    <p class="reveal">Your electrical work. Our family's <em>name</em> on it.</p>
+    <p class="sub reveal">Miller &amp; Sons Electric is a family owned electrical contractor based in Mesa, Arizona. We review the work with you, explain the proposed scope, and answer every question before anything proceeds.</p>
+    <p class="pdf-statement-p" aria-hidden="true">Miller &amp; Sons Electric is a family owned electrical contractor based in Mesa, Arizona. We review the work with you, explain the proposed scope, and answer every question before anything proceeds.</p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Repair &amp; installation</div>
+      <h2>Repairs and planned <em>installations.</em></h2>
+    </div>
+    <div class="svc-row reveal"><div class="svc-num">01</div><div class="svc-name">Panel Upgrades</div><p class="svc-line">Panel replacements, service upgrades and capacity assessments for existing properties and planned additions.</p></div>
+    <div class="svc-row reveal"><div class="svc-num">02</div><div class="svc-name">EV Charger Installation</div><p class="svc-line">Level 2 charging circuits, Tesla Wall Connectors and home EV charger installations, done right the first time.</p></div>
+    <div class="svc-row reveal"><div class="svc-num">03</div><div class="svc-name">Troubleshooting &amp; Repairs</div><p class="svc-line">Electrical diagnostics and repairs for dead outlets, failing lights and recurring breaker trips.</p></div>
+    <div class="svc-row reveal"><div class="svc-num">04</div><div class="svc-name">Residential Electrical</div><p class="svc-line">Repairs, fixture installations, dedicated circuits and wiring for home improvements of every size.</p></div>
+    <div class="svc-row reveal"><div class="svc-num">05</div><div class="svc-name">Commercial Electrical</div><p class="svc-line">Circuits, lighting, troubleshooting and electrical improvements for restaurants, offices and businesses.</p></div>
+    <div class="svc-row reveal"><div class="svc-num">06</div><div class="svc-name">Safety Inspections</div><p class="svc-line">Full electrical system assessments with written findings and recommendations for the agreed inspection scope.</p></div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="eyebrow">How we approach your work</div>
+    <div class="why-stage" id="whyStage">
+      <div class="why-panel">
+        <div class="why-grid">
+          <div>
+            <div class="why-num">Point 01</div>
+            <h3>Written estimates, <em>before work begins.</em></h3>
+            <p>For quoted installation work, we outline the whole project in a written estimate before a single tool comes out. You approve the scope and the price first.</p>
+          </div>
+          <div class="why-photo"><img src="https://www.millerandsonselectric.com/assets/home-team-140229.jpg" alt="Miller &amp; Sons Electric team gathered in front of a branded service van"></div>
+        </div>
+      </div>
+      <div class="why-panel">
+        <div class="why-grid">
+          <div>
+            <div class="why-num">Point 02</div>
+            <h3>Assessment before <em>upgrades.</em></h3>
+            <p>We assess the existing system and explain your repair and upgrade options in plain language, so every decision is an informed one, never a rushed one.</p>
+          </div>
+          <div class="why-photo"><img src="https://www.millerandsonselectric.com/assets/team-candid-140421.jpg" alt="Miller &amp; Sons Electric team posing casually around a branded service van"></div>
+        </div>
+      </div>
+      <div class="why-panel">
+        <div class="why-grid">
+          <div>
+            <div class="why-num">Point 03</div>
+            <h3>Licensed, bonded, <em>family owned.</em></h3>
+            <p>Arizona ROC #355720, an A+ BBB rating, and a family name on the vans. Speak directly with our team about your property, the proposed work and scheduling.</p>
+          </div>
+          <div class="why-photo"><img src="https://www.millerandsonselectric.com/assets/home-fleet-134727.jpg" alt="Miller &amp; Sons Electric crew beside the branded service vehicles and trailer"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRINT-ONLY WHY US (pdf mode only, replaces the pinned crossfade) -->
+<section class="pdf-why" aria-hidden="true">
+  <div class="wrap">
+    <div class="eyebrow">How we approach your work</div>
+    <div class="pdf-why-panel">
+      <div class="why-grid">
+        <div>
+          <div class="why-num">Point 01</div>
+          <h3>Written estimates, <em>before work begins.</em></h3>
+          <p>For quoted installation work, we outline the whole project in a written estimate before a single tool comes out. You approve the scope and the price first.</p>
+        </div>
+        <div class="why-photo"><img src="https://www.millerandsonselectric.com/assets/home-team-140229.jpg" alt=""></div>
+      </div>
+    </div>
+    <div class="pdf-why-panel">
+      <div class="why-grid">
+        <div>
+          <div class="why-num">Point 02</div>
+          <h3>Assessment before <em>upgrades.</em></h3>
+          <p>We assess the existing system and explain your repair and upgrade options in plain language, so every decision is an informed one, never a rushed one.</p>
+        </div>
+        <div class="why-photo"><img src="https://www.millerandsonselectric.com/assets/team-candid-140421.jpg" alt=""></div>
+      </div>
+    </div>
+    <div class="pdf-why-panel">
+      <div class="why-grid">
+        <div>
+          <div class="why-num">Point 03</div>
+          <h3>Licensed, bonded, <em>family owned.</em></h3>
+          <p>Arizona ROC #355720, an A+ BBB rating, and a family name on the vans. Speak directly with our team about your property, the proposed work and scheduling.</p>
+        </div>
+        <div class="why-photo"><img src="https://www.millerandsonselectric.com/assets/home-fleet-134727.jpg" alt=""></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="work">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Miller &amp; Sons, on the job</div>
+      <h2>Family pride in <em>every project.</em></h2>
+    </div>
+    <div class="work-grid">
+      <figure class="work-cell reveal">
+        <div class="ph"><img src="https://www.millerandsonselectric.com/assets/home-fleet-134727.jpg" alt="The Miller &amp; Sons Electric fleet lined up and ready" style="object-position:center 30%;"></div>
+        <figcaption><b>The fleet</b> · Ready to roll across the East Valley</figcaption>
+      </figure>
+      <figure class="work-cell reveal">
+        <div class="ph"><img src="https://www.millerandsonselectric.com/assets/home-team-140229.jpg" alt="The Miller &amp; Sons Electric team in front of a service van" style="object-position:center 20%;"></div>
+        <figcaption><b>The crew</b> · The people behind Miller &amp; Sons</figcaption>
+      </figure>
+      <figure class="work-cell reveal">
+        <div class="ph"><img src="https://www.millerandsonselectric.com/assets/team-candid-140421.jpg" alt="Miller &amp; Sons Electric team members around a branded van" style="object-position:center 60%;"></div>
+        <figcaption><b>On the job</b> · Mesa, Gilbert &amp; Queen Creek</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="wrap">
+    <div class="stats-in reveal">
+      <div class="stat"><div class="num">113</div><div class="lbl">Google reviews</div></div>
+      <div class="stat"><div class="num">5.0<b>★</b></div><div class="lbl">Star rating on Google</div></div>
+      <div class="stat"><div class="num">3</div><div class="lbl">Cities served</div></div>
+      <div class="stat"><div class="num">A<b>+</b></div><div class="lbl">BBB rating</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews">
+  <div class="wrap">
+    <div class="eyebrow reveal">Miller &amp; Sons Electric on Google</div>
+    <p class="big reveal">113 reviews. A perfect 5.0 <em>average.</em></p>
+    <p class="reveal">Customer feedback, published on Google, is the strongest proof a family contractor can show. This is where it belongs: up front on the homepage, in real words from real customers, not placeholder text.</p>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="wrap">
+    <div class="eyebrow reveal">Request electrical service</div>
+    <h2 class="reveal">Discuss your <em>electrical project.</em></h2>
+    <a class="phone reveal" href="tel:+16027738048">(602) 773-8048</a>
+    <a class="mail reveal" href="mailto:millerandsonselectric@gmail.com">millerandsonselectric@gmail.com</a>
+    <div class="addr reveal">Mesa, Gilbert &amp; Queen Creek · Mon to Fri, 6:00 am to 2:00 pm · ROC #355720</div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-name">Miller <span>&amp;</span> Sons<br>Electric</div>
+    <div class="foot-line">
+      <div>Concept homepage design prepared for Miller &amp; Sons Electric</div>
+      <div><a href="tel:+16027738048">(602) 773-8048</a> · <a href="mailto:millerandsonselectric@gmail.com">millerandsonselectric@gmail.com</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+<script>
+document.body.classList.add('js');
+window.addEventListener('beforeprint', function(){ document.body.classList.add('pdf-mode'); });
+if (window.gsap && window.ScrollTrigger) {
+  gsap.registerPlugin(ScrollTrigger);
+  var lenis = null;
+  if (typeof Lenis !== 'undefined') {
+    lenis = new Lenis({ duration: 1.15, smoothWheel: true });
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add(function(time){ lenis.raf(time * 1000); });
+    gsap.ticker.lagSmoothing(0);
+  }
+  /* Hero: pinned zoom sequence, headline out, second state in */
+  var heroTl = gsap.timeline({
+    scrollTrigger: { trigger: '#hero', start: 'top top', end: '+=200%', pin: true, scrub: 0.6 }
+  });
+  heroTl.to('#heroImg', { scale: 1.18, ease: 'none' }, 0)
+        .to('#heroState1', { y: -70, opacity: 0, ease: 'power1.in' }, 0)
+        .fromTo('#heroState2', { opacity: 0, y: 40 }, { opacity: 1, y: 0, ease: 'power2.out' }, 0.45);
+  /* Why us: pinned crossfade through 3 points */
+  var panels = gsap.utils.toArray('.why-panel');
+  if (panels.length > 1) {
+    var whyTl = gsap.timeline({
+      scrollTrigger: { trigger: '#why', start: 'top top', end: '+=200%', pin: true, scrub: 0.6 }
+    });
+    panels.forEach(function(panel, i){
+      if (i === 0) return;
+      whyTl.to(panels[i - 1], { opacity: 0, y: -30, ease: 'power1.in' }, i)
+           .fromTo(panel, { opacity: 0, y: 40 }, { opacity: 1, y: 0, ease: 'power2.out' }, i + 0.05);
+    });
+  }
+  /* Reveals */
+  gsap.utils.toArray('.reveal').forEach(function(el){
+    gsap.fromTo(el, { opacity: 0, y: 36 }, {
+      opacity: 1, y: 0, duration: 0.9, ease: 'power2.out',
+      scrollTrigger: { trigger: el, start: 'top 88%' }
+    });
+  });
+}
+</script>
+</body>
+</html>
