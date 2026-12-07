@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-06T21:33:13Z",
+  "lastRunAt": "2026-12-07T17:43:44Z",
   "lastRunNote": "Send run: lead=next batch, override=False",
   "log": [
     {
@@ -421,6 +421,66 @@
       "to": "ritetouchmaids@gmail.com",
       "date": "2026-11-18",
       "via": "github-actions"
+    },
+    {
+      "name": "Cool Kids AC, Heat & Plumbing",
+      "to": "Info@coolkidsac.com",
+      "date": "2026-12-07",
+      "via": "github-actions"
+    },
+    {
+      "name": "Stingray Pest Control",
+      "to": "michael@stingraypest.com",
+      "date": "2026-12-07",
+      "via": "github-actions"
+    },
+    {
+      "name": "Slade Pest Solutions",
+      "to": "stephen@sladepest.com",
+      "date": "2026-12-07",
+      "via": "github-actions"
+    },
+    {
+      "name": "Sun Power Lawn Care",
+      "to": "admin@sunpowerlawncare.com",
+      "date": "2026-12-07",
+      "via": "github-actions"
+    },
+    {
+      "name": "ReliaPaint",
+      "to": "randy@reliapaint.com",
+      "date": "2026-12-07",
+      "via": "github-actions"
+    },
+    {
+      "name": "Prestige Contractor Services",
+      "to": "jp@prestigecontractorservices.com",
+      "date": "2026-12-07",
+      "via": "github-actions"
+    },
+    {
+      "name": "Jamie's Air Conditioning Co",
+      "to": "jamiesairco@gmail.com",
+      "date": "2026-12-07",
+      "via": "github-actions"
+    },
+    {
+      "name": "Miller & Sons Electric",
+      "to": "millerandsonselectric@gmail.com",
+      "date": "2026-12-07",
+      "via": "github-actions"
+    },
+    {
+      "name": "American Plumbing Service Inc.",
+      "to": "americanplumbing@bellsouth.net",
+      "date": "2026-12-07",
+      "via": "github-actions"
+    },
+    {
+      "name": "Bates Roofing LLC",
+      "to": "info@batesroofingllc.net",
+      "date": "2026-12-07",
+      "via": "github-actions"
     }
   ],
   "overrides": {
@@ -473,7 +533,17 @@
     "Georgia Roof Advisors": "sent",
     "Fine Pruning": "sent",
     "Dependable Painting & Remodeling": "sent",
-    "Rite Touch Maids": "sent"
+    "Rite Touch Maids": "sent",
+    "Cool Kids AC, Heat & Plumbing": "sent",
+    "Stingray Pest Control": "sent",
+    "Slade Pest Solutions": "sent",
+    "Sun Power Lawn Care": "sent",
+    "ReliaPaint": "sent",
+    "Prestige Contractor Services": "sent",
+    "Jamie's Air Conditioning Co": "sent",
+    "Miller & Sons Electric": "sent",
+    "American Plumbing Service Inc.": "sent",
+    "Bates Roofing LLC": "sent"
   },
   "sentCounts": {
     "2026-11-03": 6,
@@ -500,6 +570,7 @@
   },
   "dailyCounts": {
     "2026-11-17": 30,
-    "2026-11-18": 15
+    "2026-11-18": 15,
+    "2026-12-07": 10
   }
 }
