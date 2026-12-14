@@ -109,6 +109,14 @@ def body_to_html(plain: str) -> str:
     parts = []
     for p in paras:
         safe = html.escape(p).replace("\n", "<br>")
+        # Make bare URLs clickable in the HTML part. Without this, clients
+        # that show the HTML view (Thunderbird, Outlook) render the link as
+        # dead text, even though the plain text part is fine.
+        safe = re.sub(
+            r"(https?://[^\s<]+)",
+            r'<a href="\1">\1</a>',
+            safe,
+        )
         parts.append("<p>" + safe + "</p>")
     return "".join(parts) + SIGNATURE_HTML
 
