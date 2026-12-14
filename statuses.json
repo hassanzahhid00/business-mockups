@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-14T04:42:14Z",
+  "lastRunAt": "2026-12-14T21:18:46Z",
   "lastRunNote": "Send run: lead=next batch, override=False",
   "log": [
     {
@@ -481,6 +481,66 @@
       "to": "info@batesroofingllc.net",
       "date": "2026-12-07",
       "via": "github-actions"
+    },
+    {
+      "name": "Hannah Leigh Photography",
+      "to": "hannahleighbyrne@gmail.com",
+      "date": "2026-12-15",
+      "via": "github-actions"
+    },
+    {
+      "name": "Ian Chin Photography",
+      "to": "ianchinphotography@gmail.com",
+      "date": "2026-12-15",
+      "via": "github-actions"
+    },
+    {
+      "name": "Schumacher Photography",
+      "to": "eric@schumacherphotography.com",
+      "date": "2026-12-15",
+      "via": "github-actions"
+    },
+    {
+      "name": "Slava Blazer Photography",
+      "to": "info@slavablazer.com",
+      "date": "2026-12-15",
+      "via": "github-actions"
+    },
+    {
+      "name": "Lois Tema Photography",
+      "to": "Info@LoisTema.com",
+      "date": "2026-12-15",
+      "via": "github-actions"
+    },
+    {
+      "name": "Elisa Cicinelli Photography",
+      "to": "elisacicinelli@gmail.com",
+      "date": "2026-12-15",
+      "via": "github-actions"
+    },
+    {
+      "name": "Aika Cardin Photography Studio",
+      "to": "photo@aikacardin.com",
+      "date": "2026-12-15",
+      "via": "github-actions"
+    },
+    {
+      "name": "Arjay Moreno Photography",
+      "to": "arjaymorenophotography@gmail.com",
+      "date": "2026-12-15",
+      "via": "github-actions"
+    },
+    {
+      "name": "Iryna Rakivnenko Photography",
+      "to": "photoiris.me@gmail.com",
+      "date": "2026-12-15",
+      "via": "github-actions"
+    },
+    {
+      "name": "Dubnoff Wedding Photography",
+      "to": "mike@dubnoffphoto.com",
+      "date": "2026-12-15",
+      "via": "github-actions"
     }
   ],
   "overrides": {
@@ -543,7 +603,17 @@
     "Jamie's Air Conditioning Co": "sent",
     "Miller & Sons Electric": "sent",
     "American Plumbing Service Inc.": "sent",
-    "Bates Roofing LLC": "sent"
+    "Bates Roofing LLC": "sent",
+    "Hannah Leigh Photography": "sent",
+    "Ian Chin Photography": "sent",
+    "Schumacher Photography": "sent",
+    "Slava Blazer Photography": "sent",
+    "Lois Tema Photography": "sent",
+    "Elisa Cicinelli Photography": "sent",
+    "Aika Cardin Photography Studio": "sent",
+    "Arjay Moreno Photography": "sent",
+    "Iryna Rakivnenko Photography": "sent",
+    "Dubnoff Wedding Photography": "sent"
   },
   "sentCounts": {
     "2026-11-03": 6,
@@ -571,6 +641,7 @@
   "dailyCounts": {
     "2026-11-17": 30,
     "2026-11-18": 15,
-    "2026-12-07": 10
+    "2026-12-07": 10,
+    "2026-12-15": 10
   }
 }
