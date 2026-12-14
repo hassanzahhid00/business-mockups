@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Slava Blazer Photography | Concept Homepage</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ivory:#FAF6EF;--deep:#2E2A26;--accent:#B7792B;--pale:#EFE6D8;--ink:#2B2622}
+body{background:var(--ivory);color:var(--ink);font-family:Jost,Inter,sans-serif;font-weight:300;line-height:1.8}
+h1,h2,h3,.serif{font-family:'Playfair Display',serif;font-weight:500;line-height:1.15}
+em{font-style:italic}
+.eyebrow{text-transform:uppercase;letter-spacing:.32em;font-size:11px;color:var(--accent);font-weight:500}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 5vw;background:var(--ivory)}
+.wordmark{font-family:'Playfair Display',serif;font-size:26px;letter-spacing:.04em}
+nav{display:flex;gap:34px;text-transform:uppercase;letter-spacing:.28em;font-size:11px}
+nav a{color:var(--ink);text-decoration:none}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;text-transform:uppercase;letter-spacing:.28em;font-size:11px;padding:16px 34px;font-weight:500}
+.btn:hover{background:var(--deep)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--ivory)}
+section{padding:110px 5vw}
+.hero{text-align:center;padding-top:60px}
+.hero h1{font-size:clamp(44px,6vw,84px);max-width:900px;margin:24px auto}
+.hero p{max-width:620px;margin:0 auto 36px;font-size:18px}
+.collage{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:18px;max-width:1200px;margin:60px auto 0;align-items:end}
+.collage img{width:100%;height:520px;object-fit:cover;display:block}
+.collage img.mid{height:640px}
+.statement{text-align:center}
+.statement .col{max-width:680px;margin:0 auto}
+.statement h2{font-size:clamp(34px,4.4vw,56px);margin:20px 0 26px}
+.statement p{font-size:18px;line-height:2}
+.services{background:var(--pale)}
+.services h2,.gallery h2,.process h2{text-align:center;font-size:clamp(34px,4.4vw,54px);margin-bottom:60px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:44px;max-width:1200px;margin:0 auto}
+.card img{width:100%;height:420px;object-fit:cover;display:block;margin-bottom:26px}
+.card h3{font-size:28px;margin-bottom:12px}
+.learn{text-transform:uppercase;letter-spacing:.3em;font-size:11px;color:var(--ink);text-underline-offset:6px;font-weight:500}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:0;max-width:1240px;margin:0 auto;align-items:center}
+.about .panel{background:var(--pale);padding:80px 64px}
+.about h2{font-size:clamp(34px,4vw,52px);margin:18px 0 24px}
+.about .imgs{position:relative}
+.about .imgs img.main{width:100%;height:680px;object-fit:cover;display:block}
+.about .imgs img.over{position:absolute;left:-70px;bottom:-50px;width:300px;height:380px;object-fit:cover;border:12px solid var(--ivory)}
+.band{background:var(--deep);color:var(--ivory);text-align:center}
+.band blockquote{font-family:'Playfair Display',serif;font-size:clamp(30px,4vw,52px);line-height:1.35;max-width:900px;margin:0 auto 28px}
+.band .who{text-transform:uppercase;letter-spacing:.3em;font-size:11px;color:var(--accent)}
+.band .rating{font-family:'Playfair Display',serif;font-size:110px;line-height:1.1;margin-bottom:14px}
+.gallery .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1200px;margin:0 auto}
+.gallery img{width:100%;height:440px;object-fit:cover;display:block}
+.gallery img:nth-child(2){margin-top:48px}.gallery img:nth-child(5){margin-top:48px}
+.process{background:var(--pale);text-align:center}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:44px;max-width:1100px;margin:0 auto;text-align:center}
+.num{font-family:'Playfair Display',serif;font-style:italic;font-size:56px;color:var(--accent)}
+.steps h3{font-size:26px;margin:14px 0 10px}
+.cta{text-align:center}
+.cta h2{font-size:clamp(40px,5.6vw,76px);margin-bottom:36px}
+.cta .contact{margin-top:30px;font-size:18px}
+footer{background:var(--deep);color:var(--ivory);padding:90px 5vw 50px;text-align:center}
+footer .big{font-family:'Playfair Display',serif;font-size:clamp(40px,6vw,80px);margin-bottom:24px}
+footer a{color:var(--ivory)}
+footer .meta{line-height:2.1}
+footer .concept{margin-top:44px;text-transform:uppercase;letter-spacing:.28em;font-size:10px;opacity:.75}
+@media(max-width:900px){nav{display:none}.collage,.grid3,.steps,.gallery .grid{grid-template-columns:1fr}.about{grid-template-columns:1fr}.collage img,.collage img.mid{height:420px}.about .imgs img.over{position:static;border:none;width:100%}}
+body.pdf-mode header,@media print{header{position:static!important}}
+body.pdf-mode *,body.pdf-mode .reveal{opacity:1!important;transform:none!important}
+@media print{*{opacity:1!important;transform:none!important}header{position:static!important}section{padding:60px 5vw}}
+</style></head><body>
+<header><div class="wordmark">Slava Blazer</div>
+<nav><a href="#services">Services</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#process">Process</a></nav>
+<a class="btn" href="#contact">Inquire</a></header>
+
+<section class="hero"><div class="eyebrow">San Francisco Bay Area</div>
+<h1>Headshots and events, <em>photographed with intent.</em></h1><p>Corporate photography and video from a San Francisco studio, for teams, executives and brands who need images that work as hard as they do.</p>
+<a class="btn" href="#contact">Book a Session</a> <a class="btn ghost" href="#gallery">View Gallery</a>
+<div class="collage"><img src="https://images.squarespace-cdn.com/content/v1/5e2e7ccf474b6e545efeee8e/1600889371158-GO440KXABNQ3TXS9IG9Q/SlavaBlazerPhotography_FashionPhotography_SanFranciscoBayArea.jpg?format=1000w" alt="Slava Blazer Photography photograph"><img class="mid" src="https://images.squarespace-cdn.com/content/v1/5e2e7ccf474b6e545efeee8e/1600889316788-Q8L889RC7PFXVAG4FAGQ/SlavaBlazerPhotography_EditorialPhotography_SanFranciscoBayArea.jpg?format=1000w" alt="Slava Blazer Photography photograph"><img src="https://images.squarespace-cdn.com/content/v1/5e2e7ccf474b6e545efeee8e/1618616730774-HXF3RR8CTX8P8G612AGH/IMG16.jpg?format=1000w" alt="Slava Blazer Photography photograph"></div>
+</section>
+
+<section class="statement"><div class="col reveal"><div class="eyebrow">Welcome</div>
+<h2>Sixteen years behind the camera, <em>one relaxed studio.</em></h2><p>Slava Blazer and Allison Kitpowsong coach every client on how to pose, so even first timers leave with portraits they are proud to use. Studio, outdoor and on-location sessions across the Bay Area.</p></div></section>
+
+<section class="services" id="services"><div class="eyebrow" style="text-align:center">Services</div>
+<h2>What we <em>photograph</em></h2><div class="grid3"><div class="card reveal"><img src="https://images.squarespace-cdn.com/content/v1/5e2e7ccf474b6e545efeee8e/1600933055972-V96UA247VK94PZEGRB5L/IMG02.jpg?format=1000w" alt="Professional Headshots"><h3>Professional Headshots</h3><p>Individual and team headshots for LinkedIn, company pages and press, directed so you look natural, not stiff.</p><p style="margin-top:16px"><a class="learn" href="#contact">Learn More</a></p></div><div class="card reveal"><img src="https://images.squarespace-cdn.com/content/v1/5e2e7ccf474b6e545efeee8e/1600889454541-QSJ4UEZ4J2JOHQW5BTAJ/IMG01.jpg?format=1000w" alt="Corporate Events"><h3>Corporate Events</h3><p>Event photography and video that captures the mood, ambiance and details of your event.</p><p style="margin-top:16px"><a class="learn" href="#contact">Learn More</a></p></div><div class="card reveal"><img src="https://images.squarespace-cdn.com/content/v1/5e2e7ccf474b6e545efeee8e/1598906518938-WE0TFYRXO5NJWFEQQCI9/IMG_1058-retouched-+for+product+photo.jpg?format=1000w" alt="Product and Real Estate"><h3>Product and Real Estate</h3><p>Clean product shots and bright, straight-lined property photography that helps listings stand out.</p><p style="margin-top:16px"><a class="learn" href="#contact">Learn More</a></p></div></div></section>
+
+<section id="about"><div class="about"><div class="panel reveal"><div class="eyebrow">About</div>
+<h2>Trusted by teams <em>you already know.</em></h2><p>Client list includes Google, LinkedIn, NBC Bay Area, Salesforce, Adobe, AT&T, Microsoft and Ferrari. More than 1,200 clients in the last twelve years, from first-time headshot clients to seasoned actors and models. Work published in Vogue, Bloomberg Businessweek, SF Weekly, CBS News, Huffington Post, LA Times and USA Today.</p></div>
+<div class="imgs"><img class="main" src="https://images.squarespace-cdn.com/content/v1/5e2e7ccf474b6e545efeee8e/1600889179474-BL56MATFLEIYGFO2HLFK/SlavaBlazerPhotography_SeniorPortraits.jpg?format=1000w" alt="Slava Blazer Photography photograph"><img class="over" src="https://images.squarespace-cdn.com/content/v1/5e2e7ccf474b6e545efeee8e/23e0e5c4-fe31-40ac-93ac-4e9d6710c60d/Version+3.jpg?format=1000w" alt="Slava Blazer Photography photograph"></div></div></section>
+
+<section class="band"><div class="eyebrow" style="margin-bottom:34px">Kind Words</div><div class="rating">5.0</div><div class="who">Average rating from 164 reviews</div></section>
+
+<section class="gallery" id="gallery"><div class="eyebrow" style="text-align:center">Gallery</div>
+<h2>Recent <em>work</em></h2><div class="grid"><img class="reveal" src="https://images.squarespace-cdn.com/content/v1/5e2e7ccf474b6e545efeee8e/1600889371158-GO440KXABNQ3TXS9IG9Q/SlavaBlazerPhotography_FashionPhotography_SanFranciscoBayArea.jpg?format=1000w" alt="Slava Blazer Photography photograph"><img class="reveal" src="https://images.squarespace-cdn.com/content/v1/5e2e7ccf474b6e545efeee8e/1600889316788-Q8L889RC7PFXVAG4FAGQ/SlavaBlazerPhotography_EditorialPhotography_SanFranciscoBayArea.jpg?format=1000w" alt="Slava Blazer Photography photograph"><img class="reveal" src="https://images.squarespace-cdn.com/content/v1/5e2e7ccf474b6e545efeee8e/1618616730774-HXF3RR8CTX8P8G612AGH/IMG16.jpg?format=1000w" alt="Slava Blazer Photography photograph"><img class="reveal" src="https://images.squarespace-cdn.com/content/v1/5e2e7ccf474b6e545efeee8e/1600933055972-V96UA247VK94PZEGRB5L/IMG02.jpg?format=1000w" alt="Slava Blazer Photography photograph"><img class="reveal" src="https://images.squarespace-cdn.com/content/v1/5e2e7ccf474b6e545efeee8e/1600889454541-QSJ4UEZ4J2JOHQW5BTAJ/IMG01.jpg?format=1000w" alt="Slava Blazer Photography photograph"><img class="reveal" src="https://images.squarespace-cdn.com/content/v1/5e2e7ccf474b6e545efeee8e/1598906518938-WE0TFYRXO5NJWFEQQCI9/IMG_1058-retouched-+for+product+photo.jpg?format=1000w" alt="Slava Blazer Photography photograph"></div></section>
+
+<section class="process" id="process"><div class="eyebrow">The Process</div>
+<h2>Simple, <em>start to finish</em></h2><div class="steps"><div class="reveal"><div class="num">01</div><h3>Request a quote</h3><p>Tell us about your project. Inquiries are generally answered within several hours.</p></div><div class="reveal"><div class="num">02</div><h3>Shoot, directed</h3><p>Studio, outdoor or on location, with posing coaching throughout.</p></div><div class="reveal"><div class="num">03</div><h3>Images delivered</h3><p>Polished, ready to publish across your site, profiles and press.</p></div></div></section>
+
+<section class="cta" id="contact"><div class="eyebrow">Inquire</div>
+<h2>Ready when <em>your team is.</em></h2>
+<a class="btn" href="mailto:info@slavablazer.com">Start the Conversation</a>
+<p class="contact">415-269-6347 &nbsp;|&nbsp; info@slavablazer.com</p></section>
+
+<footer><div class="big">Slava Blazer</div>
+<p class="meta">info@slavablazer.com<br>415-269-6347<br>810 Gonzalez Drive, Suite 4F, San Francisco, CA 94132. Serving the San Francisco Bay Area.</p>
+<p class="concept">Concept homepage design prepared for Slava Blazer Photography</p></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script>
+if(window.Lenis && !document.body.classList.contains('pdf-mode')){var lenis=new Lenis({duration:1.15});function raf(t){lenis.raf(t);requestAnimationFrame(raf)}requestAnimationFrame(raf)}
+if(window.gsap && window.ScrollTrigger && !document.body.classList.contains('pdf-mode')){gsap.registerPlugin(ScrollTrigger);
+gsap.utils.toArray('.reveal').forEach(function(el){gsap.from(el,{opacity:0,y:36,duration:1,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 88%'}})})}
+</script></body></html>

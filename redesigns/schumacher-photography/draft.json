@@ -1,0 +1,12 @@
+{
+  "name": "Schumacher Photography",
+  "to": "eric@schumacherphotography.com",
+  "subject": "📷 Eric, your homepage footer says \"SIgn up\" with empty hours",
+  "body": "Hi Eric,\n\nI was looking at your homepage and noticed the footer reads \"SIgn up with your email address to receive news and updates.\" with empty hours underneath: \"Hours: , , , , , ,\". Your portraits deserve better than that first impression, especially with the testimonials you have.\n\nI redesigned your homepage around your own black and white work, with clear services, your client stories, and one simple booking path. You can see the live design here:\n{{DESIGN_LINK}}\nIt is also attached as a PDF, so you can view it either way.\n\nI have built photography websites before, including Dossier Studios and Hope Taylor.\n\nWould you be open to a short call this week to walk through it?\n\nBest, Hassan",
+  "attachments": [
+    {
+      "file": "pdfs/schumacher-photography.pdf",
+      "name": "Schumacher Photography - Redesigned Homepage.pdf"
+    }
+  ]
+}

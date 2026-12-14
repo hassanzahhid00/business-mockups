@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hannah Leigh Photography | San Francisco Wedding Photographer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ivory:#FAF6EF;--deep:#3E3A34;--accent:#B97F57;--pale:#F1E6D8;--ink:#2E2A25}
+body{font-family:'Jost',sans-serif;background:var(--ivory);color:var(--ink);font-weight:300;line-height:1.85}
+img{display:block;width:100%;height:100%;object-fit:cover;}
+h1,h2,h3,.serif{font-family:'Playfair Display',serif;font-weight:500;line-height:1.15}
+em{font-style:italic}
+.eyebrow{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+header{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:20px 4vw;background:rgba(250,246,239,.94);border-bottom:1px solid #E7DCCB}
+.wordmark{font-family:'Playfair Display',serif;font-size:22px;letter-spacing:.04em;color:var(--deep);text-decoration:none}
+nav{display:flex;gap:34px;align-items:center}
+nav a{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+.btn{display:inline-block;background:var(--accent);color:#fff!important;padding:15px 34px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;text-decoration:none;transition:filter .3s,background .3s}
+.btn:hover{filter:brightness(1.12)}
+.btn.ghost{background:transparent;color:var(--deep)!important;border:1px solid var(--deep)}
+.btn.ghost:hover{background:var(--deep);color:#fff!important}
+section{padding:110px 4vw}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{padding-top:170px;text-align:center}
+.hero h1{font-size:clamp(42px,6.2vw,84px);color:var(--deep);max-width:900px;margin:0 auto 24px}
+.hero p{max-width:620px;margin:0 auto 36px;font-size:17px}
+.collage{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:22px;max-width:1180px;margin:60px auto 0;align-items:start}
+.collage figure{height:460px}
+.collage figure:nth-child(2){height:560px;margin-top:-40px}
+.collage .arch{border-radius:999px 999px 0 0;overflow:hidden}
+.statement{text-align:center}
+.statement .col{max-width:680px;margin:0 auto}
+.statement h2,.sec-head h2{font-size:clamp(34px,4.4vw,56px);color:var(--deep);margin-bottom:24px}
+.sec-head{text-align:center;max-width:720px;margin:0 auto 60px}
+.services{background:#fff}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:44px}
+.svc figure{height:380px;margin-bottom:26px;overflow:hidden}
+.svc h3{font-size:28px;color:var(--deep);margin-bottom:12px}
+.svc p{margin-bottom:16px}
+.learn{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--deep);text-decoration:underline;text-underline-offset:6px}
+.about{padding:0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;min-height:640px}
+.about-text{background:var(--pale);padding:110px 7vw;display:flex;flex-direction:column;justify-content:center}
+.about-text h2{font-size:clamp(34px,4vw,52px);color:var(--deep);margin-bottom:22px}
+.about-photos{position:relative;min-height:640px}
+.about-photos .main{position:absolute;inset:0}
+.about-photos .overlap{position:absolute;width:46%;height:52%;left:-12%;bottom:8%;border:10px solid var(--ivory)}
+.band{background:var(--deep);color:#F5EFE3;text-align:center;padding:120px 4vw}
+.band .quote{font-family:'Playfair Display',serif;font-size:clamp(30px,4.2vw,54px);line-height:1.3;max-width:920px;margin:0 auto 26px}
+.band .attr{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--accent)}
+.band .rating{font-family:'Playfair Display',serif;font-size:clamp(44px,6vw,76px)}
+.t-slide{display:none}.t-slide.active{display:block}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.gallery-grid figure{height:420px;overflow:hidden}
+.gallery-grid figure:nth-child(2),.gallery-grid figure:nth-child(5){margin-top:44px}
+.process{background:#fff;text-align:center}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:44px;max-width:1080px;margin:0 auto}
+.step .num{font-family:'Playfair Display',serif;font-style:italic;font-size:64px;color:var(--accent);margin-bottom:14px}
+.step h3{font-size:25px;color:var(--deep);margin-bottom:10px}
+.cta{text-align:center;background:var(--pale)}
+.cta h2{font-size:clamp(40px,5.6vw,74px);color:var(--deep);margin-bottom:20px}
+.cta .contact-line{margin-top:30px;font-size:15px;letter-spacing:.12em}
+.cta .contact-line a{color:var(--deep)}
+footer{background:var(--deep);color:#EFE7D8;padding:90px 4vw 50px;text-align:center}
+footer .fword{font-family:'Playfair Display',serif;font-size:clamp(34px,5vw,60px);margin-bottom:20px}
+footer a{color:#EFE7D8}
+footer .fmeta{font-size:12px;letter-spacing:.24em;text-transform:uppercase;line-height:2.2}
+footer .concept{margin-top:44px;font-size:12px;opacity:.75;letter-spacing:.08em}
+@media(max-width:860px){nav a:not(.btn){display:none}.collage,.svc-grid,.steps,.gallery-grid{grid-template-columns:1fr}.collage figure,.collage figure:nth-child(2){height:380px;margin-top:0}.about-grid{grid-template-columns:1fr}.about-photos{min-height:460px}.about-photos .overlap{left:4%}.gallery-grid figure:nth-child(2),.gallery-grid figure:nth-child(5){margin-top:0}section{padding:70px 6vw}}
+body.pdf-mode header,@media print{header{position:static!important}}
+body.pdf-mode *,body.pdf-mode *::before,body.pdf-mode *::after{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
+@media print{*{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}header{position:static!important}.t-slide{display:block!important;margin-bottom:30px}section,.band{padding:60px 4vw}}
+</style></head><body>
+<header><a class="wordmark" href="#top">Hannah Leigh</a><nav><a href="#services">Services</a><a href="#about">About</a><a href="#gallery">Gallery</a><a class="btn" href="#contact">Inquire</a></nav></header>
+<section class="hero" id="top"><div class="eyebrow reveal">Wedding and Elopement Photography &middot; San Francisco and Tahoe</div><h1 class="reveal">Capturing <em>your</em> unique moment, <em>beautifully told</em></h1><p class="reveal">Editorial meets documentary. Timeless, artistic wedding photography across San Francisco, the Bay Area and Tahoe, capturing authentic moments as your day unfolds.</p><div class="reveal"><a class="btn" href="#contact">Inquire</a> <a class="btn ghost" href="#gallery">View Gallery</a></div>
+<div class="collage"><figure class="reveal"><img src="https://images.squarespace-cdn.com/content/v1/67bf2c80cd2816153d06391d/f9185e6b-7735-475f-a4c4-4221ad5b41f1/flood+mansion+wedding+photography+in+san+francisco+by+hannah+leigh+photography-24.jpg" alt="Hannah Leigh Photography photograph"></figure><figure class="arch reveal"><img src="https://images.squarespace-cdn.com/content/v1/67bf2c80cd2816153d06391d/1745513352428-CCXQOPHX030YEUA4P9FF/city-hall-8.jpg" alt="Hannah Leigh Photography photograph"></figure><figure class="reveal"><img src="https://images.squarespace-cdn.com/content/v1/67bf2c80cd2816153d06391d/1744663157575-U795JM1CNOQATPKE429B/RAYNA%2BRAHUL-228.jpg" alt="Hannah Leigh Photography photograph"></figure></div></section>
+<section class="statement"><div class="col reveal"><div class="eyebrow">Editorial Meets Documentary</div><h2>We capture the moment, <em>so you can be in it</em></h2><p>With a degree in photojournalism, Hannah blends a hands-on eye for beautiful imagery with a fly-on-the-wall instinct for real moments. The result is a gallery that feels honest, emotional and refined, from golden-hour portraits to the quiet candid frames in between.</p></div></section>
+<section class="services" id="services"><div class="wrap"><div class="sec-head reveal"><div class="eyebrow">Services</div><h2>Choose <em>your</em> experience</h2></div><div class="svc-grid"><div class="svc reveal"><figure><img src="https://images.squarespace-cdn.com/content/v1/67bf2c80cd2816153d06391d/1748371250727-IX61KV0Z8M6JGAM4N5QV/callippe+golf+club+wedding+photos4.jpg" alt="Weddings"></figure><h3>Weddings</h3><p>Full-day coverage from morning preparations to the final dance, documented with a storytelling approach that reflects the heart of your relationship.</p><a class="learn" href="#contact">Learn More</a></div><div class="svc reveal"><figure><img src="https://images.squarespace-cdn.com/content/v1/67bf2c80cd2816153d06391d/95ff05d9-0282-4d93-99c7-eba1ab0c3058/hannah+leigh+photography+san+francisco+wedding+photography-51.jpg" alt="Elopements"></figure><h3>Elopements</h3><p>Intimate ceremonies and City Hall celebrations across the Bay Area, captured with simplicity, calm and deep local knowledge of San Francisco backdrops.</p><a class="learn" href="#contact">Learn More</a></div><div class="svc reveal"><figure><img src="https://images.squarespace-cdn.com/content/v1/67bf2c80cd2816153d06391d/663cdec0-1413-4b2e-b1d4-d7d3bb8db09f/hannah+leigh+photography.jpg" alt="Engagements"></figure><h3>Engagements</h3><p>A romantic session at iconic San Francisco locations, perfect for save-the-date images and for feeling comfortable in front of the camera before the day.</p><a class="learn" href="#contact">Learn More</a></div></div></div></section>
+<section class="about" id="about"><div class="about-grid"><div class="about-text reveal"><div class="eyebrow">About</div><h2>Meet <em>your</em> photographer</h2><p>Born and raised in a small town in Pennsylvania, Hannah moved to San Francisco in 2020 and now splits her time between San Francisco and Tahoe. With over a decade of experience in weddings, she and her team focus on authentic moments and beautiful, timeless imagery.</p><p style="margin-top:16px">Her approach is calm, intentional and grounded in your story, for couples who want more than posed portraits. When she is not behind the camera, you will find her hiking with her dog or exploring new cities.</p></div><div class="about-photos"><figure class="main"><img src="https://images.squarespace-cdn.com/content/v1/67bf2c80cd2816153d06391d/2710e7ca-5fa8-4554-9a62-935635d44598/san+francisco+wedding+photographer" alt="Hannah Leigh Photography photograph"></figure><figure class="overlap"><img src="https://images.squarespace-cdn.com/content/v1/67bf2c80cd2816153d06391d/771c968e-fd2f-45b6-8e05-71dd7a1a5540/hannah+leigh+photography+santa+cruz+mountain+wedding-219.jpg" alt="Hannah Leigh Photography photograph"></figure></div></div></section>
+<section class="band"><div class="eyebrow">Rated by Clients</div><p class="rating">5.0</p><p class="attr">36 Reviews on WeddingWire</p></section>
+<section id="gallery"><div class="wrap"><div class="sec-head reveal"><div class="eyebrow">Gallery</div><h2>Recent <em>love stories</em></h2></div><div class="gallery-grid"><figure class="reveal"><img src="https://images.squarespace-cdn.com/content/v1/67bf2c80cd2816153d06391d/5292b34f-b6c6-496d-a244-e80629f589f5/hannah+leigh+photography+santa+cruz+mountain+wedding-186.jpg" alt="Hannah Leigh Photography photograph"></figure><figure class="reveal"><img src="https://images.squarespace-cdn.com/content/v1/67bf2c80cd2816153d06391d/06bb9aa0-d43c-4af0-9328-d4eb47249a36/hannah+leigh+photography+santa+cruz+mountain+wedding-230.jpg" alt="Hannah Leigh Photography photograph"></figure><figure class="reveal"><img src="https://images.squarespace-cdn.com/content/v1/67bf2c80cd2816153d06391d/01b296e9-a593-420b-bb56-9b8217c08ea0/flood+mansion+wedding+photography+in+san+francisco+by+hannah+leigh+photography-19.jpg" alt="Hannah Leigh Photography photograph"></figure><figure class="reveal"><img src="https://images.squarespace-cdn.com/content/v1/67bf2c80cd2816153d06391d/84473f30-9baf-47f3-9ec8-2e71bf046225/hannah+leigh+photography+san+francisco+wedding+photography-43.jpg" alt="Hannah Leigh Photography photograph"></figure><figure class="reveal"><img src="https://images.squarespace-cdn.com/content/v1/67bf2c80cd2816153d06391d/5186d877-a6b5-46ba-bd1a-bbd26cf4530b/Hannah+Leigh+Photography+San+Francisco+Wedding+Photography-81.jpg" alt="Hannah Leigh Photography photograph"></figure><figure class="reveal"><img src="https://images.squarespace-cdn.com/content/v1/67bf2c80cd2816153d06391d/4404de39-a9aa-4730-bcbc-2d44be87e62c/Hannah+Leigh+Photography+San+Francisco+Wedding+Photography-41.jpg" alt="Hannah Leigh Photography photograph"></figure></div></div></section>
+<section class="process"><div class="sec-head reveal"><div class="eyebrow">The Process</div><h2>Book your session in <em>three easy steps</em></h2></div><div class="steps"><div class="step reveal"><div class="num">01</div><h3>Inquire and Connect</h3><p>Share your wedding date, venue and vision, then we schedule a quick call so Hannah can learn more about you and your story.</p></div><div class="step reveal"><div class="num">02</div><h3>Choose Your Package</h3><p>Select or customise a collection that fits your celebration, from full-day coverage to a small, intimate elopement.</p></div><div class="step reveal"><div class="num">03</div><h3>Secure Your Date</h3><p>Finalise with a signed agreement and retainer, then relax knowing your moments are in expert hands. Galleries arrive within 6 to 8 weeks.</p></div></div></section>
+<section class="cta" id="contact"><div class="eyebrow reveal">Now Booking</div><h2 class="reveal">Let&rsquo;s create <em>something timeless</em> together</h2><p class="reveal" style="max-width:560px;margin:0 auto 34px">Reach out to check availability, view packages, or schedule your free consultation. Hannah aims to reply within 48 hours.</p><a class="btn reveal" href="mailto:hannahleighbyrne@gmail.com">Inquire</a><p class="contact-line reveal"><a href="mailto:hannahleighbyrne@gmail.com">hannahleighbyrne@gmail.com</a></p></section>
+<footer><div class="fword">Hannah Leigh</div><p class="fmeta">San Francisco &middot; Bay Area &middot; Tahoe<br><a href="mailto:hannahleighbyrne@gmail.com">hannahleighbyrne@gmail.com</a></p><p class="concept">Concept homepage design prepared for Hannah Leigh Photography</p></footer>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script>
+if(window.Lenis){var lenis=new Lenis({duration:1.15});function raf(t){lenis.raf(t);requestAnimationFrame(raf)}requestAnimationFrame(raf)}
+if(window.gsap&&window.ScrollTrigger){gsap.registerPlugin(ScrollTrigger);gsap.utils.toArray('.reveal').forEach(function(el){gsap.from(el,{opacity:0,y:34,duration:1,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 88%'}})})}
+var slides=document.querySelectorAll('.t-slide');if(slides.length>1){var i=0;setInterval(function(){slides[i].classList.remove('active');i=(i+1)%slides.length;slides[i].classList.add('active')},5200)}
+</script></body></html>

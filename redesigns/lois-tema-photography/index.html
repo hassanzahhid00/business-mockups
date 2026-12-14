@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lois Tema Photography | Concept Homepage</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ivory:#FAF6EF;--deep:#3A3F35;--accent:#A98A5B;--pale:#E9EBE0;--ink:#2B2622}
+body{background:var(--ivory);color:var(--ink);font-family:Jost,Inter,sans-serif;font-weight:300;line-height:1.8}
+h1,h2,h3,.serif{font-family:'Playfair Display',serif;font-weight:500;line-height:1.15}
+em{font-style:italic}
+.eyebrow{text-transform:uppercase;letter-spacing:.32em;font-size:11px;color:var(--accent);font-weight:500}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 5vw;background:var(--ivory)}
+.wordmark{font-family:'Playfair Display',serif;font-size:26px;letter-spacing:.04em}
+nav{display:flex;gap:34px;text-transform:uppercase;letter-spacing:.28em;font-size:11px}
+nav a{color:var(--ink);text-decoration:none}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;text-transform:uppercase;letter-spacing:.28em;font-size:11px;padding:16px 34px;font-weight:500}
+.btn:hover{background:var(--deep)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--ivory)}
+section{padding:110px 5vw}
+.hero{text-align:center;padding-top:60px}
+.hero h1{font-size:clamp(44px,6vw,84px);max-width:900px;margin:24px auto}
+.hero p{max-width:620px;margin:0 auto 36px;font-size:18px}
+.collage{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:18px;max-width:1200px;margin:60px auto 0;align-items:end}
+.collage img{width:100%;height:520px;object-fit:cover;display:block}
+.collage img.mid{height:640px}
+.statement{text-align:center}
+.statement .col{max-width:680px;margin:0 auto}
+.statement h2{font-size:clamp(34px,4.4vw,56px);margin:20px 0 26px}
+.statement p{font-size:18px;line-height:2}
+.services{background:var(--pale)}
+.services h2,.gallery h2,.process h2{text-align:center;font-size:clamp(34px,4.4vw,54px);margin-bottom:60px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:44px;max-width:1200px;margin:0 auto}
+.card img{width:100%;height:420px;object-fit:cover;display:block;margin-bottom:26px}
+.card h3{font-size:28px;margin-bottom:12px}
+.learn{text-transform:uppercase;letter-spacing:.3em;font-size:11px;color:var(--ink);text-underline-offset:6px;font-weight:500}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:0;max-width:1240px;margin:0 auto;align-items:center}
+.about .panel{background:var(--pale);padding:80px 64px}
+.about h2{font-size:clamp(34px,4vw,52px);margin:18px 0 24px}
+.about .imgs{position:relative}
+.about .imgs img.main{width:100%;height:680px;object-fit:cover;display:block}
+.about .imgs img.over{position:absolute;left:-70px;bottom:-50px;width:300px;height:380px;object-fit:cover;border:12px solid var(--ivory)}
+.band{background:var(--deep);color:var(--ivory);text-align:center}
+.band blockquote{font-family:'Playfair Display',serif;font-size:clamp(30px,4vw,52px);line-height:1.35;max-width:900px;margin:0 auto 28px}
+.band .who{text-transform:uppercase;letter-spacing:.3em;font-size:11px;color:var(--accent)}
+.band .rating{font-family:'Playfair Display',serif;font-size:110px;line-height:1}
+.gallery .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1200px;margin:0 auto}
+.gallery img{width:100%;height:440px;object-fit:cover;display:block}
+.gallery img:nth-child(2){margin-top:48px}.gallery img:nth-child(5){margin-top:48px}
+.process{background:var(--pale);text-align:center}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:44px;max-width:1100px;margin:0 auto;text-align:center}
+.num{font-family:'Playfair Display',serif;font-style:italic;font-size:56px;color:var(--accent)}
+.steps h3{font-size:26px;margin:14px 0 10px}
+.cta{text-align:center}
+.cta h2{font-size:clamp(40px,5.6vw,76px);margin-bottom:36px}
+.cta .contact{margin-top:30px;font-size:18px}
+footer{background:var(--deep);color:var(--ivory);padding:90px 5vw 50px;text-align:center}
+footer .big{font-family:'Playfair Display',serif;font-size:clamp(40px,6vw,80px);margin-bottom:24px}
+footer a{color:var(--ivory)}
+footer .meta{line-height:2.1}
+footer .concept{margin-top:44px;text-transform:uppercase;letter-spacing:.28em;font-size:10px;opacity:.75}
+@media(max-width:900px){nav{display:none}.collage,.grid3,.steps,.gallery .grid{grid-template-columns:1fr}.about{grid-template-columns:1fr}.collage img,.collage img.mid{height:420px}.about .imgs img.over{position:static;border:none;width:100%}}
+body.pdf-mode header,@media print{header{position:static!important}}
+body.pdf-mode *,body.pdf-mode .reveal{opacity:1!important;transform:none!important}
+@media print{*{opacity:1!important;transform:none!important}header{position:static!important}section{padding:60px 5vw}}
+</style></head><body>
+<header><div class="wordmark">Lois Tema</div>
+<nav><a href="#services">Services</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#process">Process</a></nav>
+<a class="btn" href="#contact">Inquire</a></header>
+
+<section class="hero"><div class="eyebrow">San Francisco, California</div>
+<h1>Everyone looks good <em>in the right light.</em></h1><p>Promotional headshots and executive portraits from a San Francisco studio with over 30 years behind the camera.</p>
+<a class="btn" href="#contact">Book a Session</a> <a class="btn ghost" href="#gallery">View Gallery</a>
+<div class="collage"><img src="https://images.squarespace-cdn.com/content/v1/548b4b50e4b05d4c203c445d/1433893465650-7A6C15J9EBN19R3RPYDL/Delia+121+10_14+240+600.jpg?format=1000w" alt="Lois Tema Photography photograph"><img class="mid" src="https://images.squarespace-cdn.com/content/v1/548b4b50e4b05d4c203c445d/1433795407862-2LQZD5A1JDOEODH2Y9JB/aaElena+213+05_13+final.jpg?format=1000w" alt="Lois Tema Photography photograph"><img src="https://images.squarespace-cdn.com/content/v1/548b4b50e4b05d4c203c445d/1419984712513-0ZZ7ZKQMQN84I567LE7G/aSteve+232+05_12+high+res.jpg?format=1000w" alt="Lois Tema Photography photograph"></div>
+</section>
+
+<section class="statement"><div class="col reveal"><div class="eyebrow">Welcome</div>
+<h2>Capturing the radiance <em>and the personality.</em></h2><p>Lois guides you through preparation, clothing and make up, the photographic session in studio or on location, selection, retouching and final output. A very inclusive session, start to finish.</p></div></section>
+
+<section class="services" id="services"><div class="eyebrow" style="text-align:center">Services</div>
+<h2>What we <em>photograph</em></h2><div class="grid3"><div class="card reveal"><img src="https://images.squarespace-cdn.com/content/v1/548b4b50e4b05d4c203c445d/1433794581253-QDOMQXW1P5C92S3ZYFYP/aJessi+220+08_11+600+h+240+dpi.jpg?format=1000w" alt="Headshots"><h3>Headshots</h3><p>Promotional headshots for actors, artists, authors, athletes, CEOs and dozens of other professionals.</p><p style="margin-top:16px"><a class="learn" href="#contact">Learn More</a></p></div><div class="card reveal"><img src="https://images.squarespace-cdn.com/content/v1/548b4b50e4b05d4c203c445d/1418796747267-0OU6ZBGG7AK07DVIPD2I/akVelina+164++05_07+hi+res.jpg?format=1000w" alt="Business and Events"><h3>Business and Events</h3><p>Corporate portraits and special event photography, with loyal corporate clients for decades.</p><p style="margin-top:16px"><a class="learn" href="#contact">Learn More</a></p></div><div class="card reveal"><img src="https://images.squarespace-cdn.com/content/v1/548b4b50e4b05d4c203c445d/1433795404392-2OJS8VLU768QTWLSKNGI/aaAndrew++029++04_10+600+240.jpg?format=1000w" alt="Kids and Families"><h3>Kids and Families</h3><p>Family portraits across multiple generations, plus theatrical production stills.</p><p style="margin-top:16px"><a class="learn" href="#contact">Learn More</a></p></div></div></section>
+
+<section id="about"><div class="about"><div class="panel reveal"><div class="eyebrow">About</div>
+<h2>Thirty years <em>in San Francisco.</em></h2><p>Lois opened her studio in San Francisco and has been in business over 30 years. Her work has been seen on thousands of corporate and individual websites, national TV news billboards, Dolby Labs, Macy's, Tiffany's and numerous book jackets. The studio shares space with the New Conservatory Theatre Center in the Civic Center, with high ceilings, make up rooms and complete privacy.</p></div>
+<div class="imgs"><img class="main" src="https://images.squarespace-cdn.com/content/v1/548b4b50e4b05d4c203c445d/1433794579241-9ZRG61942E9BBDCOJ6EB/aaAnne+072+07_11+600+240.jpg?format=1000w" alt="Lois Tema Photography photograph"><img class="over" src="https://images.squarespace-cdn.com/content/v1/548b4b50e4b05d4c203c445d/1418796769641-YHKAR1819JL9DODLB0H1/bDavid++198++10_09+final.jpg?format=1000w" alt="Lois Tema Photography photograph"></div></div></section>
+
+<section class="band"><div class="eyebrow" style="margin-bottom:34px">Kind Words</div><blockquote>&ldquo;I believe everyone looks good in the right light and my job is finding that light.&rdquo;</blockquote><div class="who">Lois Tema</div></section>
+
+<section class="gallery" id="gallery"><div class="eyebrow" style="text-align:center">Gallery</div>
+<h2>Recent <em>work</em></h2><div class="grid"><img class="reveal" src="https://images.squarespace-cdn.com/content/v1/548b4b50e4b05d4c203c445d/1433893465650-7A6C15J9EBN19R3RPYDL/Delia+121+10_14+240+600.jpg?format=1000w" alt="Lois Tema Photography photograph"><img class="reveal" src="https://images.squarespace-cdn.com/content/v1/548b4b50e4b05d4c203c445d/1433795407862-2LQZD5A1JDOEODH2Y9JB/aaElena+213+05_13+final.jpg?format=1000w" alt="Lois Tema Photography photograph"><img class="reveal" src="https://images.squarespace-cdn.com/content/v1/548b4b50e4b05d4c203c445d/1419984712513-0ZZ7ZKQMQN84I567LE7G/aSteve+232+05_12+high+res.jpg?format=1000w" alt="Lois Tema Photography photograph"><img class="reveal" src="https://images.squarespace-cdn.com/content/v1/548b4b50e4b05d4c203c445d/1433794581253-QDOMQXW1P5C92S3ZYFYP/aJessi+220+08_11+600+h+240+dpi.jpg?format=1000w" alt="Lois Tema Photography photograph"><img class="reveal" src="https://images.squarespace-cdn.com/content/v1/548b4b50e4b05d4c203c445d/1418796747267-0OU6ZBGG7AK07DVIPD2I/akVelina+164++05_07+hi+res.jpg?format=1000w" alt="Lois Tema Photography photograph"><img class="reveal" src="https://images.squarespace-cdn.com/content/v1/548b4b50e4b05d4c203c445d/1433795404392-2OJS8VLU768QTWLSKNGI/aaAndrew++029++04_10+600+240.jpg?format=1000w" alt="Lois Tema Photography photograph"></div></section>
+
+<section class="process" id="process"><div class="eyebrow">The Process</div>
+<h2>Simple, <em>start to finish</em></h2><div class="steps"><div class="reveal"><div class="num">01</div><h3>Prepare together</h3><p>Guidance on clothing and make up before your session.</p></div><div class="reveal"><div class="num">02</div><h3>The session</h3><p>Studio or location photography, directed with care.</p></div><div class="reveal"><div class="num">03</div><h3>Select and retouch</h3><p>Choose your images, then retouching and final output.</p></div></div></section>
+
+<section class="cta" id="contact"><div class="eyebrow">Inquire</div>
+<h2>Update your headshot, <em>or create a new one.</em></h2>
+<a class="btn" href="mailto:Info@LoisTema.com">Start the Conversation</a>
+<p class="contact">415.861.4471 &nbsp;|&nbsp; Info@LoisTema.com</p></section>
+
+<footer><div class="big">Lois Tema</div>
+<p class="meta">Info@LoisTema.com<br>415.861.4471<br>25 Van Ness Avenue, Lower Level, San Francisco, CA 94102. Civic Center, two blocks from Davies Symphony Hall.</p>
+<p class="concept">Concept homepage design prepared for Lois Tema Photography</p></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script>
+if(window.Lenis && !document.body.classList.contains('pdf-mode')){var lenis=new Lenis({duration:1.15});function raf(t){lenis.raf(t);requestAnimationFrame(raf)}requestAnimationFrame(raf)}
+if(window.gsap && window.ScrollTrigger && !document.body.classList.contains('pdf-mode')){gsap.registerPlugin(ScrollTrigger);
+gsap.utils.toArray('.reveal').forEach(function(el){gsap.from(el,{opacity:0,y:36,duration:1,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 88%'}})})}
+</script></body></html>

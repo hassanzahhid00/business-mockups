@@ -1,0 +1,12 @@
+{
+  "name": "Hannah Leigh Photography",
+  "to": "hannahleighbyrne@gmail.com",
+  "subject": "📷 Your wedding page footer still shows a 555 placeholder number",
+  "body": "Hi Hannah,\n\nI was looking at your wedding page and noticed the footer still shows placeholder details: \"123 Bay Street, San Francisco, CA. +1-415-555-1234\". A couple ready to enquire could easily read that as a wrong number and move on.\n\nI redesigned your homepage around your own wedding photos, with your editorial meets documentary approach, clear services, and one simple enquiry path. You can see the live design here:\n{{DESIGN_LINK}}\nIt is also attached as a PDF, so you can view it either way.\n\nI have built photography websites before, including Dossier Studios and Hope Taylor, so I know how much the gallery flow matters.\n\nWould you be open to a short call this week to walk through it?\n\nBest, Hassan",
+  "attachments": [
+    {
+      "file": "pdfs/hannah-leigh-photography.pdf",
+      "name": "Hannah Leigh Photography - Redesigned Homepage.pdf"
+    }
+  ]
+}

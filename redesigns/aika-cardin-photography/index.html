@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aika Cardin Photography Studio | Maternity, Newborn and Family Photographer in Walnut Creek</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ivory:#FAF6EF;--ink:#2E2A24;--deep:#4A4238;--accent:#B98A5E;--pale:#F1E6D8}
+html{scroll-behavior:auto}
+body{font-family:'Jost',sans-serif;font-weight:300;color:var(--ink);background:var(--ivory);line-height:1.85;font-size:17px}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.serif{font-family:'Playfair Display',serif;font-weight:500;line-height:1.15}
+em{font-style:italic}
+.eyebrow{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--accent);margin-bottom:22px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 6vw}
+header{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--ivory);border-bottom:1px solid #E7DECF}
+.header-in{display:flex;align-items:center;justify-content:space-between;padding:18px 6vw;max-width:1400px;margin:0 auto}
+.wordmark{font-family:'Playfair Display',serif;font-size:24px;letter-spacing:.02em}
+nav{display:flex;gap:38px;font-size:11px;letter-spacing:.28em;text-transform:uppercase}
+nav a:hover{color:var(--accent)}
+.btn{display:inline-block;background:var(--accent);color:#FFFDF8;padding:16px 38px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;transition:background .3s,color .3s}
+.btn:hover{background:var(--deep)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--ivory)}
+section{padding:120px 0}
+.hero{padding:170px 0 90px;text-align:center}
+.hero h1{font-size:clamp(44px,6.4vw,84px);max-width:900px;margin:0 auto 26px}
+.hero p{max-width:620px;margin:0 auto 40px}
+.hero-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:70px}
+.collage{display:grid;grid-template-columns:1fr 1.35fr 1fr;gap:22px;align-items:start;max-width:1240px;margin:0 auto;padding:0 6vw}
+.collage figure{overflow:hidden}
+.collage .c1{height:430px;margin-top:70px}
+.collage .c2{height:580px;border-radius:999px 999px 0 0}
+.collage .c3{height:430px;margin-top:70px}
+.statement{text-align:center}
+.statement .col{max-width:680px;margin:0 auto}
+.statement h2{font-size:clamp(34px,4.4vw,54px);margin-bottom:28px}
+.services{background:#FFFDF8}
+.sec-head{text-align:center;margin-bottom:70px}
+.sec-head h2{font-size:clamp(34px,4.4vw,54px)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:44px}
+.svc figure{height:420px;overflow:hidden;margin-bottom:28px}
+.svc h3{font-size:30px;margin-bottom:14px}
+.svc p{margin-bottom:18px}
+.learn{font-size:11px;letter-spacing:.3em;text-transform:uppercase;border-bottom:1px solid var(--accent);padding-bottom:5px;color:var(--accent)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:center}
+.about-panel{background:var(--pale);padding:90px 70px}
+.about-panel h2{font-size:clamp(32px,4vw,50px);margin-bottom:26px}
+.about-panel p{margin-bottom:20px}
+.about-photos{position:relative;height:640px}
+.about-photos .a1{position:absolute;left:-60px;top:0;width:72%;height:520px}
+.about-photos .a2{position:absolute;right:0;bottom:0;width:52%;height:380px;border:14px solid var(--ivory)}
+.testi{background:var(--deep);color:#F5EFE3;text-align:center}
+.testi .eyebrow{color:var(--accent)}
+.quote{max-width:880px;margin:0 auto}
+.quote blockquote{font-family:'Playfair Display',serif;font-size:clamp(26px,3.4vw,42px);line-height:1.4;font-style:italic;margin-bottom:30px}
+.quote cite{font-style:normal;font-size:11px;letter-spacing:.32em;text-transform:uppercase}
+html.js .quote{display:none}
+html.js .quote.active{display:block}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.gallery-grid figure{overflow:hidden}
+.gallery-grid .g1{height:520px}.gallery-grid .g2{height:380px;margin-top:60px}.gallery-grid .g3{height:520px}
+.gallery-grid .g4{height:380px}.gallery-grid .g5{height:520px;margin-top:-60px}.gallery-grid .g6{height:380px}
+.process{background:#FFFDF8;text-align:center}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:50px;margin-top:20px}
+.step .num{font-family:'Playfair Display',serif;font-size:64px;color:var(--accent);line-height:1;margin-bottom:20px}
+.step h3{font-size:27px;margin-bottom:14px}
+.cta{text-align:center;background:var(--pale)}
+.cta h2{font-size:clamp(38px,5.4vw,68px);max-width:820px;margin:0 auto 34px}
+.cta .contact-line{margin-top:34px;font-size:15px;letter-spacing:.06em}
+footer{background:var(--deep);color:#EFE7D8;padding:90px 0 50px;text-align:center}
+footer .fword{font-family:'Playfair Display',serif;font-size:clamp(36px,5vw,60px);margin-bottom:26px}
+footer p{margin-bottom:10px}
+footer .concept{margin-top:44px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.75}
+.reveal{opacity:1}
+@media(max-width:900px){nav{display:none}.svc-grid,.steps,.gallery-grid{grid-template-columns:1fr}.about-grid{grid-template-columns:1fr}.about-photos{height:480px}.about-photos .a1{left:0}.collage{grid-template-columns:1fr}.collage .c1,.collage .c3{margin-top:0;height:340px}.collage .c2{height:440px}section{padding:80px 0}}
+body.pdf-mode header,@media print{header{position:static}}
+body.pdf-mode .reveal,body.pdf-mode *{opacity:1!important;transform:none!important}
+body.pdf-mode .quote{display:block!important;margin-bottom:50px}
+@media print{
+ header{position:static}
+ .reveal,*{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
+ .quote{display:block!important;margin-bottom:50px}
+ section{padding:70px 0}
+ .hero{padding-top:70px}
+}
+</style></head><body>
+<header><div class="header-in"><a class="wordmark" href="#top">Aika Cardin</a>
+<nav><a href="#services">Services</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#process">Process</a></nav>
+<a class="btn" href="#contact">Inquire</a></div></header>
+<main id="top">
+<section class="hero"><div class="eyebrow reveal">Walnut Creek · San Francisco · East Bay</div>
+<h1 class="reveal">Portraits of the people you love, <em>made to be kept</em></h1><p class="reveal">Maternity, newborn, baby, children and family portraits from Aika Cardin's downtown Walnut Creek studio, plus headshots that help you be seen at your best.</p>
+<div class="hero-btns reveal"><a class="btn" href="#contact">Book a Session</a><a class="btn ghost" href="#gallery">View the Gallery</a></div>
+<div class="collage">
+<figure class="c1 reveal"><img src="https://aikacardin.com/wp-content/uploads/2020/06/129.jpg" alt="Aika Cardin Photography Studio photograph"></figure>
+<figure class="c2 reveal"><img src="https://aikacardin.com/wp-content/uploads/2020/05/Wp1-scaled.jpg" alt="Aika Cardin Photography Studio photograph"></figure>
+<figure class="c3 reveal"><img src="https://aikacardin.com/wp-content/uploads/2020/06/20.jpg" alt="Aika Cardin Photography Studio photograph"></figure>
+</div></section>
+<section class="statement"><div class="wrap"><div class="col reveal">
+<div class="eyebrow">Welcome</div><h2>Every session is a <em>custom experience</em></h2><p>Aika specialises in maternity, newborn, baby's first year, children and family portraits, turning family memories into fine art portraits. Voted among the top three family photographers in the East Bay by Bay Area Parent Magazine, and a preferred baby and kids headshot photographer for San Francisco talent agencies.</p>
+</div></div></section>
+<section class="services" id="services"><div class="wrap">
+<div class="sec-head reveal"><div class="eyebrow">Sessions</div><h2>Photography for <em>every chapter</em></h2></div>
+<div class="svc-grid"><article class="svc reveal"><figure><img src="https://aikacardin.com/wp-content/uploads/2020/05/30-1-1.jpg" alt="Maternity and Newborn by Aika Cardin Photography Studio"></figure><h3>Maternity and Newborn</h3><p>Gentle, unhurried sessions that honour the beginning of your baby's story, in studio or outdoors.</p><a class="learn" href="#contact">Learn More</a></article><article class="svc reveal"><figure><img src="https://aikacardin.com/wp-content/uploads/2020/05/18-12.jpg" alt="Children and Family by Aika Cardin Photography Studio"></figure><h3>Children and Family</h3><p>Relaxed family portraits that capture real connection, from baby's first year to full family gatherings.</p><a class="learn" href="#contact">Learn More</a></article><article class="svc reveal"><figure><img src="https://aikacardin.com/wp-content/uploads/2020/05/1-12.jpg" alt="Headshots and Portraits by Aika Cardin Photography Studio"></figure><h3>Headshots and Portraits</h3><p>Competitive headshots for models and professionals, and beautiful portraits for women at every age.</p><a class="learn" href="#contact">Learn More</a></article></div></div></section>
+<section id="about"><div class="wrap"><div class="about-grid">
+<div class="about-panel reveal"><div class="eyebrow">Meet Aika</div><h2>A photographer, <em>and a mother of two</em></h2><p>Based in the East Bay with a portrait studio in downtown Walnut Creek, Aika is a member of PPA (Professional Photographers of America) and WPPI (Wedding and Portrait Photographers International).</p><p>As a busy mom to two kids, she understands your time is precious. Her sessions are efficient, friendly and calm, even with little ones who would rather be anywhere else.</p><p>Rated 4.9 from 129 Google reviews.</p></div>
+<div class="about-photos reveal"><figure class="a1"><img src="https://aikacardin.com/wp-content/uploads/2020/05/A_profileweb-1-754x1024.jpg" alt="Aika Cardin of Aika Cardin Photography Studio"></figure>
+<figure class="a2"><img src="https://aikacardin.com/wp-content/uploads/2020/05/10-14.jpg" alt="Aika Cardin Photography Studio photograph"></figure></div>
+</div></div></section>
+<section class="testi"><div class="wrap"><div class="eyebrow reveal">Kind Words</div><div class="quote"><blockquote>&ldquo;Aika makes the whole process seamless with how efficient and friendly she is. She is able to get priceless shots in a short amount of time with how well she works with kids.&rdquo;</blockquote><cite>Vy</cite></div><div class="quote"><blockquote>&ldquo;Aika produced both formal indoor studio shots as well as fun casual outdoor shots that captured our family's personality, and made us all look great.&rdquo;</blockquote><cite>Juliet</cite></div><div class="quote"><blockquote>&ldquo;We have done our newborn and family photos with her and highly recommend her to anyone who is looking for top notch quality photography.&rdquo;</blockquote><cite>Meera</cite></div></div></section>
+<section id="gallery"><div class="wrap">
+<div class="sec-head reveal"><div class="eyebrow">Portfolio</div><h2>Recent <em>favourites</em></h2></div>
+<div class="gallery-grid"><figure class="g1 reveal"><img src="https://aikacardin.com/wp-content/uploads/2020/05/9-14.jpg" alt="Aika Cardin Photography Studio portfolio photograph"></figure><figure class="g2 reveal"><img src="https://aikacardin.com/wp-content/uploads/2020/05/6-13.jpg" alt="Aika Cardin Photography Studio portfolio photograph"></figure><figure class="g3 reveal"><img src="https://aikacardin.com/wp-content/uploads/2020/05/90-1-1.jpg" alt="Aika Cardin Photography Studio portfolio photograph"></figure><figure class="g4 reveal"><img src="https://aikacardin.com/wp-content/uploads/2020/05/38-8.jpg" alt="Aika Cardin Photography Studio portfolio photograph"></figure><figure class="g5 reveal"><img src="https://aikacardin.com/wp-content/uploads/2020/06/22.jpg" alt="Aika Cardin Photography Studio portfolio photograph"></figure><figure class="g6 reveal"><img src="https://aikacardin.com/wp-content/uploads/2020/06/25.jpg" alt="Aika Cardin Photography Studio portfolio photograph"></figure></div></div></section>
+<section class="process" id="process"><div class="wrap">
+<div class="sec-head reveal"><div class="eyebrow">The Experience</div><h2>Simple, calm, <em>and cared for</em></h2></div>
+<div class="steps"><div class="step reveal"><div class="num">01</div><h3>Say Hello</h3><p>Email Aika with the session you have in mind, and she will help you choose the right fit for your family.</p></div><div class="step reveal"><div class="num">02</div><h3>Your Session</h3><p>A relaxed, guided session in the Walnut Creek studio or at a favourite Bay Area location.</p></div><div class="step reveal"><div class="num">03</div><h3>Your Portraits</h3><p>Choose your favourites and turn them into fine art portraits for your home.</p></div></div></div></section>
+<section class="cta" id="contact"><div class="wrap reveal">
+<div class="eyebrow">Let's Connect</div><h2>Your family, <em>beautifully kept</em></h2>
+<a class="btn" href="mailto:photo@aikacardin.com">Inquire About a Session</a>
+<p class="contact-line">photo@aikacardin.com<br>Downtown Walnut Creek studio, serving San Francisco and the East Bay</p>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="fword">Aika Cardin</div>
+<p>photo@aikacardin.com</p><p>Downtown Walnut Creek studio, serving San Francisco and the East Bay</p>
+<p class="concept">Concept homepage design prepared for Aika Cardin Photography Studio</p></div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script>
+document.documentElement.classList.add('js');
+if(window.Lenis){const lenis=new Lenis({duration:1.15,smoothWheel:true});function raf(t){lenis.raf(t);requestAnimationFrame(raf)}requestAnimationFrame(raf);}
+if(window.gsap&&window.ScrollTrigger){gsap.registerPlugin(ScrollTrigger);
+document.querySelectorAll('.reveal').forEach(function(el){gsap.fromTo(el,{opacity:0,y:36},{opacity:1,y:0,duration:1.1,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 88%'}});});}
+var quotes=document.querySelectorAll('.quote'),qi=0;
+if(quotes.length>1){quotes[0].classList.add('active');setInterval(function(){quotes[qi].classList.remove('active');qi=(qi+1)%quotes.length;quotes[qi].classList.add('active');},6000);}
+else if(quotes.length===1){quotes[0].classList.add('active');}
+</script>
+</body></html>

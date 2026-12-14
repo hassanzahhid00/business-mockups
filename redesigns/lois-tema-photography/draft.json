@@ -1,0 +1,12 @@
+{
+  "name": "Lois Tema Photography",
+  "to": "Info@LoisTema.com",
+  "subject": "📸 Your homepage shows raw photo filenames like \"Delia 121 10_14 240 600.jpg\"",
+  "body": "Hi Lois,\n\nI was looking at your website and noticed your homepage is essentially a photo grid with raw image filenames showing, like \"Delia 121 10_14 240 600.jpg\". There is no headline, no clear list of services, and nothing guiding a visitor to book. Your contact page address is still \"/new-page-1\", and your About page still offers image selection \"online or CD\".\n\nWith over 30 years in San Francisco, your work deserves a homepage that says so. I redesigned yours here:\n\n{{DESIGN_LINK}}\n\nThe same design is attached as a PDF too.\n\nI have built photography websites like Dossier Studios and Hope Taylor, so this style is familiar ground.\n\nHappy to walk you through it on a short call.\n\nBest, Hassan",
+  "attachments": [
+    {
+      "file": "pdfs/lois-tema-photography.pdf",
+      "name": "Lois Tema Photography - Redesigned Homepage.pdf"
+    }
+  ]
+}

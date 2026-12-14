@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Schumacher Photography | San Francisco Family Photography</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ivory:#FAF6EF;--deep:#2B2723;--accent:#A98B6D;--pale:#ECE5DA;--ink:#2E2A25}
+body{font-family:'Jost',sans-serif;background:var(--ivory);color:var(--ink);font-weight:300;line-height:1.85}
+img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(1);}
+h1,h2,h3,.serif{font-family:'Playfair Display',serif;font-weight:500;line-height:1.15}
+em{font-style:italic}
+.eyebrow{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+header{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:20px 4vw;background:rgba(250,246,239,.94);border-bottom:1px solid #E7DCCB}
+.wordmark{font-family:'Playfair Display',serif;font-size:22px;letter-spacing:.04em;color:var(--deep);text-decoration:none}
+nav{display:flex;gap:34px;align-items:center}
+nav a{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+.btn{display:inline-block;background:var(--accent);color:#fff!important;padding:15px 34px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;text-decoration:none;transition:filter .3s,background .3s}
+.btn:hover{filter:brightness(1.12)}
+.btn.ghost{background:transparent;color:var(--deep)!important;border:1px solid var(--deep)}
+.btn.ghost:hover{background:var(--deep);color:#fff!important}
+section{padding:110px 4vw}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{padding-top:170px;text-align:center}
+.hero h1{font-size:clamp(42px,6.2vw,84px);color:var(--deep);max-width:900px;margin:0 auto 24px}
+.hero p{max-width:620px;margin:0 auto 36px;font-size:17px}
+.collage{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:22px;max-width:1180px;margin:60px auto 0;align-items:start}
+.collage figure{height:460px}
+.collage figure:nth-child(2){height:560px;margin-top:-40px}
+.collage .arch{border-radius:999px 999px 0 0;overflow:hidden}
+.statement{text-align:center}
+.statement .col{max-width:680px;margin:0 auto}
+.statement h2,.sec-head h2{font-size:clamp(34px,4.4vw,56px);color:var(--deep);margin-bottom:24px}
+.sec-head{text-align:center;max-width:720px;margin:0 auto 60px}
+.services{background:#fff}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:44px}
+.svc figure{height:380px;margin-bottom:26px;overflow:hidden}
+.svc h3{font-size:28px;color:var(--deep);margin-bottom:12px}
+.svc p{margin-bottom:16px}
+.learn{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--deep);text-decoration:underline;text-underline-offset:6px}
+.about{padding:0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;min-height:640px}
+.about-text{background:var(--pale);padding:110px 7vw;display:flex;flex-direction:column;justify-content:center}
+.about-text h2{font-size:clamp(34px,4vw,52px);color:var(--deep);margin-bottom:22px}
+.about-photos{position:relative;min-height:640px}
+.about-photos .main{position:absolute;inset:0}
+.about-photos .overlap{position:absolute;width:46%;height:52%;left:-12%;bottom:8%;border:10px solid var(--ivory)}
+.band{background:var(--deep);color:#F5EFE3;text-align:center;padding:120px 4vw}
+.band .quote{font-family:'Playfair Display',serif;font-size:clamp(30px,4.2vw,54px);line-height:1.3;max-width:920px;margin:0 auto 26px}
+.band .attr{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--accent)}
+.band .rating{font-family:'Playfair Display',serif;font-size:clamp(44px,6vw,76px)}
+.t-slide{display:none}.t-slide.active{display:block}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.gallery-grid figure{height:420px;overflow:hidden}
+.gallery-grid figure:nth-child(2),.gallery-grid figure:nth-child(5){margin-top:44px}
+.process{background:#fff;text-align:center}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:44px;max-width:1080px;margin:0 auto}
+.step .num{font-family:'Playfair Display',serif;font-style:italic;font-size:64px;color:var(--accent);margin-bottom:14px}
+.step h3{font-size:25px;color:var(--deep);margin-bottom:10px}
+.cta{text-align:center;background:var(--pale)}
+.cta h2{font-size:clamp(40px,5.6vw,74px);color:var(--deep);margin-bottom:20px}
+.cta .contact-line{margin-top:30px;font-size:15px;letter-spacing:.12em}
+.cta .contact-line a{color:var(--deep)}
+footer{background:var(--deep);color:#EFE7D8;padding:90px 4vw 50px;text-align:center}
+footer .fword{font-family:'Playfair Display',serif;font-size:clamp(34px,5vw,60px);margin-bottom:20px}
+footer a{color:#EFE7D8}
+footer .fmeta{font-size:12px;letter-spacing:.24em;text-transform:uppercase;line-height:2.2}
+footer .concept{margin-top:44px;font-size:12px;opacity:.75;letter-spacing:.08em}
+@media(max-width:860px){nav a:not(.btn){display:none}.collage,.svc-grid,.steps,.gallery-grid{grid-template-columns:1fr}.collage figure,.collage figure:nth-child(2){height:380px;margin-top:0}.about-grid{grid-template-columns:1fr}.about-photos{min-height:460px}.about-photos .overlap{left:4%}.gallery-grid figure:nth-child(2),.gallery-grid figure:nth-child(5){margin-top:0}section{padding:70px 6vw}}
+body.pdf-mode header,@media print{header{position:static!important}}
+body.pdf-mode *,body.pdf-mode *::before,body.pdf-mode *::after{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
+@media print{*{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}header{position:static!important}.t-slide{display:block!important;margin-bottom:30px}section,.band{padding:60px 4vw}}
+</style></head><body>
+<header><a class="wordmark" href="#top">Schumacher</a><nav><a href="#services">Services</a><a href="#about">About</a><a href="#gallery">Gallery</a><a class="btn" href="#contact">Book a Session</a></nav></header>
+<section class="hero" id="top"><div class="eyebrow reveal">Fine-Art Family Portraiture &middot; San Francisco</div><h1 class="reveal">You deserve <em>amazing photographs</em></h1><p class="reveal">Black and white family portraits by Eric Schumacher, made to be treasured for decades and handed down through generations.</p><div class="reveal"><a class="btn" href="#contact">Book a Session</a> <a class="btn ghost" href="#gallery">View Gallery</a></div>
+<div class="collage"><figure class="reveal"><img src="https://images.squarespace-cdn.com/content/v1/5f58390e6ff8d01c2185b093/1601745244095-YW6UCEC864IBIVO4PX5K/Schumacher-40.jpg" alt="Schumacher Photography photograph"></figure><figure class="arch reveal"><img src="https://images.squarespace-cdn.com/content/v1/5f58390e6ff8d01c2185b093/1601745152950-8VBSJ2VDYUF2SXNW7FE7/Schumacher-8.jpg" alt="Schumacher Photography photograph"></figure><figure class="reveal"><img src="https://images.squarespace-cdn.com/content/v1/5f58390e6ff8d01c2185b093/1601745244970-MBLGUQUQ2FKNVJQD0GP2/Schumacher-42.jpg" alt="Schumacher Photography photograph"></figure></div></section>
+<section class="statement"><div class="col reveal"><div class="eyebrow">Family Photography</div><h2>Portraits that capture <em>the spirit of your children</em></h2><p>Families return to Eric again and again, from a baby&rsquo;s first year to three generations in one frame. His sessions are relaxed and fun, and the finished portraits are works of art for the walls of your home.</p></div></section>
+<section class="services" id="services"><div class="wrap"><div class="sec-head reveal"><div class="eyebrow">Services</div><h2>Photography for <em>every generation</em></h2></div><div class="svc-grid"><div class="svc reveal"><figure><img src="https://images.squarespace-cdn.com/content/v1/5f58390e6ff8d01c2185b093/1601745245289-3VICWNEAIN8T30BJN2AK/Schumacher-29.jpg" alt="Family Portraits"></figure><h3>Family Portraits</h3><p>Timeless black and white portraits of the people you love most, created in the studio and finished to be treasured for decades.</p><a class="learn" href="#contact">Learn More</a></div><div class="svc reveal"><figure><img src="https://images.squarespace-cdn.com/content/v1/5f58390e6ff8d01c2185b093/1610569576893-1R0K09KP1LBFMMZOJ7UW/Schumacher-161.jpg" alt="Children"></figure><h3>Children</h3><p>Eric photographs your daughter or son the way you see them, capturing the essence and happiness of childhood as it really is.</p><a class="learn" href="#contact">Learn More</a></div><div class="svc reveal"><figure><img src="https://images.squarespace-cdn.com/content/v1/5f58390e6ff8d01c2185b093/1603999701816-4UBE8R9VHZ03EL2YGGUQ/schuphotoweb-226.jpg" alt="Generations"></figure><h3>Generations</h3><p>Three generations, one frame. Portraits that hold a whole family story, and keep families coming back for more.</p><a class="learn" href="#contact">Learn More</a></div></div></div></section>
+<section class="about" id="about"><div class="about-grid"><div class="about-text reveal"><div class="eyebrow">About</div><h2>About <em>Eric Schumacher</em></h2><p>From his studio at 1250 Missouri Street in San Francisco, Eric creates family portraits clients describe as extraordinary, stunning and beyond compare. Many families have trusted him multiple times over the years.</p><p style="margin-top:16px">The experience is part of the art: a relaxed session, then choosing your favourites together in the studio, with professionalism and enthusiasm from start to finish.</p></div><div class="about-photos"><figure class="main"><img src="https://images.squarespace-cdn.com/content/v1/5f58390e6ff8d01c2185b093/1603999735566-37339N03ZJBJW8A5C8U1/schuphotoweb-227.jpg" alt="Schumacher Photography photograph"></figure><figure class="overlap"><img src="https://images.squarespace-cdn.com/content/v1/5f58390e6ff8d01c2185b093/1604001397600-UJ6Y74MMX608MF5LHD21/SchumacherPhotoWeb-9.jpg" alt="Schumacher Photography photograph"></figure></div></div></section>
+<section class="band"><div class="eyebrow">Kind Words</div><div class="t-slide active"><p class="quote">&ldquo;Eric photographs my daughter the way I see her.&rdquo;</p><p class="attr">Beth Barrett</p></div><div class="t-slide"><p class="quote">&ldquo;Eric has an uncanny ability to capture the essence of you and your family. The pictures he took of my family are extraordinary and will be treasured for decades to come.&rdquo;</p><p class="attr">Cara France</p></div><div class="t-slide"><p class="quote">&ldquo;Eric has photographed three generations of our family beautifully. He captures the best of us. We keep coming back for more.&rdquo;</p><p class="attr">Patricia Perry</p></div></section>
+<section id="gallery"><div class="wrap"><div class="sec-head reveal"><div class="eyebrow">Gallery</div><h2>Works of <em>art</em></h2></div><div class="gallery-grid"><figure class="reveal"><img src="https://images.squarespace-cdn.com/content/v1/5f58390e6ff8d01c2185b093/1604001418980-AG9JGUHUBDPOWBOLBULP/SchumacherPhotoWeb-114.jpg" alt="Schumacher Photography photograph"></figure><figure class="reveal"><img src="https://images.squarespace-cdn.com/content/v1/5f58390e6ff8d01c2185b093/1603999301918-JOOCD020PL5FOO3HOHCK/SchuWEBphotos-504.jpg" alt="Schumacher Photography photograph"></figure><figure class="reveal"><img src="https://images.squarespace-cdn.com/content/v1/5f58390e6ff8d01c2185b093/1603999321726-J4UVQNW28Q1ABF947XHA/schuphotoweb-233.jpg" alt="Schumacher Photography photograph"></figure><figure class="reveal"><img src="https://images.squarespace-cdn.com/content/v1/5f58390e6ff8d01c2185b093/1603999594007-YJM4RSGT5DRILXPCI4QQ/schuphotoweb-216.jpg" alt="Schumacher Photography photograph"></figure><figure class="reveal"><img src="https://images.squarespace-cdn.com/content/v1/5f58390e6ff8d01c2185b093/1603999625355-AT1FSYF58D5Q943WZ03M/SchumacherPhotoWeb-7.jpg" alt="Schumacher Photography photograph"></figure><figure class="reveal"><img src="https://images.squarespace-cdn.com/content/v1/5f58390e6ff8d01c2185b093/1603750363392-3RW0TPKENB77SD6PFC9H/Schumacher-190.jpg" alt="Schumacher Photography photograph"></figure></div></div></section>
+<section class="process"><div class="sec-head reveal"><div class="eyebrow">The Process</div><h2>From session to <em>heirloom</em></h2></div><div class="steps"><div class="step reveal"><div class="num">01</div><h3>Book Your Session</h3><p>Call or email the studio to plan your family portrait session in San Francisco.</p></div><div class="step reveal"><div class="num">02</div><h3>Relaxed and Fun</h3><p>A session families describe as relaxed and fun, never rushed, capturing real expressions and real happiness.</p></div><div class="step reveal"><div class="num">03</div><h3>Choose Your Favourites</h3><p>View your portraits in the studio with Eric and pick the frames that will live on your walls for decades.</p></div></div></section>
+<section class="cta" id="contact"><div class="eyebrow reveal">1250 Missouri Street, San Francisco</div><h2 class="reveal">Your family, <em>beautifully remembered</em></h2><p class="reveal" style="max-width:560px;margin:0 auto 34px">Book a session with Eric and create the portraits your family will treasure for generations.</p><a class="btn reveal" href="mailto:eric@schumacherphotography.com">Book a Session</a><p class="contact-line reveal"><a href="mailto:eric@schumacherphotography.com">eric@schumacherphotography.com</a> &middot; <a href="tel:+14155966695">415-596-6695</a></p></section>
+<footer><div class="fword">Schumacher</div><p class="fmeta">1250 Missouri Street, #106, San Francisco, CA 94107<br><a href="mailto:eric@schumacherphotography.com">eric@schumacherphotography.com</a> &middot; <a href="tel:+14155966695">415-596-6695</a></p><p class="concept">Concept homepage design prepared for Schumacher Photography</p></footer>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script>
+if(window.Lenis){var lenis=new Lenis({duration:1.15});function raf(t){lenis.raf(t);requestAnimationFrame(raf)}requestAnimationFrame(raf)}
+if(window.gsap&&window.ScrollTrigger){gsap.registerPlugin(ScrollTrigger);gsap.utils.toArray('.reveal').forEach(function(el){gsap.from(el,{opacity:0,y:34,duration:1,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 88%'}})})}
+var slides=document.querySelectorAll('.t-slide');if(slides.length>1){var i=0;setInterval(function(){slides[i].classList.remove('active');i=(i+1)%slides.length;slides[i].classList.add('active')},5200)}
+</script></body></html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Elisa Cicinelli Photography | Concept Homepage</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ivory:#FAF6EF;--deep:#43332E;--accent:#C08A6B;--pale:#F0E4DA;--ink:#2B2622}
+body{background:var(--ivory);color:var(--ink);font-family:Jost,Inter,sans-serif;font-weight:300;line-height:1.8}
+h1,h2,h3,.serif{font-family:'Playfair Display',serif;font-weight:500;line-height:1.15}
+em{font-style:italic}
+.eyebrow{text-transform:uppercase;letter-spacing:.32em;font-size:11px;color:var(--accent);font-weight:500}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 5vw;background:var(--ivory)}
+.wordmark{font-family:'Playfair Display',serif;font-size:26px;letter-spacing:.04em}
+nav{display:flex;gap:34px;text-transform:uppercase;letter-spacing:.28em;font-size:11px}
+nav a{color:var(--ink);text-decoration:none}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;text-transform:uppercase;letter-spacing:.28em;font-size:11px;padding:16px 34px;font-weight:500}
+.btn:hover{background:var(--deep)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--ivory)}
+section{padding:110px 5vw}
+.hero{text-align:center;padding-top:60px}
+.hero h1{font-size:clamp(44px,6vw,84px);max-width:900px;margin:24px auto}
+.hero p{max-width:620px;margin:0 auto 36px;font-size:18px}
+.collage{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:18px;max-width:1200px;margin:60px auto 0;align-items:end}
+.collage img{width:100%;height:520px;object-fit:cover;display:block}
+.collage img.mid{height:640px}
+.statement{text-align:center}
+.statement .col{max-width:680px;margin:0 auto}
+.statement h2{font-size:clamp(34px,4.4vw,56px);margin:20px 0 26px}
+.statement p{font-size:18px;line-height:2}
+.services{background:var(--pale)}
+.services h2,.gallery h2,.process h2{text-align:center;font-size:clamp(34px,4.4vw,54px);margin-bottom:60px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:44px;max-width:1200px;margin:0 auto}
+.card img{width:100%;height:420px;object-fit:cover;display:block;margin-bottom:26px}
+.card h3{font-size:28px;margin-bottom:12px}
+.learn{text-transform:uppercase;letter-spacing:.3em;font-size:11px;color:var(--ink);text-underline-offset:6px;font-weight:500}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:0;max-width:1240px;margin:0 auto;align-items:center}
+.about .panel{background:var(--pale);padding:80px 64px}
+.about h2{font-size:clamp(34px,4vw,52px);margin:18px 0 24px}
+.about .imgs{position:relative}
+.about .imgs img.main{width:100%;height:680px;object-fit:cover;display:block}
+.about .imgs img.over{position:absolute;left:-70px;bottom:-50px;width:300px;height:380px;object-fit:cover;border:12px solid var(--ivory)}
+.band{background:var(--deep);color:var(--ivory);text-align:center}
+.band blockquote{font-family:'Playfair Display',serif;font-size:clamp(30px,4vw,52px);line-height:1.35;max-width:900px;margin:0 auto 28px}
+.band .who{text-transform:uppercase;letter-spacing:.3em;font-size:11px;color:var(--accent)}
+.band .rating{font-family:'Playfair Display',serif;font-size:110px;line-height:1}
+.gallery .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1200px;margin:0 auto}
+.gallery img{width:100%;height:440px;object-fit:cover;display:block}
+.gallery img:nth-child(2){margin-top:48px}.gallery img:nth-child(5){margin-top:48px}
+.process{background:var(--pale);text-align:center}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:44px;max-width:1100px;margin:0 auto;text-align:center}
+.num{font-family:'Playfair Display',serif;font-style:italic;font-size:56px;color:var(--accent)}
+.steps h3{font-size:26px;margin:14px 0 10px}
+.cta{text-align:center}
+.cta h2{font-size:clamp(40px,5.6vw,76px);margin-bottom:36px}
+.cta .contact{margin-top:30px;font-size:18px}
+footer{background:var(--deep);color:var(--ivory);padding:90px 5vw 50px;text-align:center}
+footer .big{font-family:'Playfair Display',serif;font-size:clamp(40px,6vw,80px);margin-bottom:24px}
+footer a{color:var(--ivory)}
+footer .meta{line-height:2.1}
+footer .concept{margin-top:44px;text-transform:uppercase;letter-spacing:.28em;font-size:10px;opacity:.75}
+@media(max-width:900px){nav{display:none}.collage,.grid3,.steps,.gallery .grid{grid-template-columns:1fr}.about{grid-template-columns:1fr}.collage img,.collage img.mid{height:420px}.about .imgs img.over{position:static;border:none;width:100%}}
+body.pdf-mode header,@media print{header{position:static!important}}
+body.pdf-mode *,body.pdf-mode .reveal{opacity:1!important;transform:none!important}
+@media print{*{opacity:1!important;transform:none!important}header{position:static!important}section{padding:60px 5vw}}
+</style></head><body>
+<header><div class="wordmark">Elisa Cicinelli</div>
+<nav><a href="#services">Services</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#process">Process</a></nav>
+<a class="btn" href="#contact">Inquire</a></header>
+
+<section class="hero"><div class="eyebrow">San Francisco Bay Area</div>
+<h1>Portraits that feel polished, <em>current, unmistakably you.</em></h1><p>Personal branding, headshots, beauty and boudoir, inspired by fashion and lifestyle, from a private artist-loft studio in San Francisco.</p>
+<a class="btn" href="#contact">Book a Session</a> <a class="btn ghost" href="#gallery">View Gallery</a>
+<div class="collage"><img src="https://static.wixstatic.com/media/34c1c4_8fec7ce24d354b4fa6ac938fb3f3bf6d~mv2_d_2350_3459_s_2.jpg/v1/fill/w_900,h_1100,al_c,q_85,enc_auto/34c1c4_8fec7ce24d354b4fa6ac938fb3f3bf6d.jpg" alt="Elisa Cicinelli Photography photograph"><img class="mid" src="https://static.wixstatic.com/media/34c1c4_62e5b304a1bb4e688a592ecdd8e80cc0~mv2_d_3000_3283_s_4_2.jpg/v1/fill/w_900,h_1100,al_c,q_85,enc_auto/34c1c4_62e5b304a1bb4e688a592ecdd8e80cc0.jpg" alt="Elisa Cicinelli Photography photograph"><img src="https://static.wixstatic.com/media/34c1c4_c12b3bf04a794e68a9de53779691f50c~mv2_d_3000_2882_s_4_2.jpg/v1/fill/w_900,h_1100,al_c,q_85,enc_auto/34c1c4_c12b3bf04a794e68a9de53779691f50c.jpg" alt="Elisa Cicinelli Photography photograph"></div>
+</section>
+
+<section class="statement"><div class="col reveal"><div class="eyebrow">Welcome</div>
+<h2>Every session planned, <em>every detail directed.</em></h2><p>Sessions begin with a complimentary phone consultation, then wardrobe, location and theme planning. On the day, relax with hair and makeup by an in-house stylist while Elisa maps out your shoot.</p></div></section>
+
+<section class="services" id="services"><div class="eyebrow" style="text-align:center">Services</div>
+<h2>What we <em>photograph</em></h2><div class="grid3"><div class="card reveal"><img src="https://static.wixstatic.com/media/34c1c4_6841e7cabbf4468aab44c55ad9febae7~mv2_d_2400_2665_s_4_2.jpg/v1/fill/w_900,h_1100,al_c,q_85,enc_auto/34c1c4_6841e7cabbf4468aab44c55ad9febae7.jpg" alt="Personal Branding"><h3>Personal Branding</h3><p>A folio of images that says who you are, not a cookie cutter photo on a white background.</p><p style="margin-top:16px"><a class="learn" href="#contact">Learn More</a></p></div><div class="card reveal"><img src="https://static.wixstatic.com/media/34c1c4_b4444ed027aa44b68f721905c37993fd~mv2_d_2999_1999_s_2.jpg/v1/fill/w_1000,h_760,al_c,q_85,enc_auto/34c1c4_b4444ed027aa44b68f721905c37993fd.jpg" alt="Headshots"><h3>Headshots</h3><p>Corporate, team and actor headshots for LinkedIn, realtors, attorneys, startups and executives.</p><p style="margin-top:16px"><a class="learn" href="#contact">Learn More</a></p></div><div class="card reveal"><img src="https://static.wixstatic.com/media/34c1c4_1f81de247e254999b827462349be6af8~mv2.jpg/v1/fill/w_900,h_1100,al_c,q_85,enc_auto/34c1c4_1f81de247e254999b827462349be6af8.jpg" alt="Beauty and Boudoir"><h3>Beauty and Boudoir</h3><p>A full-service boutique studio experience, because every woman deserves to look and feel beautiful.</p><p style="margin-top:16px"><a class="learn" href="#contact">Learn More</a></p></div></div></section>
+
+<section id="about"><div class="about"><div class="panel reveal"><div class="eyebrow">About</div>
+<h2>Hello friend, <em>I am Elisa.</em></h2><p>Elisa Cicinelli is a portrait photographer who owns a full-service boutique studio in San Francisco, specializing in beauty, boudoir, personal branding, families and generations. Sessions take place primarily in her private artist-loft portrait studio, with occasional location shoots by arrangement, by appointment only.</p></div>
+<div class="imgs"><img class="main" src="https://static.wixstatic.com/media/34c1c4_877e99a172524503ab59f59de85d14e4~mv2.jpg/v1/fill/w_900,h_1100,al_c,q_85,enc_auto/34c1c4_877e99a172524503ab59f59de85d14e4.jpg" alt="Elisa Cicinelli Photography photograph"><img class="over" src="https://static.wixstatic.com/media/34c1c4_b9baa4e2468f4620961f945659293a09~mv2_d_7200_3600_s_4_2.jpg/v1/fill/w_1400,h_800,al_c,q_85,enc_auto/34c1c4_b9baa4e2468f4620961f945659293a09.jpg" alt="Elisa Cicinelli Photography photograph"></div></div></section>
+
+<section class="band"><div class="eyebrow" style="margin-bottom:34px">Kind Words</div><blockquote>&ldquo;I cannot say enough wonderful things about Elisa. She was able to direct me in such a natural way and I immediately felt comfortable.&rdquo;</blockquote><div class="who">Bianca, corporate and acting headshots</div></section>
+
+<section class="gallery" id="gallery"><div class="eyebrow" style="text-align:center">Gallery</div>
+<h2>Recent <em>work</em></h2><div class="grid"><img class="reveal" src="https://static.wixstatic.com/media/34c1c4_8fec7ce24d354b4fa6ac938fb3f3bf6d~mv2_d_2350_3459_s_2.jpg/v1/fill/w_900,h_1100,al_c,q_85,enc_auto/34c1c4_8fec7ce24d354b4fa6ac938fb3f3bf6d.jpg" alt="Elisa Cicinelli Photography photograph"><img class="reveal" src="https://static.wixstatic.com/media/34c1c4_62e5b304a1bb4e688a592ecdd8e80cc0~mv2_d_3000_3283_s_4_2.jpg/v1/fill/w_900,h_1100,al_c,q_85,enc_auto/34c1c4_62e5b304a1bb4e688a592ecdd8e80cc0.jpg" alt="Elisa Cicinelli Photography photograph"><img class="reveal" src="https://static.wixstatic.com/media/34c1c4_c12b3bf04a794e68a9de53779691f50c~mv2_d_3000_2882_s_4_2.jpg/v1/fill/w_900,h_1100,al_c,q_85,enc_auto/34c1c4_c12b3bf04a794e68a9de53779691f50c.jpg" alt="Elisa Cicinelli Photography photograph"><img class="reveal" src="https://static.wixstatic.com/media/34c1c4_6841e7cabbf4468aab44c55ad9febae7~mv2_d_2400_2665_s_4_2.jpg/v1/fill/w_900,h_1100,al_c,q_85,enc_auto/34c1c4_6841e7cabbf4468aab44c55ad9febae7.jpg" alt="Elisa Cicinelli Photography photograph"><img class="reveal" src="https://static.wixstatic.com/media/34c1c4_b4444ed027aa44b68f721905c37993fd~mv2_d_2999_1999_s_2.jpg/v1/fill/w_1000,h_760,al_c,q_85,enc_auto/34c1c4_b4444ed027aa44b68f721905c37993fd.jpg" alt="Elisa Cicinelli Photography photograph"><img class="reveal" src="https://static.wixstatic.com/media/34c1c4_1f81de247e254999b827462349be6af8~mv2.jpg/v1/fill/w_900,h_1100,al_c,q_85,enc_auto/34c1c4_1f81de247e254999b827462349be6af8.jpg" alt="Elisa Cicinelli Photography photograph"></div></section>
+
+<section class="process" id="process"><div class="eyebrow">The Process</div>
+<h2>Simple, <em>start to finish</em></h2><div class="steps"><div class="reveal"><div class="num">01</div><h3>Complimentary consultation</h3><p>A phone call to learn exactly what photography you need.</p></div><div class="reveal"><div class="num">02</div><h3>Plan and shoot</h3><p>Wardrobe and mood board planned, hair and makeup in studio, then the shoot.</p></div><div class="reveal"><div class="num">03</div><h3>The big reveal</h3><p>View your retouched images in person and choose your collections.</p></div></div></section>
+
+<section class="cta" id="contact"><div class="eyebrow">Inquire</div>
+<h2>Book your complimentary <em>consultation.</em></h2>
+<a class="btn" href="mailto:elisacicinelli@gmail.com">Start the Conversation</a>
+<p class="contact">(415) 775-8944 &nbsp;|&nbsp; elisacicinelli@gmail.com</p></section>
+
+<footer><div class="big">Elisa Cicinelli</div>
+<p class="meta">elisacicinelli@gmail.com<br>(415) 775-8944<br>Private artist-loft portrait studio in San Francisco, serving the Bay Area. By appointment only, 9:00 a.m. to 5:00 p.m.</p>
+<p class="concept">Concept homepage design prepared for Elisa Cicinelli Photography</p></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script>
+if(window.Lenis && !document.body.classList.contains('pdf-mode')){var lenis=new Lenis({duration:1.15});function raf(t){lenis.raf(t);requestAnimationFrame(raf)}requestAnimationFrame(raf)}
+if(window.gsap && window.ScrollTrigger && !document.body.classList.contains('pdf-mode')){gsap.registerPlugin(ScrollTrigger);
+gsap.utils.toArray('.reveal').forEach(function(el){gsap.from(el,{opacity:0,y:36,duration:1,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 88%'}})})}
+</script></body></html>
