@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-14T21:46:39Z",
-  "lastRunNote": "Send run: lead=next batch, override=True",
+  "lastRunAt": "2026-12-15T11:02:16Z",
+  "lastRunNote": "Send run: lead=next batch, override=False",
   "log": [
     {
       "date": "2026-11-03",
