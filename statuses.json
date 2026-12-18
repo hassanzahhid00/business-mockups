@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-18T18:29:27Z",
+  "lastRunAt": "2026-12-18T20:17:06Z",
   "lastRunNote": "Send run: lead=next batch, override=False",
   "log": [
     {
@@ -601,6 +601,66 @@
       "to": "mike@dubnoffphoto.com",
       "date": "2026-12-15",
       "via": "github-actions"
+    },
+    {
+      "name": "Peach State Pool Service & Builders",
+      "to": "info@peachstatepool.com",
+      "date": "2026-12-19",
+      "via": "github-actions"
+    },
+    {
+      "name": "Sunny Breeze Pool and Spa Service",
+      "to": "sunnybreezepools@gmail.com",
+      "date": "2026-12-19",
+      "via": "github-actions"
+    },
+    {
+      "name": "Beyond X Pool Cleaning and Repair LLC",
+      "to": "beyondxpools@gmail.com",
+      "date": "2026-12-19",
+      "via": "github-actions"
+    },
+    {
+      "name": "Penguin Pools Co.",
+      "to": "penguinpoolsco@gmail.com",
+      "date": "2026-12-19",
+      "via": "github-actions"
+    },
+    {
+      "name": "Pamlico Pool Company",
+      "to": "office@pamlicopools.com",
+      "date": "2026-12-19",
+      "via": "github-actions"
+    },
+    {
+      "name": "Resolution Pool Service",
+      "to": "resolutionpoolservice@gmail.com",
+      "date": "2026-12-19",
+      "via": "github-actions"
+    },
+    {
+      "name": "Les Wade Pools",
+      "to": "LesWadePools@gmail.com",
+      "date": "2026-12-19",
+      "via": "github-actions"
+    },
+    {
+      "name": "Professional Pool Services of Central Florida",
+      "to": "scott@heypoolman.com",
+      "date": "2026-12-19",
+      "via": "github-actions"
+    },
+    {
+      "name": "E and E Pool Construction LLC",
+      "to": "eandepools0@gmail.com",
+      "date": "2026-12-19",
+      "via": "github-actions"
+    },
+    {
+      "name": "Signature Pools & Spa, Inc.",
+      "to": "rsmellon@comcast.net",
+      "date": "2026-12-19",
+      "via": "github-actions"
     }
   ],
   "overrides": {
@@ -673,7 +733,17 @@
     "Aika Cardin Photography Studio": "sent",
     "Arjay Moreno Photography": "sent",
     "Iryna Rakivnenko Photography": "sent",
-    "Dubnoff Wedding Photography": "sent"
+    "Dubnoff Wedding Photography": "sent",
+    "Peach State Pool Service & Builders": "sent",
+    "Sunny Breeze Pool and Spa Service": "sent",
+    "Beyond X Pool Cleaning and Repair LLC": "sent",
+    "Penguin Pools Co.": "sent",
+    "Pamlico Pool Company": "sent",
+    "Resolution Pool Service": "sent",
+    "Les Wade Pools": "sent",
+    "Professional Pool Services of Central Florida": "sent",
+    "E and E Pool Construction LLC": "sent",
+    "Signature Pools & Spa, Inc.": "sent"
   },
   "sentCounts": {
     "2026-11-03": 6,
@@ -702,6 +772,7 @@
     "2026-11-17": 30,
     "2026-11-18": 15,
     "2026-12-07": 10,
-    "2026-12-15": 20
+    "2026-12-15": 20,
+    "2026-12-19": 10
   }
 }
