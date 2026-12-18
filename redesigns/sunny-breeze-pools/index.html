@@ -618,21 +618,23 @@ cv.parentElement.addEventListener('pointermove',e=>{
 })(0);
 </script>
 
-<!-- Mobile menu, JAC Designs pattern: logo left, hamburger right, inset rounded panel -->
+<!-- Mobile menu v2, JAC Designs pattern: logo left, hamburger right, inset rounded panel -->
 <style>
 .mm-burger{display:none}
 .mm-overlay{display:none}
 @media(max-width:920px){
 .mm-hide{display:none!important}
-.mm-burger{display:flex;align-items:center;justify-content:center;width:48px;height:48px;flex:none;margin-left:auto;border-radius:50%;border:1.5px solid currentColor;background:transparent;cursor:pointer;padding:0;position:relative;z-index:5}
-.mm-burger span{display:block;width:20px;height:2px;border-radius:2px;background:currentColor;position:absolute;left:50%;transform:translateX(-50%);transition:.35s}
-.mm-burger span:nth-child(1){top:17px}.mm-burger span:nth-child(2){top:23px}.mm-burger span:nth-child(3){top:29px}
+.mm-bar{display:flex!important;align-items:center!important;justify-content:space-between!important;width:100%!important;gap:14px}
+.mm-burger{display:flex;align-items:center;justify-content:center;width:48px;height:48px;flex:none;margin-left:auto;border-radius:50%;border:1.5px solid currentColor;background:transparent;cursor:pointer;padding:0;position:relative;color:#f7f1e5}
+.mm-burger span{display:block;width:20px;height:2px;border-radius:2px;background:currentColor;position:absolute;left:50%;transform:translateX(-50%)}
+.mm-burger span:nth-child(1){top:16px}.mm-burger span:nth-child(2){top:22px}.mm-burger span:nth-child(3){top:28px}
 .mm-overlay{display:flex;flex-direction:column;position:fixed;inset:12px;z-index:9999;background:#fff6e8;color:#173f3a;border-radius:28px;box-shadow:0 40px 100px rgba(0,0,0,.45);opacity:0;pointer-events:none;transform:translateY(14px) scale(.985);transition:opacity .45s cubic-bezier(.16,1,.3,1),transform .45s cubic-bezier(.16,1,.3,1);overflow:hidden}
 .mm-overlay.open{opacity:1;pointer-events:auto;transform:none}
 .mm-top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 22px;border-bottom:1px solid color-mix(in srgb,#173f3a 14%,transparent)}
-.mm-logo{display:flex;align-items:center;gap:10px;min-width:0;font-weight:700}
-.mm-logo img{max-height:44px;width:auto;max-width:170px;object-fit:contain}
-.mm-closewrap{display:flex;align-items:center;gap:10px;background:none;border:0;cursor:pointer;color:#173f3a;padding:0}
+.mm-logo{display:flex;align-items:center;min-width:0;overflow:hidden}
+.mm-logo a{display:flex;align-items:center;gap:10px;text-decoration:none;color:#173f3a;font-weight:700;white-space:nowrap}
+.mm-logo img{max-height:44px;width:auto;max-width:160px;object-fit:contain}
+.mm-closewrap{display:flex;align-items:center;gap:10px;background:none;border:0;cursor:pointer;color:#173f3a;padding:0;flex:none}
 .mm-close{width:52px;height:52px;border-radius:50%;background:#173f3a;color:#fff6e8;display:flex;align-items:center;justify-content:center;font-size:26px;line-height:1}
 .mm-closewrap small{font-size:11px;letter-spacing:.28em;font-weight:700}
 .mm-body{overflow-y:auto;padding:26px 26px 34px}
@@ -651,18 +653,25 @@ cv.parentElement.addEventListener('pointermove',e=>{
 </style>
 <script>
 (function(){
-var header=document.querySelector('header')||document.querySelector('.site-header,.header,nav');
+var header=document.querySelector('header')||document.querySelector('.site-header,.header');
 if(!header)return;
-var kids=[].slice.call(header.children);
-var logoEl=kids[0];
-kids.slice(1).forEach(function(k){k.classList.add('mm-hide')});
+var logoImg=header.querySelector('a img');
+var logoA=logoImg?logoImg.closest('a'):header.querySelector('a');
+if(!logoA)return;
+var bar=logoA.parentElement;
+while(bar&&bar!==header&&bar.children.length<2)bar=bar.parentElement;
+if(!bar)bar=header;
+bar.classList.add('mm-bar');
+header.querySelectorAll('nav,.nav,.menu,.header-nav,.header-cta,.header-actions').forEach(function(el){if(!el.contains(logoA))el.classList.add('mm-hide')});
+header.querySelectorAll('a[href^="tel:"],a.btn,a.button,.cta').forEach(function(el){if(el!==logoA&&!el.contains(logoA))el.classList.add('mm-hide')});
+[].slice.call(bar.children).forEach(function(k){if(k!==logoA&&!k.contains(logoA))k.classList.add('mm-hide')});
 var burger=document.createElement('button');
 burger.className='mm-burger';burger.setAttribute('aria-label','Open menu');
 burger.innerHTML='<span></span><span></span><span></span>';
-header.appendChild(burger);
+bar.appendChild(burger);
 var links=[];
 header.querySelectorAll('a[href^="#"]').forEach(function(a){
- var t=a.textContent.trim();if(t&&t.length<28&&!links.some(function(l){return l.href===a.getAttribute('href')}))links.push({href:a.getAttribute('href'),text:t});
+ var t=a.textContent.trim();if(a!==logoA&&t&&t.length<28&&!links.some(function(l){return l.href===a.getAttribute('href')}))links.push({href:a.getAttribute('href'),text:t});
 });
 if(links.length<3){document.querySelectorAll('footer a[href^="#"]').forEach(function(a){
  var t=a.textContent.trim();if(t&&t.length<28&&!links.some(function(l){return l.href===a.getAttribute('href')}))links.push({href:a.getAttribute('href'),text:t});
@@ -672,8 +681,7 @@ var mail=document.querySelector('a[href^="mailto:"]');
 var h1=document.querySelector('h1');
 var dispFont=h1?getComputedStyle(h1).fontFamily:'inherit';
 var ov=document.createElement('div');ov.className='mm-overlay';ov.setAttribute('role','dialog');ov.setAttribute('aria-label','Menu');
-var logoHTML=logoEl?logoEl.innerHTML:'';
-var html='<div class="mm-top"><div class="mm-logo">'+logoHTML+'</div><button class="mm-closewrap" aria-label="Close menu"><small>CLOSE</small><span class="mm-close">&times;</span></button></div><div class="mm-body"><p class="mm-label">EXPLORE</p>';
+var html='<div class="mm-top"><div class="mm-logo">'+logoA.outerHTML+'</div><button class="mm-closewrap" aria-label="Close menu"><small>CLOSE</small><span class="mm-close">&times;</span></button></div><div class="mm-body"><p class="mm-label">EXPLORE</p>';
 links.forEach(function(l,i){
  html+='<a class="mm-link" style="transition-delay:'+(0.06+i*0.06)+'s" href="'+l.href+'"><span class="mm-num">0'+(i+1)+'</span><b style="font-family:'+dispFont.replace(/"/g,'')+'">'+l.text+'</b><span class="mm-arrow">&rarr;</span></a>';
 });
