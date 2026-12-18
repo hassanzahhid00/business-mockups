@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Signature Pools &amp; Spa, Inc. | Custom Pool Builder, Clovis &amp; Fresno</title>
+<meta name="description" content="Family-owned custom pool design, construction, extensive remodels and repairs in California's Central Valley since 1989. CA LIC 986598.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..800;1,400..800&family=Montserrat:wght@400;500;600;700;800&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#17181c; --char:#22242a; --night:#062a30; --night2:#0a3a41;
+  --ivory:#f7f2e7; --paper:#fdfaf3; --gold:#b98a3e; --gold-bright:#d4a94f; --gold-soft:#e8d5a8;
+  --muted:#6b6a63; --line:rgba(23,24,28,.14); --line-light:rgba(247,242,231,.16);
+  --serif:'Playfair Display',Georgia,serif; --sans:'Montserrat',system-ui,sans-serif; --script:'Pinyon Script',cursive;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:var(--sans);background:var(--ink);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+.wrap{width:min(1280px,92vw);margin:0 auto}
+.eyebrow{font-size:11.5px;font-weight:700;letter-spacing:.38em;text-transform:uppercase;display:flex;align-items:center;gap:16px}
+.eyebrow::before{content:'';width:44px;height:1px;background:var(--gold);flex:none}
+h1,h2,h3{font-family:var(--serif);font-weight:550;line-height:1.06}
+h2{font-size:clamp(40px,5.2vw,72px)}
+h2 em,h1 em{font-style:italic;color:var(--gold-bright);padding-right:.09em}
+.script{font-family:var(--script);font-weight:400;text-transform:none;letter-spacing:0}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:17px 34px;border-radius:2px;font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;transition:transform .35s cubic-bezier(.2,.8,.2,1),background .3s,color .3s;white-space:nowrap}
+.btn:hover{transform:translateY(-3px)}
+.btn-gold{background:var(--gold);color:#fff8ea}
+.btn-gold:hover{background:var(--gold-bright)}
+.btn-glass{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.5);backdrop-filter:blur(8px)}
+.btn-dark{background:var(--ink);color:var(--ivory)}
+.btn-outline{border:1px solid rgba(23,24,28,.45);color:var(--ink)}
+.btn-white{background:#fff;color:var(--ink)}
+.reveal{opacity:0;transform:translateY(44px);transition:opacity 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--gold-bright);z-index:200}
+header{position:fixed;top:16px;left:50%;transform:translateX(-50%);width:min(1280px,94vw);z-index:150;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .4s}
+header.hidden{transform:translate(-50%,-130%);opacity:0}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:12px 14px 12px 28px;border-radius:999px;background:rgba(18,19,23,.58);border:1px solid rgba(212,169,79,.4);backdrop-filter:blur(14px);box-shadow:0 18px 50px rgba(0,0,0,.4)}
+.wordmark{display:flex;align-items:baseline;gap:10px;color:#fff;line-height:1}
+.wordmark .script{font-size:34px;color:var(--gold-soft)}
+.wordmark small{font-size:10px;font-weight:700;letter-spacing:.34em;text-transform:uppercase}
+.nav nav{display:flex;gap:32px}
+.nav nav a{color:var(--ivory);font-size:11.5px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;opacity:.92}
+.nav nav a:hover{color:var(--gold-bright)}
+.nav .btn{padding:13px 24px;border-radius:999px}
+@media(max-width:960px){.nav nav{display:none}}
+/* hero dive, centered */
+.hero-pin{position:relative;height:100vh;overflow:hidden;background:var(--ink)}
+.hero-layer{position:absolute;inset:0}
+.hero-layer img{width:100%;height:100%;object-fit:cover}
+#heroSurface img{transform:scale(1.12)}
+.hero-scrim{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,10,13,.82),rgba(10,10,13,.28) 52%,rgba(10,10,13,.42))}
+#heroUnder{clip-path:inset(100% 0 0 0);will-change:clip-path}
+#heroUnder img{transform:scale(1.15);object-position:50% 70%}
+.under-scrim{position:absolute;inset:0;background:linear-gradient(to top,rgba(4,32,37,.78),rgba(4,32,37,.18) 55%,rgba(4,32,37,.34))}
+#wave{position:absolute;left:0;width:100%;height:70px;bottom:-72px;pointer-events:none;z-index:5}
+.bubble{position:absolute;border:1.5px solid rgba(255,255,255,.55);border-radius:50%;background:rgba(255,255,255,.06);animation:rise linear infinite;pointer-events:none}
+@keyframes rise{0%{transform:translateY(0) translateX(0);opacity:0}12%{opacity:.9}88%{opacity:.7}100%{transform:translateY(-105vh) translateX(26px);opacity:0}}
+.hero-content{position:absolute;inset:0;z-index:6;display:flex;align-items:center;justify-content:center;text-align:center;padding:128px 0 96px}
+.hero-content .wrap{color:#fff;display:flex;flex-direction:column;align-items:center}
+.hero-eyebrow{display:flex;align-items:center;gap:20px;font-size:11.5px;font-weight:700;letter-spacing:.42em;text-transform:uppercase;color:var(--gold-soft)}
+.hero-eyebrow::before,.hero-eyebrow::after{content:'';width:64px;height:1px;background:var(--gold-bright)}
+.hero-script{font-family:var(--script);font-size:clamp(58px,7.5vw,104px);line-height:.9;color:var(--gold-soft);margin-top:18px;text-shadow:0 8px 40px rgba(0,0,0,.45)}
+.hero-content h1{font-size:clamp(40px,5.6vw,82px);max-width:16ch;margin:10px 0 20px}
+.hero-sub{font-size:clamp(15.5px,1.45vw,19px);line-height:1.7;max-width:58ch;color:rgba(255,255,255,.9);font-weight:500}
+.hero-ctas{display:flex;gap:16px;margin-top:32px;flex-wrap:wrap;justify-content:center}
+.lic-line{margin-top:26px;font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.78)}
+.lic-line b{color:var(--gold-soft)}
+.dive-content{position:absolute;inset:0;z-index:7;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;opacity:0;padding:0 6vw}
+.dive-content h2{font-size:clamp(54px,9.5vw,142px);color:#fff;max-width:14ch}
+.dive-content h2 em{color:var(--gold-bright)}
+.dive-content p{font-size:clamp(15.5px,1.55vw,20px);max-width:56ch;line-height:1.7;color:rgba(255,255,255,.92);margin:20px 0 34px;font-weight:500}
+.scroll-cue{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);z-index:8;color:#fff;text-align:center;font-size:10.5px;font-weight:700;letter-spacing:.36em;text-transform:uppercase}
+.mouse{width:26px;height:42px;border:2px solid rgba(255,255,255,.75);border-radius:14px;margin:0 auto 12px;position:relative}
+.mouse::after{content:'';position:absolute;left:50%;top:8px;width:4px;height:9px;margin-left:-2px;border-radius:3px;background:var(--gold-bright);animation:cue 1.9s ease-in-out infinite}
+@keyframes cue{0%,100%{transform:translateY(0);opacity:1}55%{transform:translateY(13px);opacity:.15}}
+.gauge{position:absolute;right:44px;top:50%;transform:translateY(-50%);height:56vh;z-index:9;display:flex;flex-direction:column;align-items:center;color:#fff}
+.gauge .g-label{writing-mode:vertical-rl;font-size:10px;font-weight:700;letter-spacing:.42em;text-transform:uppercase;opacity:.85}
+.gauge .g-track{position:relative;flex:1;width:1px;background:rgba(255,255,255,.4);margin:16px 0}
+.gauge .g-dot{position:absolute;left:50%;top:0;width:11px;height:11px;border-radius:50%;background:var(--gold-bright);transform:translate(-50%,-50%);box-shadow:0 0 18px 4px rgba(212,169,79,.8)}
+.gauge .g-read{position:absolute;right:18px;top:0;transform:translateY(-50%);background:rgba(18,19,23,.75);border:1px solid rgba(212,169,79,.65);color:var(--gold-soft);padding:5px 11px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.12em;white-space:nowrap}
+@media(max-width:760px){.gauge{display:none}}
+@media(max-height:820px) and (min-width:761px){
+  .hero-content{padding:108px 0 72px}
+  .hero-script{font-size:clamp(46px,5.4vw,72px);margin-top:10px}
+  .hero-content h1{font-size:clamp(36px,4.6vw,62px);margin:6px 0 12px}
+  .hero-sub{font-size:15.5px;line-height:1.55}
+  .hero-ctas{margin-top:20px}.lic-line{margin-top:16px}
+  .btn{padding:14px 26px}
+}
+/* marquee */
+.marquee{background:var(--ink);border-top:1px solid rgba(212,169,79,.35);border-bottom:1px solid rgba(212,169,79,.35);overflow:hidden;padding:24px 0}
+.marquee-track{display:flex;width:max-content;animation:scrollx 32s linear infinite}
+.marquee span{font-family:var(--serif);font-style:italic;font-size:clamp(23px,2.5vw,36px);color:var(--ivory);padding:0 26px;white-space:nowrap;display:flex;align-items:center;gap:52px}
+.marquee i{width:8px;height:8px;background:var(--gold-bright);transform:rotate(45deg);flex:none}
+@keyframes scrollx{to{transform:translateX(-50%)}}
+section{padding:clamp(90px,10vw,140px) 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:64px;flex-wrap:wrap}
+.sec-head p{max-width:44ch;line-height:1.75;font-size:16px}
+.dark{background:var(--night);color:var(--ivory)}
+.dark .sec-head p{color:rgba(247,242,231,.75)}
+/* services on ivory */
+.services{background:var(--ivory)}
+.services .eyebrow{color:var(--gold)}
+.services h2 em{color:var(--gold)}
+.services .sec-head p{color:#4c4b44}
+.svc-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:72px;align-items:start}
+.acc-item{border-top:1px solid var(--line)}
+.acc-item:last-child{border-bottom:1px solid var(--line)}
+.acc-head{width:100%;background:none;border:0;cursor:pointer;display:flex;align-items:center;gap:26px;padding:30px 4px;text-align:left;color:rgba(23,24,28,.42);transition:color .35s;font-family:var(--sans)}
+.acc-num{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--gold)}
+.acc-title{font-family:var(--serif);font-size:clamp(28px,3.2vw,44px);font-weight:550;flex:1}
+.acc-toggle{width:46px;height:46px;flex:none;border-radius:50%;border:1px solid rgba(23,24,28,.35);display:grid;place-items:center;font-size:22px;font-weight:300;transition:background .35s,color .35s,transform .45s}
+.acc-item.open .acc-head{color:var(--ink)}
+.acc-item.open .acc-toggle{background:var(--gold);color:#fff8ea;transform:rotate(45deg);border-color:var(--gold)}
+.acc-body{max-height:0;overflow:hidden;transition:max-height .65s cubic-bezier(.2,.8,.2,1)}
+.acc-body p{padding:0 4px 34px 62px;line-height:1.8;color:#4c4b44;font-size:16px;max-width:56ch}
+.svc-media{position:relative;aspect-ratio:4/4.7;position:sticky;top:110px}
+.svc-media::before{content:'';position:absolute;inset:22px -22px -22px 22px;border:1px solid var(--gold);z-index:0}
+.svc-media .frame{position:absolute;inset:0;overflow:hidden;z-index:1}
+.svc-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .8s ease,transform 1.4s ease}
+.svc-media img.active{opacity:1;transform:scale(1)}
+.svc-count{position:absolute;right:20px;bottom:20px;z-index:3;background:rgba(18,19,23,.62);border:1px solid rgba(212,169,79,.55);color:var(--gold-soft);padding:8px 16px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.2em}
+@media(max-width:960px){.svc-grid{grid-template-columns:1fr}.svc-media{position:relative;top:0;aspect-ratio:4/3}}
+/* remodel formula */
+.formula-sec{background:var(--night);color:var(--ivory);text-align:center}
+.formula-sec .eyebrow{justify-content:center;color:var(--gold-soft)}
+.formula-sec .eyebrow::after{content:'';width:44px;height:1px;background:var(--gold);flex:none}
+.formula-sec h2{margin:24px auto 18px;max-width:20ch}
+.formula-sec .lede{max-width:62ch;margin:0 auto;line-height:1.8;color:rgba(247,242,231,.78);font-size:16.5px}
+.equation{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:14px;margin-top:58px}
+.eq-term{border:1px solid rgba(212,169,79,.45);padding:26px 24px;min-width:158px;display:flex;flex-direction:column;justify-content:center;gap:8px;background:rgba(255,255,255,.03)}
+.eq-term b{font-family:var(--serif);font-size:25px;font-weight:550;line-height:1.15}
+.eq-term span{font-size:10.5px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--gold-soft)}
+.eq-op{display:flex;align-items:center;font-family:var(--serif);font-style:italic;font-size:38px;color:var(--gold-bright)}
+.eq-result{border-color:var(--gold-bright);background:var(--gold);color:#241a05}
+.eq-result span{color:#5a430f}
+.formula-note{margin-top:44px;font-family:var(--script);font-size:clamp(36px,4.4vw,56px);color:var(--gold-soft)}
+/* about */
+.about{background:var(--paper)}
+.about-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:70px;align-items:center}
+.about .eyebrow{color:var(--gold)}
+.about h2{margin:22px 0 26px}
+.about h2 em{color:var(--gold)}
+.about p{line-height:1.85;color:#45443d;font-size:16.5px;margin-bottom:18px}
+.checks{list-style:none;margin:28px 0 38px;display:grid;grid-template-columns:1fr 1fr;gap:14px 26px}
+.checks li{display:flex;gap:12px;align-items:center;font-weight:600;font-size:15px}
+.checks li::before{content:'◆';color:var(--gold);font-size:11px;flex:none}
+.about-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.collage{position:relative;min-height:660px}
+.collage img{position:absolute;object-fit:cover;box-shadow:0 30px 70px rgba(23,24,28,.3)}
+.collage .c1{width:62%;height:78%;left:0;top:0;filter:grayscale(1)}
+.collage .c2{width:56%;height:52%;right:0;top:20%}
+.collage .c3{width:44%;height:38%;left:16%;bottom:0}
+.founder-tag{position:absolute;left:0;top:80%;z-index:5;background:var(--ink);color:var(--ivory);padding:16px 22px}
+.founder-tag b{font-family:var(--serif);font-size:21px;font-weight:550;display:block}
+.founder-tag span{font-size:10.5px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-soft)}
+.badge{position:absolute;right:4%;bottom:2%;width:168px;height:168px;z-index:4}
+.badge .disc{position:absolute;inset:0;border-radius:50%;background:var(--gold);box-shadow:0 24px 50px rgba(185,138,62,.45)}
+.badge svg{position:absolute;inset:0;animation:spin 18s linear infinite}
+.badge svg text{font-size:12px;font-weight:700;letter-spacing:.24em;fill:#241a05;text-transform:uppercase;font-family:var(--sans)}
+.badge .core{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#241a05}
+.badge .core b{font-family:var(--serif);font-size:40px;font-weight:600;line-height:1}
+.badge .core span{font-size:10px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;margin-top:4px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:960px){.about-grid{grid-template-columns:1fr}.collage{min-height:500px}}
+/* stats */
+.stats{background:var(--paper);padding-top:0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.stat{padding:52px 30px 10px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat b{font-family:var(--serif);font-size:clamp(46px,5vw,74px);font-weight:550;color:var(--ink);display:block;line-height:1}
+.stat b em{font-style:italic;color:var(--gold)}
+.stat>span{display:block;margin-top:14px;font-size:11.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);line-height:1.7}
+@media(max-width:860px){.stats-grid{grid-template-columns:1fr 1fr}.stat{border-left:0;padding-left:0}}
+/* service area */
+.area{background:var(--ivory);text-align:center}
+.area .eyebrow{justify-content:center;color:var(--gold)}
+.area .eyebrow::after{content:'';width:44px;height:1px;background:var(--gold);flex:none}
+.area h2{margin:24px auto 16px;max-width:22ch}
+.area h2 em{color:var(--gold)}
+.area p{max-width:58ch;margin:0 auto;line-height:1.8;color:#4c4b44}
+.towns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:46px}
+.towns span{border:1px solid rgba(185,138,62,.55);padding:13px 24px;font-family:var(--serif);font-style:italic;font-size:19px;color:var(--ink);transition:background .3s,color .3s}
+.towns span:hover{background:var(--gold);color:#fff8ea}
+/* process */
+.process-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:start}
+.tank-wrap{position:sticky;top:120px}
+.tank{margin-top:44px;width:min(340px,80%);height:380px;border:2px solid rgba(247,242,231,.35);border-top:0;border-radius:0 0 36px 36px;position:relative;overflow:hidden;background:rgba(255,255,255,.03)}
+.tank-water{position:absolute;left:0;right:0;bottom:0;height:0%;background:linear-gradient(to top,#0a4a52,#1d8a96)}
+.tank-water::before{content:'';position:absolute;top:-14px;left:-10%;width:120%;height:22px;background:radial-gradient(ellipse 60px 14px at 30px 12px,#1d8a96 60%,transparent 61%),radial-gradient(ellipse 60px 14px at 110px 12px,#1d8a96 60%,transparent 61%);background-size:140px 22px;animation:slosh 3.2s ease-in-out infinite alternate}
+@keyframes slosh{from{transform:translateX(-16px)}to{transform:translateX(16px)}}
+.tank-num{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2;color:#fff}
+.tank-num b{font-family:var(--serif);font-style:italic;font-size:110px;font-weight:550;line-height:1;text-shadow:0 6px 30px rgba(0,0,0,.35)}
+.tank-num span{font-size:11px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;margin-top:10px}
+.steps{position:relative;padding-left:56px}
+.steps::before{content:'';position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:rgba(247,242,231,.15)}
+#stepFill{position:absolute;left:9px;top:8px;width:2px;height:0;background:var(--gold-bright)}
+.step{position:relative;padding:34px 0;opacity:.35;transition:opacity .5s}
+.step::before{content:'';position:absolute;left:-56px;top:52px;width:20px;height:20px;border-radius:50%;border:2px solid rgba(247,242,231,.4);background:var(--night);transition:background .4s,border-color .4s}
+.step.active{opacity:1}
+.step.active::before{background:var(--gold-bright);border-color:var(--gold-bright)}
+.step h3{font-size:clamp(30px,3.2vw,44px);margin-bottom:12px}
+.step h3 em{font-style:italic;color:var(--gold-bright)}
+.step p{line-height:1.8;color:rgba(247,242,231,.75);max-width:54ch;font-size:16px}
+@media(max-width:960px){.process-grid{grid-template-columns:1fr}.tank-wrap{position:relative;top:0}}
+/* gallery */
+.gallery{background:var(--ivory);overflow:hidden}
+.gallery .eyebrow{color:var(--gold)}
+.gallery h2 em{color:var(--gold)}
+.rail{display:flex;gap:28px;overflow-x:auto;padding:10px 4vw 84px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.rail figure{flex:none;width:min(560px,82vw);overflow:hidden;position:relative;aspect-ratio:4/3}
+.rail figure:nth-child(even){transform:translateY(44px)}
+.rail img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.rail figure:hover img{transform:scale(1.07)}
+.rail figcaption{position:absolute;left:0;right:0;bottom:0;padding:70px 30px 26px;background:linear-gradient(to top,rgba(10,10,13,.85),transparent);color:#fff}
+.rail figcaption small{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-soft)}
+.rail figcaption b{display:block;font-family:var(--serif);font-size:30px;font-weight:550;margin-top:6px}
+.arrows{display:flex;gap:12px}
+.arrows button{width:58px;height:58px;border-radius:50%;border:1px solid rgba(23,24,28,.35);background:transparent;font-size:20px;cursor:pointer;transition:background .3s,color .3s}
+.arrows button:hover{background:var(--ink);color:var(--ivory)}
+/* cta */
+.cta{position:relative;background:#052227;color:#fff;text-align:center;overflow:hidden}
+#ripples{position:absolute;inset:0;width:100%;height:100%}
+.cta .wrap{position:relative;z-index:2}
+.cta .eyebrow{justify-content:center;color:var(--gold-soft)}
+.cta .eyebrow::after{content:'';width:44px;height:1px;background:var(--gold);flex:none}
+.cta .script{font-size:clamp(52px,7vw,96px);color:var(--gold-soft);display:block;margin-top:22px;line-height:.95}
+.cta h2{font-size:clamp(44px,6.4vw,92px);margin:8px 0 22px}
+.cta p{max-width:58ch;margin:0 auto;line-height:1.8;color:rgba(255,255,255,.85);font-size:16.5px}
+.cta .hero-ctas{justify-content:center}
+.ripple-note{margin-top:34px;font-size:11px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.contact-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:80px;text-align:left}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(212,169,79,.35);padding:28px;backdrop-filter:blur(6px)}
+.card small{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-bright)}
+.card b{display:block;font-family:var(--serif);font-size:23px;font-weight:550;margin-top:12px;line-height:1.35}
+.card span{display:block;margin-top:8px;color:rgba(255,255,255,.75);line-height:1.65;font-size:14.5px}
+@media(max-width:960px){.contact-cards{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.contact-cards{grid-template-columns:1fr}}
+/* footer */
+footer{background:#101114;color:var(--ivory);padding:90px 0 40px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:50px}
+footer p{color:rgba(247,242,231,.65);line-height:1.8;margin-top:22px;max-width:38ch;font-size:15px}
+footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-bright);margin-bottom:22px}
+footer ul{list-style:none}
+footer li{margin-bottom:13px}
+footer li a{color:rgba(247,242,231,.8);font-size:15px}
+footer li a:hover{color:var(--gold-bright)}
+.foot-base{margin-top:70px;padding-top:28px;border-top:1px solid var(--line-light);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:rgba(247,242,231,.55)}
+.foot-base a{font-weight:700;letter-spacing:.24em;text-transform:uppercase;font-size:11px;color:var(--ivory)}
+.concept{margin-top:16px;font-size:12px;color:rgba(247,242,231,.4)}
+@media(max-width:960px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){
+  section{padding:72px 0}
+  header{top:10px;width:94vw}
+  .nav{padding:8px 8px 8px 18px;gap:12px}
+  .wordmark .script{font-size:27px}
+  .wordmark small{display:none}
+  .nav .btn{padding:11px 16px;font-size:11px;letter-spacing:.1em}
+  .hero-content{padding:104px 0 84px;align-items:flex-end}
+  .hero-eyebrow{letter-spacing:.26em;font-size:10.5px;gap:12px}
+  .hero-eyebrow::before,.hero-eyebrow::after{width:30px}
+  .hero-script{font-size:clamp(52px,16vw,76px)}
+  .hero-content h1{font-size:clamp(34px,10vw,48px)}
+  .hero-sub{font-size:15px;line-height:1.65}
+  .hero-ctas{gap:12px}
+  .hero-ctas .btn{padding:15px 22px;font-size:11.5px}
+  .dive-content h2{font-size:clamp(44px,13vw,72px)}
+  .dive-content p{font-size:15px}
+  .scroll-cue{bottom:16px;font-size:10px}
+  .mouse{width:22px;height:36px}
+  h2{font-size:clamp(34px,9.5vw,48px)}
+  .sec-head{margin-bottom:40px;gap:18px}
+  .acc-head{gap:16px;padding:22px 2px}
+  .acc-title{font-size:27px}
+  .acc-toggle{width:38px;height:38px}
+  .acc-body p{padding:0 2px 26px 0;font-size:15.5px}
+  .eq-term{min-width:132px;padding:20px 16px}
+  .eq-term b{font-size:21px}
+  .eq-op{font-size:28px}
+  .checks{grid-template-columns:1fr}
+  .collage{min-height:460px}
+  .founder-tag{top:auto;bottom:16%}
+  .badge{width:132px;height:132px}
+  .badge .core b{font-size:30px}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .stat{padding:34px 16px 6px}
+  .tank{height:300px;width:min(300px,86%)}
+  .tank-num b{font-size:80px}
+  .steps{padding-left:42px}
+  .step::before{left:-42px}
+  .rail figure{width:84vw}
+  .rail figcaption b{font-size:24px}
+  .contact-cards{margin-top:52px}
+  .foot-grid{grid-template-columns:1fr;gap:36px}
+  .marquee span{font-size:22px;padding:0 18px;gap:36px}
+}
+.pdf-hero{display:none}
+@media print{
+  header,#progress,.gauge,.scroll-cue,.marquee,.arrows,#ripples{display:none!important}
+  .hero-pin{display:none!important}
+  .pdf-hero{display:block;position:relative;height:92vh;overflow:hidden}
+  .pdf-hero img{width:100%;height:100%;object-fit:cover}
+  .reveal{opacity:1!important;transform:none!important}
+  .acc-body{max-height:none!important}
+  .rail{flex-wrap:wrap;overflow:visible}
+  .rail figure{transform:none!important}
+  section{padding:50px 0}
+  *{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<header id="header">
+  <div class="nav">
+    <a class="wordmark" href="#top"><span class="script">Signature</span><small>Pools &amp; Spa, Inc.</small></a>
+    <nav>
+      <a href="#services">Services</a><a href="#remodel">Remodel</a><a href="#about">About</a><a href="#process">Process</a><a href="#gallery">Gallery</a>
+    </nav>
+    <a class="btn btn-gold" href="tel:+15592929099">(559) 292-9099</a>
+  </div>
+</header>
+
+<div class="hero-pin" id="top">
+  <div class="hero-layer" id="heroSurface">
+    <img src="https://irp.cdn-website.com/032387f6/dms3rep/multi/opt/E66A4342-1920w.webp" alt="Custom pool and spa at a Central Valley estate home">
+    <div class="hero-scrim"></div>
+  </div>
+  <div class="hero-layer" id="heroUnder">
+    <img src="https://irp.cdn-website.com/032387f6/dms3rep/multi/opt/E66A4365-1920w.webp" alt="Golden hour light across a Signature pool">
+    <div class="under-scrim"></div>
+    <div id="bubbles"></div>
+  </div>
+  <svg id="wave" viewBox="0 0 1440 70" preserveAspectRatio="none"><path id="wavePath" fill="rgba(29,138,150,0)" d="M0,40 C240,10 480,70 720,40 C960,10 1200,70 1440,40 L1440,70 L0,70 Z"/></svg>
+  <div class="hero-content" id="heroContent">
+    <div class="wrap">
+      <div class="hero-eyebrow hero-anim">Clovis · Fresno · Central Valley</div>
+      <div class="hero-script hero-anim">Signature</div>
+      <h1 class="hero-anim">Pools built with a <em>personal touch.</em></h1>
+      <p class="hero-sub hero-anim">Family-owned custom pool design, construction and extensive remodels for Central Valley homeowners, from the first design concept through final installation, since 1989.</p>
+      <div class="hero-ctas hero-anim">
+        <a class="btn btn-gold" href="#contact">Request a Free Consult →</a>
+        <a class="btn btn-glass" href="#gallery">See Our Work</a>
+      </div>
+      <div class="lic-line hero-anim">Licensed &amp; Insured · <b>CA LIC 986598</b></div>
+    </div>
+  </div>
+  <div class="dive-content" id="diveContent">
+    <h2>Signed, sealed, <em>swimming.</em></h2>
+    <p class="dive-anim">One family, one team, every phase in hand: design consultation, 3D renderings, permitting, excavation and expert installation.</p>
+    <div class="hero-ctas dive-anim" style="margin-top:0">
+      <a class="btn btn-white" href="#services">Explore Services →</a>
+      <a class="btn btn-glass" href="tel:+15592929099">Call (559) 292-9099</a>
+    </div>
+  </div>
+  <div class="scroll-cue" id="scrollCue"><div class="mouse"></div>Scroll to dive in</div>
+  <div class="gauge" id="gauge">
+    <span class="g-label">Surface</span>
+    <div class="g-track"><div class="g-dot" id="gaugeDot"></div><div class="g-read" id="gaugeRead">0.0 FT</div></div>
+    <span class="g-label">8 FT</span>
+  </div>
+</div>
+<div class="pdf-hero"><img src="https://irp.cdn-website.com/032387f6/dms3rep/multi/opt/E66A4342-1920w.webp" alt=""></div>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack"></div></div>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal">Our Services</div>
+        <h2 class="reveal" style="margin-top:20px">Crafted, start <em>to finish.</em></h2>
+      </div>
+      <p class="reveal">We specialize in custom pool construction in California's Central Valley, delivering high-quality, turnkey solutions for homeowners looking to transform their outdoor spaces.</p>
+    </div>
+    <div class="svc-grid">
+      <div id="accordion"></div>
+      <div class="svc-media" id="svcMedia"><div class="frame" id="svcFrame"></div><div class="svc-count" id="svcCount">01 / 04</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="formula-sec" id="remodel">
+  <div class="wrap">
+    <div class="eyebrow reveal">Extensive Pool Remodel</div>
+    <h2 class="reveal">The remodel <em>formula.</em></h2>
+    <p class="lede reveal">An extensive remodel is a complete transformation, far beyond simple cosmetic updates. We reshape your pool, upgrade finishes, replace outdated equipment, and add luxury features that enhance both appearance and functionality.</p>
+    <div class="equation" id="equation"></div>
+    <div class="formula-note reveal">your backyard, reimagined</div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="eyebrow reveal">Proudly Serving the San Joaquin Valley Since 1989</div>
+      <h2 class="reveal">A family name on <em>every pool.</em></h2>
+      <p class="reveal">Signature Pools &amp; Spa, Inc. is a family-owned swimming pool construction company serving homeowners throughout California's Central Valley. Founded in 1989 and backed by more than 40 years of industry experience, we specialize in custom residential pool construction, innovative pool design, and extensive pool remodels.</p>
+      <p class="reveal">The company was founded by Bob Mellon, who began his career in the pool industry as a subcontractor in 1979 before building a company focused on exceeding industry standards and delivering personalized service. We build not only custom pools, but lasting relationships with the families and communities we serve.</p>
+      <ul class="checks reveal">
+        <li>Over 35 years of hands-on craftsmanship</li>
+        <li>Personalized, strategic approach</li>
+        <li>Excellent reputation</li>
+        <li>Knowledgeable, experienced team</li>
+      </ul>
+      <div class="about-ctas reveal">
+        <a class="btn btn-dark" href="#contact">Book a Free Consultation →</a>
+        <a class="btn btn-outline" href="#process">Our Process</a>
+      </div>
+    </div>
+    <div class="collage reveal">
+      <img class="c1" data-parallax="-26" src="https://irp.cdn-website.com/032387f6/dms3rep/multi/opt/bio-1920w.png" alt="Bob Mellon, founder of Signature Pools and Spa">
+      <img class="c2" data-parallax="38" src="https://irp.cdn-website.com/032387f6/dms3rep/multi/opt/0824170833b_HDR-1920w.webp" alt="Freeform custom pool with stamped concrete deck">
+      <img class="c3" data-parallax="-16" src="https://irp.cdn-website.com/032387f6/dms3rep/multi/opt/KAZARIAN-1920w.jpg" alt="Geometric custom pool at a Clovis home">
+      <div class="founder-tag"><b>Bob Mellon</b><span>Founder · In pools since 1979</span></div>
+      <div class="badge" aria-hidden="true">
+        <div class="disc"></div>
+        <svg viewBox="0 0 168 168"><defs><path id="ring" d="M84,84 m-62,0 a62,62 0 1,1 124,0 a62,62 0 1,1 -124,0"/></defs><text><textPath href="#ring">Family owned since 1989 · Signature Pools · </textPath></text></svg>
+        <div class="core"><b>1989</b><span>Est.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="wrap stats-grid">
+    <div class="stat reveal"><b><span data-count="1989">0</span></b><span>Family-owned and building since</span></div>
+    <div class="stat reveal"><b><span data-count="35">0</span><em>+</em></b><span>Years of hands-on quality craftsmanship</span></div>
+    <div class="stat reveal"><b><span data-count="7">0</span><em> wks</em></b><span>Typical build, 5 to 7 weeks on average</span></div>
+    <div class="stat reveal"><b><span data-count="10">0</span></b><span>Central Valley communities served</span></div>
+  </div>
+</section>
+
+<section class="area">
+  <div class="wrap">
+    <div class="eyebrow reveal">Our Service Area</div>
+    <h2 class="reveal">Across the <em>Central Valley.</em></h2>
+    <p class="reveal">Based in Clovis and building throughout the San Joaquin Valley, with a hands-on approach and clear communication on every project, updated weekly through Buildertrend.</p>
+    <div class="towns reveal" id="towns"></div>
+  </div>
+</section>
+
+<section class="dark" id="process">
+  <div class="wrap process-grid">
+    <div class="tank-wrap">
+      <div class="eyebrow reveal" style="color:var(--gold-soft)">Our Process</div>
+      <h2 class="reveal" style="margin-top:20px">From first conversation to <em>first swim.</em></h2>
+      <div class="tank" aria-hidden="true">
+        <div class="tank-water" id="tankWater"></div>
+        <div class="tank-num"><b id="tankNum">1</b><span id="tankLabel">Step 1 of 5</span></div>
+      </div>
+    </div>
+    <div class="steps" id="steps"><div id="stepFill"></div></div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap sec-head" style="margin-bottom:44px">
+    <div>
+      <div class="eyebrow reveal">Our Work</div>
+      <h2 class="reveal" style="margin-top:20px">Signed by <em>the water.</em></h2>
+    </div>
+    <div class="arrows reveal">
+      <button id="railPrev" aria-label="Previous">←</button>
+      <button id="railNext" aria-label="Next">→</button>
+    </div>
+  </div>
+  <div class="rail" id="rail"></div>
+</section>
+
+<section class="cta" id="contact">
+  <canvas id="ripples"></canvas>
+  <div class="wrap">
+    <div class="eyebrow reveal">Get Started</div>
+    <span class="script reveal">Signature</span>
+    <h2 class="reveal">Your pool, <em>your signature.</em></h2>
+    <p class="reveal">Transform your backyard into the oasis you have always dreamed of. Start with a free consultation: call us or send a note and we will schedule a design appointment and walk you through the entire process.</p>
+    <div class="hero-ctas reveal">
+      <a class="btn btn-gold" href="tel:+15592929099">Call (559) 292-9099 →</a>
+      <a class="btn btn-glass" href="mailto:rsmellon@comcast.net">rsmellon@comcast.net</a>
+    </div>
+    <div class="ripple-note reveal">Touch the water, it ripples</div>
+    <div class="contact-cards">
+      <div class="card reveal"><small>Design &amp; Build</small><b>Custom pools, remodels, repairs</b><span>Full-service new construction and extensive remodels across the Central Valley.</span></div>
+      <div class="card reveal"><small>Visit</small><b>92 West Palo Alto Avenue</b><span>Clovis, California 93612</span></div>
+      <div class="card reveal"><small>Hours</small><b>Mon to Fri, 9 AM to 2 PM</b><span>Weekends by appointment.</span></div>
+      <div class="card reveal"><small>Licensed &amp; Insured</small><b>CA LIC 986598</b><span>(559) 292-9099<br>rsmellon@comcast.net</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="wordmark" href="#top"><span class="script">Signature</span><small>Pools &amp; Spa, Inc.</small></a>
+        <p>Family-owned custom pool design, construction, extensive remodels and repairs in Fresno, Clovis and the Central Valley since 1989. Built with a personal touch.</p>
+      </div>
+      <div><h4>Services</h4><ul><li><a href="#services">Custom Pools</a></li><li><a href="#remodel">Extensive Remodels</a></li><li><a href="#services">Pool Repairs</a></li><li><a href="#services">3D Design</a></li></ul></div>
+      <div><h4>Explore</h4><ul><li><a href="#about">About</a></li><li><a href="#process">Process</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h4>Get in Touch</h4><ul><li><a href="tel:+15592929099">(559) 292-9099</a></li><li><a href="mailto:rsmellon@comcast.net">rsmellon@comcast.net</a></li><li>92 West Palo Alto Avenue<br>Clovis, CA 93612</li><li>CA LIC 986598</li></ul></div>
+    </div>
+    <div class="foot-base">
+      <span>© Signature Pools &amp; Spa, Inc. All rights reserved. CA LIC 986598</span>
+      <a href="#top" id="toTop">Back to surface ↑</a>
+    </div>
+    <div class="concept">Concept homepage design prepared for Signature Pools &amp; Spa, Inc.</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script>
+const CDN='https://irp.cdn-website.com/032387f6/dms3rep/multi/opt/';
+const services=[
+ {t:'Custom Pool Construction',img:CDN+'E66A4342-1920w.webp',alt:'Custom pool at a Central Valley estate',p:'Fully personalized pools from concept to completion, custom-built to match your vision, yard layout and lifestyle. Geometric or freeform shapes, decking, tile and finishes, and energy-efficient equipment, all handled by one experienced local team.'},
+ {t:'Design in 2D and 3D',img:CDN+'Silvia_2468_E_kynzlee+HOA_012-1920w.jpg',alt:'3D rendering of a custom pool design',p:'Using advanced 2D and 3D pool design technology, you can visualize your project before construction begins, helping ensure the final result aligns with your vision and lifestyle. Every project starts with a personal consultation of about 45 minutes.'},
+ {t:'Extensive Remodels',img:CDN+'PSP_5433-1920w.webp',alt:'Remodeled pool with raised spa and waterfall',p:'Our total pool redesign services provide a complete transformation of your existing backyard, reimagining both the look and functionality of your pool and outdoor space. We go beyond surface updates by redesigning shape, layout and features to better match your style and needs.'},
+ {t:'Pool Repairs',img:CDN+'svc5-1920w.webp',alt:'Pool equipment serviced by Signature Pools',p:'Quickly diagnose and resolve issues to keep your pool safe, efficient and looking its best. Repair and replacement of lights, pumps, filters, heaters and salt systems, plus circulation and filtration fixes that extend the life of your pool.'}
+];
+const equationData=[
+ {b:'Reshape',s:'New form'}, {b:'New Finish',s:'Fresh surface'}, {b:'Spa Addition',s:'Warm water'},
+ {b:'New Decking',s:'Underfoot'}, {b:'Automation',s:'One touch'}, {b:'Water Features',s:'Sound and light'}
+];
+const stepsData=[
+ {t:'Consultation & Vision',p:'Every project begins with a personal consultation, typically about 45 minutes. We discuss your ideas, lifestyle, budget and vision, measure your yard and check site access.'},
+ {t:'Custom Design',p:'Our team develops a custom design tailored to your property, using modern 2D and 3D technology so you can visualize layout and features before construction begins.'},
+ {t:'Planning & Permits',p:'Once the design is finalized and contracts are signed, we handle planning and permits, ensuring everything meets local building requirements.'},
+ {t:'Construction',p:'Excavation, structural work, plumbing, electrical, concrete and finishes, managed phase by phase with weekly schedule updates through Buildertrend. Most builds take 5 to 7 weeks.'},
+ {t:'Final Details & Start-Up',p:'We finish the details, start up the pool system, and walk you through how to operate and care for your new pool. Then the best step: enjoy your backyard oasis.'}
+];
+const gallery=[
+ {img:CDN+'E66A4342-1920w.webp',tag:'Custom Build',t:'Estate lines, palm shade'},
+ {img:CDN+'0824170833b_HDR-1920w.webp',tag:'Freeform',t:'Curves in stamped stone'},
+ {img:CDN+'KAZARIAN-1920w.jpg',tag:'Geometric',t:'Clean lines, Clovis calm'},
+ {img:CDN+'PSP_0105+%284%29-1920w.webp',tag:'Spa & Waterfall',t:'Evenings under the umbrella'},
+ {img:CDN+'joesusie4-1920w.webp',tag:'Rock & Slide',t:'A resort, at home'},
+ {img:CDN+'W465RuyE-1920w.webp',tag:'Garden Pool',t:'Freeform, framed in green'}
+];
+const towns=['Auberry','Clovis','Coarsegold','Dinuba','Fresno','Kerman','Madera','Reedley','Sanger','Selma'];
+/* marquee ticker build */
+const words=['Custom Pools','Extensive Remodels','Spas','Water Features','3D Design','Pool Repairs','Since 1989'];
+const seq=words.map(w=>`<span>${w}<i></i></span>`).join('');
+document.getElementById('marqueeTrack').innerHTML=seq+seq;
+/* accordion */
+const acc=document.getElementById('accordion'),frame=document.getElementById('svcFrame'),count=document.getElementById('svcCount');
+services.forEach((s,i)=>{
+  const d=document.createElement('div');d.className='acc-item'+(i===0?' open':'');
+  d.innerHTML=`<button class="acc-head"><span class="acc-num">0${i+1}</span><span class="acc-title">${s.t}</span><span class="acc-toggle">+</span></button><div class="acc-body"><p>${s.p}</p></div>`;
+  acc.appendChild(d);
+  const im=document.createElement('img');im.src=s.img;im.alt=s.alt;if(i===0)im.className='active';frame.appendChild(im);
+});
+function setAcc(i){
+  document.querySelectorAll('.acc-item').forEach((el,j)=>{
+    const body=el.querySelector('.acc-body');
+    if(j===i){el.classList.add('open');body.style.maxHeight=body.scrollHeight+'px';}
+    else{el.classList.remove('open');body.style.maxHeight='0px';}
+  });
+  frame.querySelectorAll('img').forEach((im,j)=>im.classList.toggle('active',j===i));
+  count.textContent='0'+(i+1)+' / 04';
+}
+document.querySelectorAll('.acc-head').forEach((h,i)=>h.addEventListener('click',()=>setAcc(i)));
+window.addEventListener('load',()=>setAcc(0));
+/* equation */
+const eq=document.getElementById('equation');
+equationData.forEach((t,i)=>{
+  const d=document.createElement('div');d.className='eq-term reveal';
+  d.innerHTML=`<span>${t.s}</span><b>${t.b}</b>`;eq.appendChild(d);
+  const op=document.createElement('div');op.className='eq-op';op.textContent='+';eq.appendChild(op);
+});
+const res=document.createElement('div');res.className='eq-term eq-result reveal';
+res.innerHTML='<span>The result</span><b>A brand new backyard</b>';eq.appendChild(res);
+/* towns */
+const townsEl=document.getElementById('towns');
+towns.forEach(t=>{const s=document.createElement('span');s.textContent=t+', CA';townsEl.appendChild(s);});
+/* steps */
+const stepsEl=document.getElementById('steps');
+stepsData.forEach((s,i)=>{
+  const d=document.createElement('div');d.className='step';
+  d.innerHTML=`<h3><em>0${i+1}.</em> ${s.t}</h3><p>${s.p}</p>`;stepsEl.appendChild(d);
+});
+/* gallery */
+const rail=document.getElementById('rail');
+gallery.forEach(g=>{
+  const f=document.createElement('figure');
+  f.innerHTML=`<img src="${g.img}" alt="${g.t}" loading="lazy"><figcaption><small>${g.tag}</small><b>${g.t}</b></figcaption>`;
+  rail.appendChild(f);
+});
+document.getElementById('railNext').onclick=()=>rail.scrollBy({left:600,behavior:'smooth'});
+document.getElementById('railPrev').onclick=()=>rail.scrollBy({left:-600,behavior:'smooth'});
+let drag=null;
+rail.addEventListener('pointerdown',e=>{drag={x:e.clientX,l:rail.scrollLeft};rail.setPointerCapture(e.pointerId)});
+rail.addEventListener('pointermove',e=>{if(drag)rail.scrollLeft=drag.l-(e.clientX-drag.x)});
+rail.addEventListener('pointerup',()=>drag=null);
+/* bubbles */
+const bub=document.getElementById('bubbles');
+for(let i=0;i<36;i++){
+  const b=document.createElement('div');b.className='bubble';
+  const s=4+Math.random()*16;
+  b.style.cssText=`left:${Math.random()*100}%;bottom:-40px;width:${s}px;height:${s}px;animation-duration:${7+Math.random()*9}s;animation-delay:${-Math.random()*12}s`;
+  bub.appendChild(b);
+}
+/* reveals before and outside the guarded motion block */
+const revealIO=new IntersectionObserver(entries=>{
+  entries.forEach((en,i)=>{if(en.isIntersecting){en.target.style.transitionDelay=(Math.min(i,4)*70)+'ms';en.target.classList.add('in');revealIO.unobserve(en.target);}});
+},{threshold:.1,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>revealIO.observe(el));
+/* counters */
+const countIO=new IntersectionObserver(entries=>{
+  entries.forEach(en=>{
+    if(!en.isIntersecting)return;countIO.unobserve(en.target);
+    const el=en.target,target=parseInt(el.dataset.count,10),t0=performance.now();
+    (function tick(now){const p=Math.min(1,(now-t0)/1900),e=1-Math.pow(1-p,3);
+      el.textContent=Math.round(target*e);if(p<1)requestAnimationFrame(tick);})(t0);
+  });
+},{threshold:.35});
+document.querySelectorAll('[data-count]').forEach(el=>countIO.observe(el));
+window.addEventListener('load',()=>{if(window.ScrollTrigger)ScrollTrigger.refresh();});
+/* motion, guarded so content never depends on libraries loading */
+const hasGsap=typeof gsap!=='undefined'&&typeof ScrollTrigger!=='undefined';
+const hasLenis=typeof Lenis!=='undefined';
+if(!hasGsap){document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));}
+if(hasGsap){
+gsap.registerPlugin(ScrollTrigger);
+const lenis=hasLenis?new Lenis({lerp:.09,smoothWheel:true}):null;
+if(lenis){
+lenis.on('scroll',ScrollTrigger.update);
+gsap.ticker.add(t=>lenis.raf(t*1000));
+}
+gsap.ticker.lagSmoothing(0);
+let lastY=0;const header=document.getElementById('header');
+const onScrollPos=(scroll,limit)=>{
+  document.getElementById('progress').style.width=(scroll/limit*100)+'%';
+  if(scroll>lastY&&scroll>240)header.classList.add('hidden');else header.classList.remove('hidden');
+  lastY=scroll;
+};
+if(lenis)lenis.on('scroll',({scroll,limit})=>onScrollPos(scroll,limit));
+window.addEventListener('scroll',()=>onScrollPos(window.scrollY,document.documentElement.scrollHeight-innerHeight),{passive:true});
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+  const id=a.getAttribute('href');if(id.length>1&&document.querySelector(id)){e.preventDefault();(lenis?lenis.scrollTo(id,{offset:-70}):document.querySelector(id).scrollIntoView({behavior:'smooth'}));}
+}));
+document.getElementById('toTop').addEventListener('click',e=>{e.preventDefault();if(lenis)lenis.scrollTo(0);else window.scrollTo({top:0,behavior:'smooth'});});
+gsap.from('#heroContent .wrap',{y:44,opacity:0,duration:1.1,ease:'power3.out',delay:.1});
+const gaugeDot=document.getElementById('gaugeDot'),gaugeRead=document.getElementById('gaugeRead'),wave=document.getElementById('wave');
+const tl=gsap.timeline({scrollTrigger:{trigger:'.hero-pin',start:'top top',end:'+=260%',scrub:1,pin:true,anticipatePin:1,
+  onUpdate:self=>{
+    const ft=(self.progress*8).toFixed(1);
+    gaugeRead.textContent=ft+' FT';
+    gaugeDot.style.top=(self.progress*100)+'%';
+    gaugeRead.style.top=(self.progress*100)+'%';
+  }}});
+tl.fromTo('#heroSurface img',{scale:1.12},{scale:1.32,ease:'none',duration:1},0)
+  .fromTo('.hero-anim',{y:0,opacity:1},{y:-70,opacity:0,stagger:.05,ease:'none',duration:.28},0)
+  .fromTo('#scrollCue',{opacity:1},{opacity:0,duration:.12},0)
+  .fromTo('#heroUnder',{clipPath:'inset(100% 0 0 0)'},{clipPath:'inset(0% 0 0 0)',ease:'none',duration:.55},.18)
+  .fromTo('#heroUnder img',{scale:1.15},{scale:1.02,ease:'none',duration:.8},.18)
+  .fromTo(wave,{bottom:'-72px'},{bottom:'100%',ease:'none',duration:.55},.18)
+  .fromTo('#diveContent',{opacity:0},{opacity:1,duration:.16},.66)
+  .fromTo('#diveContent h2',{y:70,scale:.94},{y:0,scale:1,duration:.2,ease:'none'},.66)
+  .fromTo('.dive-anim',{y:44,opacity:0},{y:0,opacity:1,stagger:.06,duration:.16},.72)
+  .to({},{duration:.14});
+document.querySelectorAll('[data-parallax]').forEach(el=>{
+  gsap.to(el,{y:parseFloat(el.dataset.parallax),ease:'none',scrollTrigger:{trigger:'.collage',start:'top bottom',end:'bottom top',scrub:1}});
+});
+const stepEls=document.querySelectorAll('.step');
+ScrollTrigger.create({trigger:'#steps',start:'top 65%',end:'bottom 55%',scrub:1,
+  onUpdate:self=>{
+    const p=self.progress,idx=Math.min(4,Math.floor(p*5));
+    document.getElementById('tankWater').style.height=(p*100)+'%';
+    document.getElementById('stepFill').style.height=(p*100)+'%';
+    document.getElementById('tankNum').textContent=idx+1;
+    document.getElementById('tankLabel').textContent='Step '+(idx+1)+' of 5';
+    stepEls.forEach((el,j)=>el.classList.toggle('active',j===idx));
+  }});
+} /* end hasGsap */
+/* caustics ripples */
+const cv=document.getElementById('ripples'),ctx=cv.getContext('2d');let ripples=[];
+function sizeCanvas(){cv.width=cv.offsetWidth;cv.height=cv.offsetHeight;}
+sizeCanvas();window.addEventListener('resize',sizeCanvas);
+cv.parentElement.addEventListener('pointermove',e=>{
+  const r=cv.getBoundingClientRect();
+  ripples.push({x:e.clientX-r.left,y:e.clientY-r.top,r:2,a:.55});
+  if(ripples.length>60)ripples.shift();
+});
+(function draw(t){
+  requestAnimationFrame(draw);
+  const w=cv.width,h=cv.height;if(!w)return;
+  ctx.clearRect(0,0,w,h);
+  const g=ctx.createLinearGradient(0,0,0,h);
+  g.addColorStop(0,'#07333a');g.addColorStop(1,'#041a1e');
+  ctx.fillStyle=g;ctx.fillRect(0,0,w,h);
+  ctx.globalCompositeOperation='lighter';
+  for(let i=0;i<26;i++){
+    const x=(Math.sin(t*.00021+i*1.7)*.5+.5)*w,y=(Math.cos(t*.00017+i*2.3)*.5+.5)*h;
+    const rg=ctx.createRadialGradient(x,y,0,x,y,150+60*Math.sin(t*.0004+i));
+    rg.addColorStop(0,'rgba(29,138,150,.14)');rg.addColorStop(1,'rgba(29,138,150,0)');
+    ctx.fillStyle=rg;ctx.beginPath();ctx.arc(x,y,220,0,7);ctx.fill();
+  }
+  ripples=ripples.filter(r=>r.a>.01);
+  ripples.forEach(r=>{
+    r.r+=2.4;r.a*=.965;
+    ctx.strokeStyle=`rgba(232,213,168,${r.a})`;ctx.lineWidth=1.6;
+    ctx.beginPath();ctx.ellipse(r.x,r.y,r.r*1.7,r.r,0,0,7);ctx.stroke();
+    ctx.strokeStyle=`rgba(255,255,255,${r.a*.6})`;
+    ctx.beginPath();ctx.ellipse(r.x,r.y,r.r*1.1,r.r*.62,0,0,7);ctx.stroke();
+  });
+  ctx.globalCompositeOperation='source-over';
+})(0);
+</script>
+</body>
+</html>

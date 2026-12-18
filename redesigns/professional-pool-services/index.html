@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Professional Pool Services of Central Florida | Hey, Pool Man</title>
+<meta name="description" content="Family-owned pool repairs, leak detection, remodeling, maintenance and installations across Central Florida for over 30 years. Licensed and insured, License #RP0066596.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;0,900;1,900&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#10243e; --teal:#063b3a; --teal2:#0a5550; --cream:#fff6e8; --paper:#fffdf7;
+  --orange:#f2762e; --orange-deep:#d95d17; --aqua:#25b3a7; --sun:#ffb84d;
+  --muted:#5b6a72; --line:rgba(16,36,62,.16); --line-light:rgba(255,246,232,.2);
+  --display:'Archivo',system-ui,sans-serif; --sans:'Work Sans',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:var(--sans);background:var(--teal);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+.wrap{width:min(1320px,92vw);margin:0 auto}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:'';width:26px;height:3px;background:var(--orange);flex:none;border-radius:2px}
+h1,h2,h3{font-family:var(--display);font-weight:900;line-height:.98;letter-spacing:-.015em;text-transform:uppercase}
+h2{font-size:clamp(40px,5.2vw,74px)}
+h2 em,h1 em{font-style:italic;color:var(--orange);padding-right:.06em}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:17px 32px;border-radius:999px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;transition:transform .35s cubic-bezier(.2,.8,.2,1),background .3s;white-space:nowrap}
+.btn:hover{transform:translateY(-3px) rotate(-.5deg)}
+.btn-orange{background:var(--orange);color:#fff;box-shadow:0 14px 34px rgba(242,118,46,.4)}
+.btn-orange:hover{background:var(--orange-deep)}
+.btn-glass{background:rgba(255,255,255,.1);color:#fff;border:1.5px solid rgba(255,255,255,.55);backdrop-filter:blur(8px)}
+.btn-dark{background:var(--ink);color:var(--cream)}
+.btn-outline{border:1.5px solid rgba(16,36,62,.45);color:var(--ink)}
+.btn-white{background:#fff;color:var(--ink)}
+.reveal{opacity:0;transform:translateY(44px);transition:opacity 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.sticker{display:inline-flex;align-items:center;gap:9px;background:var(--sun);color:#4a2a00;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:11px 20px;border-radius:999px;border:2px dashed rgba(74,42,0,.45);transform:rotate(-3deg);box-shadow:0 12px 28px rgba(0,0,0,.28)}
+#progress{position:fixed;top:0;left:0;height:4px;width:0;background:var(--orange);z-index:200}
+header{position:fixed;top:16px;left:50%;transform:translateX(-50%);width:min(1320px,94vw);z-index:150;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .4s}
+header.hidden{transform:translate(-50%,-130%);opacity:0}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:9px 12px 9px 20px;border-radius:999px;background:rgba(6,59,58,.6);border:1px solid rgba(255,246,232,.25);backdrop-filter:blur(14px);box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.logo-chip{background:#fff;border-radius:999px;padding:5px 18px;display:flex;align-items:center}
+.logo-chip img{height:38px;width:auto}
+.nav nav{display:flex;gap:32px}
+.nav nav a{color:var(--cream);font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+.nav nav a:hover{color:var(--sun)}
+.nav .btn{padding:13px 24px}
+@media(max-width:920px){.nav nav{display:none}}
+.hero-pin{position:relative;height:100vh;overflow:hidden;background:var(--teal)}
+.hero-layer{position:absolute;inset:0}
+.hero-layer img{width:100%;height:100%;object-fit:cover}
+#heroSurface img{transform:scale(1.12)}
+.hero-scrim{position:absolute;inset:0;background:linear-gradient(100deg,rgba(6,40,44,.86) 0%,rgba(6,40,44,.5) 48%,rgba(6,40,44,.1) 78%),linear-gradient(to top,rgba(6,40,44,.78),transparent 46%)}
+#heroUnder{clip-path:inset(100% 0 0 0);will-change:clip-path}
+#heroUnder img{transform:scale(1.15);object-position:50% 70%}
+.under-scrim{position:absolute;inset:0;background:linear-gradient(to top,rgba(4,42,46,.75),rgba(4,42,46,.18) 55%,rgba(4,42,46,.32))}
+#wave{position:absolute;left:0;width:100%;height:70px;bottom:-72px;pointer-events:none;z-index:5}
+.bubble{position:absolute;border:1.5px solid rgba(255,255,255,.55);border-radius:50%;background:rgba(255,255,255,.06);animation:rise linear infinite;pointer-events:none}
+@keyframes rise{0%{transform:translateY(0) translateX(0);opacity:0}12%{opacity:.9}88%{opacity:.7}100%{transform:translateY(-105vh) translateX(26px);opacity:0}}
+.hero-content{position:absolute;inset:0;z-index:6;display:flex;align-items:center;padding:128px 0 96px}
+.hero-content .wrap{color:#fff}
+.hero-content .eyebrow{color:#ffd9ae}
+.hero-content h1{font-size:clamp(46px,6.6vw,100px);max-width:12ch;margin:20px 0 18px}
+.hero-sub{font-size:clamp(16px,1.5vw,20px);line-height:1.65;max-width:52ch;color:rgba(255,255,255,.9);font-weight:500}
+.hero-ctas{display:flex;gap:16px;margin-top:28px;flex-wrap:wrap;align-items:center}
+.hero-sticker{margin-top:26px}
+.dive-content{position:absolute;inset:0;z-index:7;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;opacity:0;padding:0 6vw}
+.dive-content h2{font-size:clamp(58px,11vw,168px);color:#fff}
+.dive-content h2 em{color:var(--sun)}
+.dive-content p{font-size:clamp(16px,1.6vw,21px);max-width:56ch;line-height:1.65;color:rgba(255,255,255,.94);margin:20px 0 34px;font-weight:500}
+.scroll-cue{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);z-index:8;color:#fff;text-align:center;font-size:11px;font-weight:700;letter-spacing:.34em;text-transform:uppercase}
+.mouse{width:26px;height:42px;border:2px solid rgba(255,255,255,.75);border-radius:14px;margin:0 auto 12px;position:relative}
+.mouse::after{content:'';position:absolute;left:50%;top:8px;width:4px;height:9px;margin-left:-2px;border-radius:3px;background:var(--orange);animation:cue 1.9s ease-in-out infinite}
+@keyframes cue{0%,100%{transform:translateY(0);opacity:1}55%{transform:translateY(13px);opacity:.15}}
+.gauge{position:absolute;right:44px;top:50%;transform:translateY(-50%);height:56vh;z-index:9;display:flex;flex-direction:column;align-items:center;color:#fff}
+.gauge .g-label{writing-mode:vertical-rl;font-size:10px;font-weight:700;letter-spacing:.4em;text-transform:uppercase;opacity:.85}
+.gauge .g-track{position:relative;flex:1;width:2px;background:rgba(255,255,255,.4);margin:16px 0}
+.gauge .g-dot{position:absolute;left:50%;top:0;width:12px;height:12px;border-radius:50%;background:var(--orange);transform:translate(-50%,-50%);box-shadow:0 0 18px 4px rgba(242,118,46,.8)}
+.gauge .g-read{position:absolute;right:18px;top:0;transform:translateY(-50%);background:var(--orange);color:#fff;padding:6px 12px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.12em;white-space:nowrap;box-shadow:0 8px 20px rgba(0,0,0,.3)}
+@media(max-width:760px){.gauge{display:none}}
+@media(max-height:820px) and (min-width:761px){
+  .hero-content{padding:112px 0 76px}
+  .hero-content h1{font-size:clamp(40px,5.4vw,74px);margin:14px 0 12px}
+  .hero-sub{font-size:16px;line-height:1.55}
+  .hero-ctas{margin-top:20px}.hero-sticker{margin-top:16px}
+  .btn{padding:14px 26px}
+}
+.marquee{background:var(--orange);overflow:hidden;padding:20px 0;transform:rotate(-.6deg) scale(1.02)}
+.marquee-track{display:flex;width:max-content;animation:scrollx 28s linear infinite}
+.marquee span{font-family:var(--display);font-weight:900;font-style:italic;text-transform:uppercase;font-size:clamp(22px,2.5vw,36px);color:#fff;padding:0 24px;white-space:nowrap;display:flex;align-items:center;gap:48px}
+.marquee i{width:11px;height:11px;background:var(--cream);border-radius:50%;flex:none}
+@keyframes scrollx{to{transform:translateX(-50%)}}
+section{padding:clamp(90px,10vw,140px) 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:64px;flex-wrap:wrap}
+.sec-head p{max-width:44ch;line-height:1.7;font-size:16.5px}
+.dark{background:var(--teal);color:var(--cream)}
+.dark .sec-head p{color:rgba(255,246,232,.78)}
+.svc-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:start}
+.acc-item{border-top:2px dashed rgba(255,246,232,.35)}
+.acc-item:last-child{border-bottom:2px dashed rgba(255,246,232,.35)}
+.acc-head{width:100%;background:none;border:0;cursor:pointer;display:flex;align-items:center;gap:24px;padding:28px 4px;text-align:left;color:rgba(255,246,232,.5);transition:color .35s;font-family:inherit}
+.acc-num{font-family:var(--display);font-weight:900;font-style:italic;font-size:30px;color:var(--orange)}
+.acc-title{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(26px,3.2vw,44px);flex:1;line-height:1}
+.acc-toggle{width:46px;height:46px;flex:none;border-radius:50%;border:2px dashed rgba(255,246,232,.5);display:grid;place-items:center;font-size:22px;color:inherit;transition:background .35s,color .35s,transform .45s}
+.acc-item.open .acc-head{color:#fff}
+.acc-item.open .acc-toggle{background:var(--orange);color:#fff;transform:rotate(45deg);border-color:var(--orange)}
+.acc-body{max-height:0;overflow:hidden;transition:max-height .65s cubic-bezier(.2,.8,.2,1)}
+.acc-body .acc-inner{padding:0 4px 32px 66px}
+.acc-body p{line-height:1.75;color:rgba(255,246,232,.82);font-size:16.5px;max-width:56ch}
+.acc-tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
+.acc-tags span{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border:1.5px dashed rgba(255,184,77,.65);color:#ffd9ae;padding:7px 14px;border-radius:999px}
+.svc-media{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:4/4.7;position:sticky;top:110px;border:3px solid var(--cream);box-shadow:14px 14px 0 rgba(242,118,46,.85)}
+.svc-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .8s ease,transform 1.4s ease}
+.svc-media img.active{opacity:1;transform:scale(1)}
+.svc-count{position:absolute;right:18px;bottom:18px;z-index:3;background:var(--orange);color:#fff;padding:8px 16px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.2em;transform:rotate(-2deg)}
+@media(max-width:960px){.svc-grid{grid-template-columns:1fr}.svc-media{position:relative;top:0;aspect-ratio:4/3}}
+.leak{background:var(--cream)}
+.leak-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.leak .eyebrow{color:var(--orange-deep)}
+.leak h2{margin:22px 0 24px}
+.leak h2 em{color:var(--orange-deep)}
+.leak p{line-height:1.8;color:#3d4a55;font-size:17px;margin-bottom:18px}
+.ticket{background:var(--paper);border:2px dashed rgba(16,36,62,.4);border-radius:22px;padding:34px;position:relative;box-shadow:0 24px 50px rgba(16,36,62,.12)}
+.ticket::before,.ticket::after{content:'';position:absolute;width:34px;height:34px;border-radius:50%;background:var(--cream);top:50%;transform:translateY(-50%)}
+.ticket::before{left:-19px}.ticket::after{right:-19px}
+.ticket h3{font-size:24px;margin-bottom:18px}
+.ticket ul{list-style:none}
+.ticket li{display:flex;gap:12px;padding:13px 0;border-top:1.5px dashed var(--line);font-weight:600;font-size:15.5px;line-height:1.5}
+.ticket li::before{content:'✓';width:25px;height:25px;flex:none;border-radius:50%;background:var(--aqua);color:#fff;display:grid;place-items:center;font-size:13px}
+.leak-photo{position:relative}
+.leak-photo img{border-radius:26px;aspect-ratio:4/3.4;object-fit:cover;width:100%;border:3px solid #fff;box-shadow:0 30px 70px rgba(16,36,62,.25);transform:rotate(1.6deg)}
+.leak-photo .sticker{position:absolute;left:-14px;bottom:26px;transform:rotate(-5deg)}
+@media(max-width:960px){.leak-grid{grid-template-columns:1fr}}
+.about{background:var(--paper)}
+.about-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:70px;align-items:center}
+.about .eyebrow{color:var(--orange-deep)}
+.about h2{margin:22px 0 26px}
+.about h2 em{color:var(--orange-deep)}
+.about p{line-height:1.8;color:#3d4a55;font-size:17px;margin-bottom:18px}
+.checks{list-style:none;margin:28px 0 38px;display:grid;grid-template-columns:1fr 1fr;gap:14px 26px}
+.checks li{display:flex;gap:12px;align-items:center;font-weight:700;font-size:15.5px}
+.checks li::before{content:'✓';width:26px;height:26px;flex:none;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-size:13px}
+.about-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.collage{position:relative;min-height:640px}
+.collage img{position:absolute;border-radius:24px;object-fit:cover;border:3px solid #fff;box-shadow:0 30px 70px rgba(16,36,62,.28)}
+.collage .c1{width:66%;height:74%;left:0;top:0;transform:rotate(-1.5deg)}
+.collage .c2{width:50%;height:58%;right:0;top:14%;transform:rotate(2deg)}
+.collage .c3{width:46%;height:42%;left:12%;bottom:0;transform:rotate(-2.4deg)}
+.badge{position:absolute;right:4%;bottom:2%;width:172px;height:172px;z-index:4}
+.badge .disc{position:absolute;inset:0;border-radius:50%;background:var(--orange);border:3px dashed rgba(255,255,255,.75);box-shadow:0 24px 50px rgba(217,93,23,.45)}
+.badge svg{position:absolute;inset:0;animation:spin 18s linear infinite}
+.badge svg text{font-size:12px;font-weight:700;letter-spacing:.22em;fill:#fff;text-transform:uppercase;font-family:var(--sans)}
+.badge .core{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff}
+.badge .core b{font-family:var(--display);font-weight:900;font-style:italic;font-size:44px;line-height:1}
+.badge .core span{font-size:10px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;margin-top:4px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:960px){.about-grid{grid-template-columns:1fr}.collage{min-height:480px}}
+.stats{background:var(--paper);padding-top:0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px dashed var(--line)}
+.stat{padding:50px 30px 8px;border-left:2px dashed var(--line)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat b{font-family:var(--display);font-weight:900;font-style:italic;font-size:clamp(50px,5.4vw,82px);color:var(--teal2);display:block;line-height:1}
+.stat b em{color:var(--orange)}
+.stat>span{display:block;margin-top:14px;font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);line-height:1.7}
+@media(max-width:860px){.stats-grid{grid-template-columns:1fr 1fr}.stat{border-left:0;padding-left:0}}
+.why{background:var(--cream)}
+.why .eyebrow{color:var(--orange-deep)}
+.why h2 em{color:var(--orange-deep)}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.why-card{background:var(--paper);border:2px dashed rgba(16,36,62,.35);border-radius:22px;padding:32px 28px;position:relative;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.why-card:nth-child(odd){transform:rotate(-1deg)}
+.why-card:nth-child(even){transform:rotate(1deg) translateY(14px)}
+.why-card:hover{transform:rotate(0) translateY(-6px)}
+.why-card b.num{font-family:var(--display);font-weight:900;font-style:italic;font-size:52px;color:var(--orange);line-height:1}
+.why-card h3{font-size:21px;margin:18px 0 12px;line-height:1.15}
+.why-card p{line-height:1.7;color:#3d4a55;font-size:15px}
+@media(max-width:1020px){.why-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.why-grid{grid-template-columns:1fr}.why-card:nth-child(even){transform:rotate(1deg)}}
+.process-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:start}
+.tank-wrap{position:sticky;top:120px}
+.tank{margin-top:44px;width:min(340px,80%);height:380px;border:3px dashed rgba(255,246,232,.5);border-top:0;border-radius:0 0 36px 36px;position:relative;overflow:hidden;background:rgba(255,255,255,.04)}
+.tank-water{position:absolute;left:0;right:0;bottom:0;height:0%;background:linear-gradient(to top,#0a6e63,#25b3a7)}
+.tank-water::before{content:'';position:absolute;top:-14px;left:-10%;width:120%;height:22px;background:radial-gradient(ellipse 60px 14px at 30px 12px,#25b3a7 60%,transparent 61%),radial-gradient(ellipse 60px 14px at 110px 12px,#25b3a7 60%,transparent 61%);background-size:140px 22px;animation:slosh 3.2s ease-in-out infinite alternate}
+@keyframes slosh{from{transform:translateX(-16px)}to{transform:translateX(16px)}}
+.tank-num{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2;color:#fff}
+.tank-num b{font-family:var(--display);font-weight:900;font-style:italic;font-size:118px;line-height:1;text-shadow:0 6px 30px rgba(0,0,0,.35)}
+.tank-num span{font-size:11px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;margin-top:10px}
+.steps{position:relative;padding-left:56px}
+.steps::before{content:'';position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:rgba(255,246,232,.18)}
+#stepFill{position:absolute;left:9px;top:8px;width:3px;height:0;background:var(--orange)}
+.step{position:relative;padding:32px 0;opacity:.35;transition:opacity .5s}
+.step::before{content:'';position:absolute;left:-56px;top:50px;width:20px;height:20px;border-radius:50%;border:2px dashed rgba(255,246,232,.55);background:var(--teal);transition:background .4s,border-color .4s}
+.step.active{opacity:1}
+.step.active::before{background:var(--orange);border-color:var(--orange)}
+.step h3{font-size:clamp(28px,3.2vw,44px);margin-bottom:12px}
+.step h3 em{font-style:italic;color:var(--orange)}
+.step p{line-height:1.75;color:rgba(255,246,232,.8);max-width:54ch;font-size:16.5px}
+@media(max-width:960px){.process-grid{grid-template-columns:1fr}.tank-wrap{position:relative;top:0}}
+.gallery{background:var(--cream);overflow:hidden}
+.gallery .eyebrow{color:var(--orange-deep)}
+.gallery h2 em{color:var(--orange-deep)}
+.rail{display:flex;gap:28px;overflow-x:auto;padding:14px 4vw 84px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.rail figure{flex:none;width:min(560px,82vw);border-radius:24px;overflow:hidden;position:relative;aspect-ratio:4/3;border:3px solid #fff;box-shadow:0 24px 50px rgba(16,36,62,.2)}
+.rail figure:nth-child(odd){transform:rotate(-1.2deg)}
+.rail figure:nth-child(even){transform:translateY(44px) rotate(1.2deg)}
+.rail img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.rail figure:hover img{transform:scale(1.07)}
+.rail figcaption{position:absolute;left:0;right:0;bottom:0;padding:70px 30px 26px;background:linear-gradient(to top,rgba(6,40,44,.88),transparent);color:#fff}
+.rail figcaption small{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--sun)}
+.rail figcaption b{display:block;font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:26px;margin-top:6px;line-height:1.1}
+.arrows{display:flex;gap:12px}
+.arrows button{width:58px;height:58px;border-radius:50%;border:2px dashed rgba(16,36,62,.45);background:transparent;font-size:20px;cursor:pointer;transition:background .3s,color .3s;color:var(--ink)}
+.arrows button:hover{background:var(--orange);border-color:var(--orange);color:#fff}
+.cta{position:relative;background:#05302f;color:#fff;text-align:center;overflow:hidden}
+#ripples{position:absolute;inset:0;width:100%;height:100%}
+.cta .wrap{position:relative;z-index:2}
+.cta .eyebrow{justify-content:center;color:#ffd9ae}
+.cta .eyebrow::after{content:'';width:26px;height:3px;background:var(--orange);border-radius:2px}
+.cta h2{font-size:clamp(52px,8vw,116px);margin:26px 0 22px}
+.cta p{max-width:58ch;margin:0 auto;line-height:1.75;color:rgba(255,255,255,.88);font-size:17px}
+.cta .hero-ctas{justify-content:center}
+.ripple-note{margin-top:34px;font-size:11px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:rgba(255,255,255,.62)}
+.contact-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:80px;text-align:left}
+.card{background:rgba(255,255,255,.07);border:2px dashed rgba(255,255,255,.35);border-radius:20px;padding:28px;backdrop-filter:blur(6px)}
+.card small{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--sun)}
+.card b{display:block;font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:21px;margin-top:12px;line-height:1.25}
+.card span{display:block;margin-top:8px;color:rgba(255,255,255,.78);line-height:1.6;font-size:14.5px}
+@media(max-width:960px){.contact-cards{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.contact-cards{grid-template-columns:1fr}}
+footer{background:#0a1a2e;color:var(--cream);padding:90px 0 40px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:50px}
+footer p{color:rgba(255,246,232,.68);line-height:1.75;margin-top:22px;max-width:38ch;font-size:15px}
+footer h4{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--sun);margin-bottom:22px}
+footer ul{list-style:none}
+footer li{margin-bottom:13px}
+footer li a{color:rgba(255,246,232,.82);font-size:15px}
+footer li a:hover{color:var(--sun)}
+.foot-base{margin-top:70px;padding-top:28px;border-top:2px dashed var(--line-light);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:rgba(255,246,232,.58)}
+.foot-base a{font-weight:700;letter-spacing:.24em;text-transform:uppercase;font-size:11px;color:var(--cream)}
+.concept{margin-top:16px;font-size:12px;color:rgba(255,246,232,.42)}
+@media(max-width:960px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){
+  section{padding:72px 0}
+  header{top:10px;width:94vw}
+  .nav{padding:8px 8px 8px 12px;gap:12px}
+  .logo-chip{padding:4px 12px}.logo-chip img{height:28px}
+  .nav .btn{padding:11px 16px;font-size:11px;letter-spacing:.08em}
+  .hero-content{padding:104px 0 84px;align-items:flex-end}
+  .hero-content h1{font-size:clamp(40px,11.5vw,58px);max-width:11ch}
+  .hero-sub{font-size:15.5px;line-height:1.6}
+  .hero-ctas{gap:12px}
+  .hero-ctas .btn{padding:15px 22px;font-size:12px}
+  .sticker{font-size:11.5px;padding:9px 16px}
+  .dive-content h2{font-size:clamp(52px,16vw,96px)}
+  .dive-content p{font-size:15.5px}
+  .scroll-cue{bottom:16px;font-size:10px}
+  .mouse{width:22px;height:36px}
+  h2{font-size:clamp(34px,9.5vw,48px)}
+  .sec-head{margin-bottom:40px;gap:18px}
+  .acc-head{gap:14px;padding:22px 2px}
+  .acc-num{font-size:24px}
+  .acc-title{font-size:25px}
+  .acc-toggle{width:38px;height:38px}
+  .acc-body .acc-inner{padding:0 2px 26px 0}
+  .acc-body p{font-size:15.5px}
+  .checks{grid-template-columns:1fr}
+  .collage{min-height:420px}
+  .badge{width:134px;height:134px}
+  .badge .core b{font-size:34px}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .stat{padding:34px 16px 6px}
+  .tank{height:300px;width:min(300px,86%)}
+  .tank-num b{font-size:84px}
+  .steps{padding-left:42px}
+  .step::before{left:-42px}
+  .rail figure{width:84vw}
+  .rail figcaption b{font-size:21px}
+  .cta h2{font-size:clamp(44px,13vw,72px)}
+  .contact-cards{margin-top:52px}
+  .foot-grid{grid-template-columns:1fr;gap:36px}
+  .marquee span{font-size:21px;padding:0 18px;gap:36px}
+  .ticket{padding:26px 22px}
+}
+.pdf-hero{display:none}
+@media print{
+  header,#progress,.gauge,.scroll-cue,.marquee,.arrows,#ripples{display:none!important}
+  .hero-pin{display:none!important}
+  .pdf-hero{display:block;position:relative;height:92vh;overflow:hidden}
+  .pdf-hero img{width:100%;height:100%;object-fit:cover}
+  .reveal{opacity:1!important;transform:none!important}
+  .acc-body{max-height:none!important}
+  .rail{flex-wrap:wrap;overflow:visible}
+  .rail figure{transform:none!important}
+  section{padding:50px 0}
+  *{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<header id="header">
+  <div class="nav">
+    <a class="logo-chip" href="#top"><img src="https://heypoolman.com/wp-content/uploads/2024/05/Professional-Pool-Services-Website-Logos-3.png" alt="Professional Pool Services of Central Florida"></a>
+    <nav>
+      <a href="#services">Services</a><a href="#leaks">Leak Detection</a><a href="#about">About</a><a href="#process">Process</a><a href="#gallery">Projects</a>
+    </nav>
+    <a class="btn btn-orange" href="tel:+14077187520">(407) 718-7520</a>
+  </div>
+</header>
+
+<div class="hero-pin" id="top">
+  <div class="hero-layer" id="heroSurface">
+    <img src="https://heypoolman.com/wp-content/uploads/2025/02/4498981264137323247.jpg" alt="Bright blue freeform pool cared for in Central Florida">
+    <div class="hero-scrim"></div>
+  </div>
+  <div class="hero-layer" id="heroUnder">
+    <img src="https://heypoolman.com/wp-content/uploads/2024/05/9-1536x1025.png" alt="Travertine spa spilling into a remodeled pool">
+    <div class="under-scrim"></div>
+    <div id="bubbles"></div>
+  </div>
+  <svg id="wave" viewBox="0 0 1440 70" preserveAspectRatio="none"><path id="wavePath" fill="rgba(37,179,167,0)" d="M0,40 C240,10 480,70 720,40 C960,10 1200,70 1440,40 L1440,70 L0,70 Z"/></svg>
+  <div class="hero-content" id="heroContent">
+    <div class="wrap">
+      <div class="eyebrow hero-anim">Pool Repairs · Remodels · Maintenance · Central Florida</div>
+      <h1 class="hero-anim">Swim, relax, enjoy. <em>We handle the rest.</em></h1>
+      <p class="hero-sub hero-anim">A pool should be the centerpiece of your backyard. When leaks, repairs or an outdated design get in the way, call the family Central Florida has trusted for over 30 years.</p>
+      <div class="hero-ctas hero-anim">
+        <a class="btn btn-orange" href="#contact">Get Started →</a>
+        <a class="btn btn-glass" href="#services">See Services</a>
+      </div>
+      <div class="hero-sticker hero-anim"><span class="sticker">★ 30+ years, family-owned · Licensed &amp; insured</span></div>
+    </div>
+  </div>
+  <div class="dive-content" id="diveContent">
+    <h2>Hey, <em>pool man.</em></h2>
+    <p class="dive-anim">Leak detection, repairs, remodels and weekly care from one family-owned team. Free, no-obligation consultations and honest, upfront pricing.</p>
+    <div class="hero-ctas dive-anim" style="justify-content:center;margin-top:0">
+      <a class="btn btn-white" href="#services">Explore Services →</a>
+      <a class="btn btn-glass" href="tel:+14077187520">Call (407) 718-7520</a>
+    </div>
+  </div>
+  <div class="scroll-cue" id="scrollCue"><div class="mouse"></div>Scroll to dive in</div>
+  <div class="gauge" id="gauge">
+    <span class="g-label">Surface</span>
+    <div class="g-track"><div class="g-dot" id="gaugeDot"></div><div class="g-read" id="gaugeRead">0.0 FT</div></div>
+    <span class="g-label">8 FT</span>
+  </div>
+</div>
+<div class="pdf-hero"><img src="https://heypoolman.com/wp-content/uploads/2025/02/4498981264137323247.jpg" alt=""></div>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack"></div></div>
+
+<section class="dark" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal" style="color:#ffd9ae">Our Services</div>
+        <h2 class="reveal" style="margin-top:20px">Complete pool care, <em>one call.</em></h2>
+      </div>
+      <p class="reveal">A total transformation, essential repairs, or routine maintenance. Whatever your pool needs, our expert team keeps it in top shape.</p>
+    </div>
+    <div class="svc-grid">
+      <div id="accordion"></div>
+      <div class="svc-media" id="svcMedia"><div class="svc-count" id="svcCount">01 / 04</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="leak" id="leaks">
+  <div class="wrap leak-grid">
+    <div>
+      <div class="eyebrow reveal">Leak Detection Spotlight</div>
+      <h2 class="reveal">Losing water? <em>We find the leak.</em></h2>
+      <p class="reveal">Whether it is leaks, structural damage, or outdated equipment, we fix the root cause, not just the symptoms. A malfunctioning pool can lead to bigger issues if left unchecked, so we diagnose and fix all types of pool problems quickly and efficiently.</p>
+      <p class="reveal">Smart repairs also save money: energy-efficient upgrades and durable fixes help you reduce water waste, lower energy costs, and extend equipment life.</p>
+      <div class="ticket reveal">
+        <h3>On the repair ticket</h3>
+        <ul>
+          <li>Leak detection and plumbing repairs</li>
+          <li>Pump, filter, and heater fixes</li>
+          <li>Structural and tile repairs</li>
+          <li>Chlorine and salt system repairs</li>
+        </ul>
+      </div>
+      <div class="hero-ctas reveal">
+        <a class="btn btn-orange" href="tel:+14077187520">Call (407) 718-7520 →</a>
+        <a class="btn btn-outline" href="mailto:scott@heypoolman.com">scott@heypoolman.com</a>
+      </div>
+    </div>
+    <div class="leak-photo reveal">
+      <img src="https://heypoolman.com/wp-content/uploads/2025/02/6732577127346378395.jpg" alt="Pool under service in a screened Central Florida backyard">
+      <span class="sticker">We solve problems, not just patch them</span>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="eyebrow reveal">Who We Are</div>
+      <h2 class="reveal">More than a pool service. <em>We protect your investment.</em></h2>
+      <p class="reveal">For over 30 years, Professional Pool Services of Central Florida has brought precision, expertise, and craftsmanship to every job, ensuring your pool looks great, functions flawlessly, and lasts for years to come.</p>
+      <p class="reveal">As a family-owned and operated company, we take pride in our work, delivering professional-grade repairs, stunning remodels, and meticulous maintenance so your pool stays safe, efficient, and enjoyable.</p>
+      <ul class="checks reveal">
+        <li>Family-owned and operated</li>
+        <li>Licensed and insured, #RP0066596</li>
+        <li>Free, no-obligation consultations</li>
+        <li>Honest, upfront pricing</li>
+      </ul>
+      <div class="about-ctas reveal">
+        <a class="btn btn-dark" href="#contact">Ready to Start? →</a>
+        <a class="btn btn-outline" href="#gallery">See Projects</a>
+      </div>
+    </div>
+    <div class="collage reveal">
+      <img class="c1" data-parallax="-30" src="https://heypoolman.com/wp-content/uploads/elementor/thumbs/4-qoqkd7fpgnsybz2lvyvl17pam8z9j0fcv7fit3vtvk.png" alt="Palm trees over a Central Florida pool">
+      <img class="c2" data-parallax="40" src="https://heypoolman.com/wp-content/uploads/elementor/thumbs/5-qoqkdfw9664j8gqbikj85nkfyptkgacxwdawl4x2u0.png" alt="Turquoise pool under palm shade">
+      <img class="c3" data-parallax="-18" src="https://heypoolman.com/wp-content/uploads/2025/02/8321546303161151299.jpg" alt="Screened backyard pool, clean and blue">
+      <div class="badge" aria-hidden="true">
+        <div class="disc"></div>
+        <svg viewBox="0 0 172 172"><defs><path id="ring" d="M86,86 m-64,0 a64,64 0 1,1 128,0 a64,64 0 1,1 -128,0"/></defs><text><textPath href="#ring">Family owned · Central Florida · Hey Pool Man · </textPath></text></svg>
+        <div class="core"><b>30+</b><span>Years</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="wrap stats-grid">
+    <div class="stat reveal"><b><span data-count="30">0</span><em>+</em></b><span>Years serving Central Florida</span></div>
+    <div class="stat reveal"><b><span data-count="4">0</span></b><span>Remodels, repairs, maintenance, installations</span></div>
+    <div class="stat reveal"><b><span data-count="5">0</span></b><span>Towns from Winter Springs to Longwood</span></div>
+    <div class="stat reveal"><b><span data-count="100">0</span><em>%</em></b><span>Family-owned and operated</span></div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal">Benefits</div>
+        <h2 class="reveal" style="margin-top:20px">Why work with <em>a pro?</em></h2>
+      </div>
+      <p class="reveal" style="color:var(--muted)">Upgrading or repairing a pool is a big investment. We make sure you get the best value for your money, without cutting corners.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal"><b class="num">01</b><h3>Upfront, honest pricing</h3><p>Clear, detailed estimates before work begins. No hidden fees, no last-minute add-ons, just fair pricing for top-quality work.</p></div>
+      <div class="why-card reveal"><b class="num">02</b><h3>The look you want, on budget</h3><p>High-end luxury or a stylish, cost-effective refresh. We help you choose materials and design elements without overspending.</p></div>
+      <div class="why-card reveal"><b class="num">03</b><h3>Smart investments that save</h3><p>Energy-efficient upgrades, durable resurfacing, and long-lasting repairs help you avoid expensive future fixes.</p></div>
+      <div class="why-card reveal"><b class="num">04</b><h3>Your pool, your style</h3><p>No one-size-fits-all. Sleek and modern, tropical resort vibes, or classic elegance, with custom finishes, tile, decking and lighting.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="process">
+  <div class="wrap process-grid">
+    <div class="tank-wrap">
+      <div class="eyebrow reveal" style="color:#ffd9ae">How It Works</div>
+      <h2 class="reveal" style="margin-top:20px">From first call to <em>crystal clear.</em></h2>
+      <div class="tank" aria-hidden="true">
+        <div class="tank-water" id="tankWater"></div>
+        <div class="tank-num"><b id="tankNum">1</b><span id="tankLabel">Step 1 of 5</span></div>
+      </div>
+    </div>
+    <div class="steps" id="steps"><div id="stepFill"></div></div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap sec-head" style="margin-bottom:44px">
+    <div>
+      <div class="eyebrow reveal">Projects</div>
+      <h2 class="reveal" style="margin-top:20px">Transforming pools <em>across Central Florida.</em></h2>
+    </div>
+    <div class="arrows reveal">
+      <button id="railPrev" aria-label="Previous">←</button>
+      <button id="railNext" aria-label="Next">→</button>
+    </div>
+  </div>
+  <div class="rail" id="rail"></div>
+</section>
+
+<section class="cta" id="contact">
+  <canvas id="ripples"></canvas>
+  <div class="wrap">
+    <div class="eyebrow reveal">Ready to Start?</div>
+    <h2 class="reveal">Let's get <em>to work.</em></h2>
+    <p class="reveal">Have questions about pool remodeling, repairs, maintenance, or a new installation? Our expert team is here to help, with free, no-obligation consultations and honest, upfront pricing.</p>
+    <div class="hero-ctas reveal">
+      <a class="btn btn-orange" href="tel:+14077187520">Call (407) 718-7520 →</a>
+      <a class="btn btn-glass" href="mailto:scott@heypoolman.com">scott@heypoolman.com</a>
+    </div>
+    <div class="ripple-note reveal">Touch the water, it ripples</div>
+    <div class="contact-cards">
+      <div class="card reveal"><small>Call or Email</small><b>(407) 718-7520</b><span>scott@heypoolman.com</span></div>
+      <div class="card reveal"><small>Service Area</small><b>All of Central Florida</b><span>Winter Springs · Oviedo · Lake Mary · Winter Park · Longwood</span></div>
+      <div class="card reveal"><small>Licensed &amp; Insured</small><b>License #RP0066596</b><span>Family-owned and operated for over 30 years.</span></div>
+      <div class="card reveal"><small>Free Consultation</small><b>No obligation</b><span>Remodeling, repairs, maintenance, or a new installation.</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo-chip" href="#top" style="display:inline-flex"><img src="https://heypoolman.com/wp-content/uploads/2024/05/Professional-Pool-Services-Website-Logos-3.png" alt="Professional Pool Services of Central Florida"></a>
+        <p>Family-owned pool repairs, remodels, maintenance and installations across Central Florida for over 30 years. Swim, relax, and enjoy. We handle the rest.</p>
+      </div>
+      <div><h4>Services</h4><ul><li><a href="#services">Remodeling &amp; Renovations</a></li><li><a href="#leaks">Repairs &amp; Leak Detection</a></li><li><a href="#services">Maintenance &amp; Cleaning</a></li><li><a href="#services">New Installations</a></li></ul></div>
+      <div><h4>Explore</h4><ul><li><a href="#about">About Us</a></li><li><a href="#process">Process</a></li><li><a href="#gallery">Projects</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h4>Get in Touch</h4><ul><li><a href="tel:+14077187520">(407) 718-7520</a></li><li><a href="mailto:scott@heypoolman.com">scott@heypoolman.com</a></li><li>Winter Springs · Oviedo · Lake Mary<br>Winter Park · Longwood</li><li>Licensed &amp; Insured · #RP0066596</li></ul></div>
+    </div>
+    <div class="foot-base">
+      <span>© Professional Pool Services of Central Florida. All rights reserved.</span>
+      <a href="#top" id="toTop">Back to surface ↑</a>
+    </div>
+    <div class="concept">Concept homepage design prepared for Professional Pool Services of Central Florida</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script>
+const UP='https://heypoolman.com/wp-content/uploads/';
+const services=[
+ {t:'Remodeling',img:UP+'2024/05/9-1536x1025.png',alt:'Travertine spa and remodeled pool',p:'If you are tired of how your pool looks, it is time for an upgrade. We transform outdated pools into modern, stylish, and functional spaces, and we do not just fix problems, we reinvent pools.',tags:['Resurfacing & refinishing','Tile, coping & decking','Sun shelves & seating','Water features & LED']},
+ {t:'Repairs',img:UP+'2025/02/6732577127346378395.jpg',alt:'Pool being serviced in a screened backyard',p:'A malfunctioning pool can lead to bigger issues if left unchecked. We diagnose and fix all types of pool problems quickly and efficiently, root cause first.',tags:['Leak detection & plumbing','Pump, filter & heater','Structural & tile repairs','Chlorine & salt systems']},
+ {t:'Maintenance',img:UP+'2025/02/8321546303161151299.jpg',alt:'Clean blue screened pool',p:'Enjoy your pool, we handle the upkeep. Our maintenance plans keep your pool clean, safe, and crystal clear year-round, preventing costly breakdowns and water quality issues.',tags:['Chemical balancing','Pump & skimmer care','Vacuuming & brushing','One-time & routine plans']},
+ {t:'Installations',img:UP+'elementor/thumbs/3-qoqkdneyouettcfeans8plo4pssi5v6sleisfclxg8.png',alt:'New custom pool beside a Florida home',p:'Dreaming of a brand-new pool? We design and build custom inground pools that match your style, space, and budget, with premium materials and expert craftsmanship.',tags:['Custom design & build','Durable materials','Energy-efficient options','Permitting handled']}
+];
+const stepsData=[
+ {t:'Call',p:'Tell us what is going on, a leak, a green pool, a remodel dream, or a brand-new build. Consultations are free, with no obligation.'},
+ {t:'Diagnose',p:'We find the root cause, not just the symptoms, from leak detection and plumbing to pumps, filters, heaters and structure.'},
+ {t:'Quote',p:'Clear, detailed estimates before work begins. No hidden fees, no last-minute add-ons, just fair pricing for top-quality work.'},
+ {t:'Fix & Finish',p:'Professional-grade repairs, stunning remodels, and meticulous maintenance, done by a family that has done this for over 30 years.'},
+ {t:'Swim',p:'Crystal clear and ready. Then we keep it that way, season after season, across Central Florida.'}
+];
+const gallery=[
+ {img:UP+'2025/02/4498981264137323247.jpg',tag:'Maintenance',t:'Freeform and crystal clear'},
+ {img:UP+'2024/05/9-1536x1025.png',tag:'Remodel',t:'Travertine spa, fresh finish'},
+ {img:UP+'elementor/thumbs/4-qoqkd7fpgnsybz2lvyvl17pam8z9j0fcv7fit3vtvk.png',tag:'Florida Living',t:'Palms over blue water'},
+ {img:UP+'2025/02/8321546303161151299.jpg',tag:'Cleaning',t:'Screened in, sparkling'},
+ {img:UP+'elementor/thumbs/5-qoqkdfw9664j8gqbikj85nkfyptkgacxwdawl4x2u0.png',tag:'Remodel',t:'Resort vibes at home'},
+ {img:UP+'2025/02/3299723725748699505.jpg',tag:'Repairs',t:'Back to blue again'}
+];
+const words=['Leak Detection','Pool Repairs','Remodels','Weekly Cleaning','New Installations','Free Consultations','Family-Owned','30+ Years'];
+const seq=words.map(w=>`<span>${w}<i></i></span>`).join('');
+document.getElementById('marqueeTrack').innerHTML=seq+seq;
+const acc=document.getElementById('accordion'),media=document.getElementById('svcMedia'),count=document.getElementById('svcCount');
+services.forEach((s,i)=>{
+  const d=document.createElement('div');d.className='acc-item'+(i===0?' open':'');
+  d.innerHTML=`<button class="acc-head"><span class="acc-num">0${i+1}</span><span class="acc-title">${s.t}</span><span class="acc-toggle">+</span></button><div class="acc-body"><div class="acc-inner"><p>${s.p}</p><div class="acc-tags">${s.tags.map(t=>`<span>${t}</span>`).join('')}</div></div></div>`;
+  acc.appendChild(d);
+  const im=document.createElement('img');im.src=s.img;im.alt=s.alt;if(i===0)im.className='active';media.appendChild(im);
+});
+function setAcc(i){
+  document.querySelectorAll('.acc-item').forEach((el,j)=>{
+    const body=el.querySelector('.acc-body');
+    if(j===i){el.classList.add('open');body.style.maxHeight=body.scrollHeight+'px';}
+    else{el.classList.remove('open');body.style.maxHeight='0px';}
+  });
+  media.querySelectorAll('img').forEach((im,j)=>im.classList.toggle('active',j===i));
+  count.textContent='0'+(i+1)+' / 04';
+}
+document.querySelectorAll('.acc-head').forEach((h,i)=>h.addEventListener('click',()=>setAcc(i)));
+window.addEventListener('load',()=>setAcc(0));
+const stepsEl=document.getElementById('steps');
+stepsData.forEach((s,i)=>{
+  const d=document.createElement('div');d.className='step';
+  d.innerHTML=`<h3><em>0${i+1}.</em> ${s.t}</h3><p>${s.p}</p>`;stepsEl.appendChild(d);
+});
+const rail=document.getElementById('rail');
+gallery.forEach(g=>{
+  const f=document.createElement('figure');
+  f.innerHTML=`<img src="${g.img}" alt="${g.t}" loading="lazy"><figcaption><small>${g.tag}</small><b>${g.t}</b></figcaption>`;
+  rail.appendChild(f);
+});
+document.getElementById('railNext').onclick=()=>rail.scrollBy({left:600,behavior:'smooth'});
+document.getElementById('railPrev').onclick=()=>rail.scrollBy({left:-600,behavior:'smooth'});
+let drag=null;
+rail.addEventListener('pointerdown',e=>{drag={x:e.clientX,l:rail.scrollLeft};rail.setPointerCapture(e.pointerId)});
+rail.addEventListener('pointermove',e=>{if(drag)rail.scrollLeft=drag.l-(e.clientX-drag.x)});
+rail.addEventListener('pointerup',()=>drag=null);
+const bub=document.getElementById('bubbles');
+for(let i=0;i<36;i++){
+  const b=document.createElement('div');b.className='bubble';
+  const s=4+Math.random()*16;
+  b.style.cssText=`left:${Math.random()*100}%;bottom:-40px;width:${s}px;height:${s}px;animation-duration:${7+Math.random()*9}s;animation-delay:${-Math.random()*12}s`;
+  bub.appendChild(b);
+}
+const revealIO=new IntersectionObserver(entries=>{
+  entries.forEach((en,i)=>{if(en.isIntersecting){en.target.style.transitionDelay=(Math.min(i,4)*70)+'ms';en.target.classList.add('in');revealIO.unobserve(en.target);}});
+},{threshold:.1,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>revealIO.observe(el));
+const countIO=new IntersectionObserver(entries=>{
+  entries.forEach(en=>{
+    if(!en.isIntersecting)return;countIO.unobserve(en.target);
+    const el=en.target,target=parseInt(el.dataset.count,10),t0=performance.now();
+    (function tick(now){const p=Math.min(1,(now-t0)/1900),e=1-Math.pow(1-p,3);
+      el.textContent=Math.round(target*e);if(p<1)requestAnimationFrame(tick);})(t0);
+  });
+},{threshold:.35});
+document.querySelectorAll('[data-count]').forEach(el=>countIO.observe(el));
+window.addEventListener('load',()=>{if(window.ScrollTrigger)ScrollTrigger.refresh();});
+const hasGsap=typeof gsap!=='undefined'&&typeof ScrollTrigger!=='undefined';
+const hasLenis=typeof Lenis!=='undefined';
+if(!hasGsap){document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));}
+if(hasGsap){
+gsap.registerPlugin(ScrollTrigger);
+const lenis=hasLenis?new Lenis({lerp:.09,smoothWheel:true}):null;
+if(lenis){
+lenis.on('scroll',ScrollTrigger.update);
+gsap.ticker.add(t=>lenis.raf(t*1000));
+}
+gsap.ticker.lagSmoothing(0);
+let lastY=0;const header=document.getElementById('header');
+const onScrollPos=(scroll,limit)=>{
+  document.getElementById('progress').style.width=(scroll/limit*100)+'%';
+  if(scroll>lastY&&scroll>240)header.classList.add('hidden');else header.classList.remove('hidden');
+  lastY=scroll;
+};
+if(lenis)lenis.on('scroll',({scroll,limit})=>onScrollPos(scroll,limit));
+window.addEventListener('scroll',()=>onScrollPos(window.scrollY,document.documentElement.scrollHeight-innerHeight),{passive:true});
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+  const id=a.getAttribute('href');if(id.length>1&&document.querySelector(id)){e.preventDefault();(lenis?lenis.scrollTo(id,{offset:-70}):document.querySelector(id).scrollIntoView({behavior:'smooth'}));}
+}));
+document.getElementById('toTop').addEventListener('click',e=>{e.preventDefault();if(lenis)lenis.scrollTo(0);else window.scrollTo({top:0,behavior:'smooth'});});
+gsap.from('#heroContent .wrap',{y:44,opacity:0,duration:1.1,ease:'power3.out',delay:.1});
+const gaugeDot=document.getElementById('gaugeDot'),gaugeRead=document.getElementById('gaugeRead'),wave=document.getElementById('wave');
+const tl=gsap.timeline({scrollTrigger:{trigger:'.hero-pin',start:'top top',end:'+=260%',scrub:1,pin:true,anticipatePin:1,
+  onUpdate:self=>{
+    const ft=(self.progress*8).toFixed(1);
+    gaugeRead.textContent=ft+' FT';
+    gaugeDot.style.top=(self.progress*100)+'%';
+    gaugeRead.style.top=(self.progress*100)+'%';
+  }}});
+tl.fromTo('#heroSurface img',{scale:1.12},{scale:1.32,ease:'none',duration:1},0)
+  .fromTo('.hero-anim',{y:0,opacity:1},{y:-70,opacity:0,stagger:.05,ease:'none',duration:.28},0)
+  .fromTo('#scrollCue',{opacity:1},{opacity:0,duration:.12},0)
+  .fromTo('#heroUnder',{clipPath:'inset(100% 0 0 0)'},{clipPath:'inset(0% 0 0 0)',ease:'none',duration:.55},.18)
+  .fromTo('#heroUnder img',{scale:1.15},{scale:1.02,ease:'none',duration:.8},.18)
+  .fromTo(wave,{bottom:'-72px'},{bottom:'100%',ease:'none',duration:.55},.18)
+  .fromTo('#diveContent',{opacity:0},{opacity:1,duration:.16},.66)
+  .fromTo('#diveContent h2',{y:70,scale:.94},{y:0,scale:1,duration:.2,ease:'none'},.66)
+  .fromTo('.dive-anim',{y:44,opacity:0},{y:0,opacity:1,stagger:.06,duration:.16},.72)
+  .to({},{duration:.14});
+document.querySelectorAll('[data-parallax]').forEach(el=>{
+  gsap.to(el,{y:parseFloat(el.dataset.parallax),ease:'none',scrollTrigger:{trigger:'.collage',start:'top bottom',end:'bottom top',scrub:1}});
+});
+const stepEls=document.querySelectorAll('.step');
+ScrollTrigger.create({trigger:'#steps',start:'top 65%',end:'bottom 55%',scrub:1,
+  onUpdate:self=>{
+    const p=self.progress,idx=Math.min(4,Math.floor(p*5));
+    document.getElementById('tankWater').style.height=(p*100)+'%';
+    document.getElementById('stepFill').style.height=(p*100)+'%';
+    document.getElementById('tankNum').textContent=idx+1;
+    document.getElementById('tankLabel').textContent='Step '+(idx+1)+' of 5';
+    stepEls.forEach((el,j)=>el.classList.toggle('active',j===idx));
+  }});
+}
+const cv=document.getElementById('ripples'),ctx=cv.getContext('2d');let ripples=[];
+function sizeCanvas(){cv.width=cv.offsetWidth;cv.height=cv.offsetHeight;}
+sizeCanvas();window.addEventListener('resize',sizeCanvas);
+cv.parentElement.addEventListener('pointermove',e=>{
+  const r=cv.getBoundingClientRect();
+  ripples.push({x:e.clientX-r.left,y:e.clientY-r.top,r:2,a:.55});
+  if(ripples.length>60)ripples.shift();
+});
+(function draw(t){
+  requestAnimationFrame(draw);
+  const w=cv.width,h=cv.height;if(!w)return;
+  ctx.clearRect(0,0,w,h);
+  const g=ctx.createLinearGradient(0,0,0,h);
+  g.addColorStop(0,'#07504b');g.addColorStop(1,'#04211d');
+  ctx.fillStyle=g;ctx.fillRect(0,0,w,h);
+  ctx.globalCompositeOperation='lighter';
+  for(let i=0;i<26;i++){
+    const x=(Math.sin(t*.00021+i*1.7)*.5+.5)*w,y=(Math.cos(t*.00017+i*2.3)*.5+.5)*h;
+    const rg=ctx.createRadialGradient(x,y,0,x,y,150+60*Math.sin(t*.0004+i));
+    rg.addColorStop(0,'rgba(37,179,167,.15)');rg.addColorStop(1,'rgba(37,179,167,0)');
+    ctx.fillStyle=rg;ctx.beginPath();ctx.arc(x,y,220,0,7);ctx.fill();
+  }
+  ripples=ripples.filter(r=>r.a>.01);
+  ripples.forEach(r=>{
+    r.r+=2.4;r.a*=.965;
+    ctx.strokeStyle=`rgba(255,184,77,${r.a})`;ctx.lineWidth=1.6;
+    ctx.beginPath();ctx.ellipse(r.x,r.y,r.r*1.7,r.r,0,0,7);ctx.stroke();
+    ctx.strokeStyle=`rgba(255,255,255,${r.a*.6})`;
+    ctx.beginPath();ctx.ellipse(r.x,r.y,r.r*1.1,r.r*.62,0,0,7);ctx.stroke();
+  });
+  ctx.globalCompositeOperation='source-over';
+})(0);
+</script>
+</body>
+</html>

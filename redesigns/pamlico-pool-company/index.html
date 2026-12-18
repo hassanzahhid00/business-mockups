@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pamlico Pool Company | Pool Builder in Milledgeville, GA Since 1983</title>
+<meta name="description" content="Pool design, installation, repairs, maintenance, covers and accessories across Central Georgia. Pamlico Pool Company, Milledgeville, building since 1983.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#10231a; --green:#17382a; --green2:#1e4a36; --cream:#f7f1e3; --paper:#fdfaf2;
+  --brass:#b08d4f; --brass-light:#c9a86a; --brass-deep:#8f7038;
+  --muted:#5f6a5e; --line:rgba(16,35,26,.16); --line-light:rgba(247,241,227,.18);
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Jost',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:var(--sans);background:var(--ink);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden;font-weight:400}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+.wrap{width:min(1280px,92vw);margin:0 auto}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.38em;text-transform:uppercase;display:flex;align-items:center;gap:16px}
+.eyebrow::before{content:'';width:44px;height:1px;background:var(--brass);flex:none}
+.eyebrow.center{justify-content:center}
+.eyebrow.center::after{content:'';width:44px;height:1px;background:var(--brass);flex:none}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.04}
+h2{font-size:clamp(44px,5.6vw,80px)}
+h2 em,h1 em{font-style:italic;color:var(--brass-light);padding-right:.09em}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 34px;border-radius:999px;font-size:12.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;transition:transform .35s cubic-bezier(.2,.8,.2,1),background .3s,color .3s;white-space:nowrap}
+.btn:hover{transform:translateY(-3px)}
+.btn-brass{background:var(--brass);color:#fffaf0}
+.btn-brass:hover{background:var(--brass-light)}
+.btn-glass{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.5);backdrop-filter:blur(8px)}
+.btn-dark{background:var(--green);color:var(--cream)}
+.btn-outline{border:1px solid rgba(16,35,26,.45);color:var(--ink)}
+.btn-white{background:#fff;color:var(--ink)}
+.reveal{opacity:0;transform:translateY(44px);transition:opacity 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--brass);z-index:200}
+header{position:fixed;top:16px;left:50%;transform:translateX(-50%);width:min(1280px,94vw);z-index:150;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .4s}
+header.hidden{transform:translate(-50%,-130%);opacity:0}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:9px 12px 9px 20px;border-radius:999px;background:rgba(16,35,26,.58);border:1px solid rgba(247,241,227,.24);backdrop-filter:blur(14px);box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.logo-chip{background:var(--cream);border-radius:999px;padding:6px 20px;display:flex;align-items:center}
+.logo-chip img{height:34px;width:auto}
+.nav nav{display:flex;gap:32px}
+.nav nav a{color:var(--cream);font-size:11.5px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;opacity:.94}
+.nav nav a:hover{color:var(--brass-light)}
+.nav .btn{padding:13px 24px}
+@media(max-width:900px){.nav nav{display:none}}
+/* hero dive, centered classic */
+.hero-pin{position:relative;height:100vh;overflow:hidden;background:var(--ink)}
+.hero-layer{position:absolute;inset:0}
+.hero-layer img{width:100%;height:100%;object-fit:cover}
+#heroSurface img{transform:scale(1.12)}
+.hero-scrim{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(16,35,26,.55),rgba(16,35,26,.18) 40%,rgba(16,35,26,.72))}
+#heroUnder{clip-path:inset(100% 0 0 0);will-change:clip-path}
+#heroUnder img{transform:scale(1.15);object-position:50% 85%}
+.under-scrim{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,32,24,.74),rgba(10,32,24,.18) 55%,rgba(10,32,24,.32))}
+#wave{position:absolute;left:0;width:100%;height:70px;bottom:-72px;pointer-events:none;z-index:5}
+.bubble{position:absolute;border:1.5px solid rgba(255,255,255,.55);border-radius:50%;background:rgba(255,255,255,.06);animation:rise linear infinite;pointer-events:none}
+@keyframes rise{0%{transform:translateY(0) translateX(0);opacity:0}12%{opacity:.9}88%{opacity:.7}100%{transform:translateY(-105vh) translateX(26px);opacity:0}}
+.hero-content{position:absolute;inset:0;z-index:6;display:flex;align-items:center;padding:128px 0 96px;text-align:center}
+.hero-content .wrap{color:#fff}
+.hero-content .eyebrow{color:#ecd9b4;justify-content:center}
+.hero-content .eyebrow::after{content:'';width:44px;height:1px;background:var(--brass);flex:none}
+.hero-content h1{font-size:clamp(48px,7vw,104px);max-width:14ch;margin:24px auto 20px}
+.hero-sub{font-size:clamp(16px,1.5vw,20px);line-height:1.7;max-width:56ch;margin:0 auto;color:rgba(255,255,255,.9);font-weight:300;letter-spacing:.02em}
+.hero-ctas{display:flex;gap:16px;margin-top:32px;flex-wrap:wrap;justify-content:center}
+.heritage-line{margin-top:26px;display:inline-flex;align-items:center;gap:14px;padding:11px 24px;border-radius:999px;background:rgba(16,35,26,.52);border:1px solid rgba(201,168,106,.6);backdrop-filter:blur(8px);font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:#f0dfba}
+.dive-content{position:absolute;inset:0;z-index:7;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;opacity:0;padding:0 6vw}
+.dive-content h2{font-size:clamp(76px,13vw,190px);color:#fff}
+.dive-content h2 em{color:var(--brass-light)}
+.dive-content p{font-size:clamp(16px,1.6vw,21px);max-width:56ch;line-height:1.7;color:rgba(255,255,255,.92);margin:18px 0 34px;font-weight:300}
+.scroll-cue{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);z-index:8;color:#fff;text-align:center;font-size:10.5px;font-weight:600;letter-spacing:.38em;text-transform:uppercase}
+.mouse{width:26px;height:42px;border:2px solid rgba(255,255,255,.75);border-radius:14px;margin:0 auto 12px;position:relative}
+.mouse::after{content:'';position:absolute;left:50%;top:8px;width:4px;height:9px;margin-left:-2px;border-radius:3px;background:var(--brass-light);animation:cue 1.9s ease-in-out infinite}
+@keyframes cue{0%,100%{transform:translateY(0);opacity:1}55%{transform:translateY(13px);opacity:.15}}
+.gauge{position:absolute;right:44px;top:50%;transform:translateY(-50%);height:56vh;z-index:9;display:flex;flex-direction:column;align-items:center;color:#fff}
+.gauge .g-label{writing-mode:vertical-rl;font-size:10px;font-weight:600;letter-spacing:.42em;text-transform:uppercase;opacity:.85}
+.gauge .g-track{position:relative;flex:1;width:1px;background:rgba(255,255,255,.4);margin:16px 0}
+.gauge .g-dot{position:absolute;left:50%;top:0;width:11px;height:11px;border-radius:50%;background:var(--brass-light);transform:translate(-50%,-50%);box-shadow:0 0 18px 4px rgba(201,168,106,.75)}
+.gauge .g-read{position:absolute;right:18px;top:0;transform:translateY(-50%);background:rgba(16,35,26,.74);border:1px solid rgba(201,168,106,.55);padding:5px 11px;border-radius:999px;font-size:11px;font-weight:600;letter-spacing:.12em;white-space:nowrap}
+@media(max-width:760px){.gauge{display:none}}
+@media(max-height:820px) and (min-width:761px){
+  .hero-content{padding:112px 0 76px}
+  .hero-content h1{font-size:clamp(42px,5.4vw,74px);margin:16px auto 12px}
+  .hero-sub{font-size:16px;line-height:1.55}
+  .hero-ctas{margin-top:20px}.heritage-line{margin-top:16px;padding:9px 18px}
+  .btn{padding:14px 26px}
+}
+/* marquee */
+.marquee{background:var(--green);border-top:1px solid var(--line-light);border-bottom:1px solid var(--line-light);overflow:hidden;padding:24px 0}
+.marquee-track{display:flex;width:max-content;animation:scrollx 32s linear infinite}
+.marquee span{font-family:var(--serif);font-style:italic;font-size:clamp(24px,2.6vw,38px);color:var(--cream);padding:0 26px;white-space:nowrap;display:flex;align-items:center;gap:52px}
+.marquee i{width:9px;height:9px;border:1.5px solid var(--brass-light);transform:rotate(45deg);flex:none}
+@keyframes scrollx{to{transform:translateX(-50%)}}
+section{padding:clamp(90px,10vw,140px) 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:64px;flex-wrap:wrap}
+.sec-head p{max-width:44ch;line-height:1.75;font-size:16.5px;font-weight:300}
+.dark{background:var(--green);color:var(--cream)}
+.dark .sec-head p{color:rgba(247,241,227,.78)}
+/* services accordion on cream, classic brass */
+.services{background:var(--cream)}
+.services .eyebrow{color:var(--brass-deep)}
+.services h2 em{color:var(--brass-deep)}
+.services .sec-head p{color:#46523f}
+.svc-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:start}
+.acc-item{border-top:1px solid var(--line)}
+.acc-item:last-child{border-bottom:1px solid var(--line)}
+.acc-head{width:100%;background:none;border:0;cursor:pointer;display:flex;align-items:center;gap:26px;padding:26px 4px;text-align:left;color:rgba(16,35,26,.42);transition:color .35s;font-family:var(--sans)}
+.acc-num{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--brass-deep);min-width:34px}
+.acc-title{font-family:var(--serif);font-size:clamp(28px,3.2vw,44px);font-weight:500;flex:1}
+.acc-toggle{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid rgba(143,112,56,.55);display:grid;place-items:center;font-size:21px;font-weight:300;transition:background .35s,color .35s,transform .45s;color:var(--brass-deep)}
+.acc-item.open .acc-head{color:var(--ink)}
+.acc-item.open .acc-toggle{background:var(--brass);color:#fffaf0;transform:rotate(45deg);border-color:var(--brass)}
+.acc-body{max-height:0;overflow:hidden;transition:max-height .65s cubic-bezier(.2,.8,.2,1)}
+.acc-body p{padding:0 4px 32px 60px;line-height:1.8;color:#46523f;font-size:16.5px;max-width:56ch;font-weight:300}
+.svc-frame{position:sticky;top:116px;padding:14px;border:1px solid rgba(143,112,56,.5);background:var(--paper)}
+.svc-media{position:relative;overflow:hidden;aspect-ratio:4/4.4}
+.svc-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .8s ease,transform 1.4s ease}
+.svc-media img.active{opacity:1;transform:scale(1)}
+.svc-count{position:absolute;right:18px;bottom:18px;z-index:3;background:rgba(16,35,26,.66);border:1px solid rgba(201,168,106,.55);backdrop-filter:blur(8px);color:#fff;padding:8px 16px;border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.2em}
+@media(max-width:960px){.svc-grid{grid-template-columns:1fr}.svc-frame{position:relative;top:0}.svc-media{aspect-ratio:4/3}}
+/* about */
+.about{background:var(--paper)}
+.about-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:70px;align-items:center}
+.about .eyebrow{color:var(--brass-deep)}
+.about h2{margin:22px 0 26px}
+.about h2 em{color:var(--brass-deep)}
+.about p{line-height:1.85;color:#3d4a3a;font-size:17px;margin-bottom:18px;font-weight:300}
+.about p b{font-weight:600;color:var(--ink)}
+.checks{list-style:none;margin:28px 0 38px;display:grid;grid-template-columns:1fr 1fr;gap:14px 26px}
+.checks li{display:flex;gap:12px;align-items:center;font-weight:500;font-size:15.5px}
+.checks li::before{content:'◆';color:var(--brass);font-size:11px;flex:none}
+.about-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.collage{position:relative;min-height:640px}
+.collage img{position:absolute;object-fit:cover;box-shadow:0 30px 70px rgba(16,35,26,.28);border:6px solid #fff}
+.collage .c1{width:68%;height:72%;left:0;top:0}
+.collage .c2{width:52%;height:56%;right:0;top:16%}
+.collage .c3{width:46%;height:42%;left:14%;bottom:0}
+.badge{position:absolute;right:6%;bottom:4%;width:168px;height:168px;z-index:4}
+.badge .disc{position:absolute;inset:0;border-radius:50%;background:var(--green);border:1px solid var(--brass-light);box-shadow:0 24px 50px rgba(16,35,26,.45)}
+.badge svg{position:absolute;inset:0;animation:spin 20s linear infinite}
+.badge svg text{font-size:12px;font-weight:600;letter-spacing:.26em;fill:#ecd9b4;text-transform:uppercase;font-family:var(--sans)}
+.badge .core{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--cream)}
+.badge .core b{font-family:var(--serif);font-size:42px;font-weight:600;line-height:1;color:var(--brass-light)}
+.badge .core span{font-size:10px;font-weight:600;letter-spacing:.34em;text-transform:uppercase;margin-top:4px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:960px){.about-grid{grid-template-columns:1fr}.collage{min-height:480px}}
+/* stats */
+.stats{background:var(--paper);padding-top:0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.stat{padding:52px 30px 10px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat b{font-family:var(--serif);font-size:clamp(48px,5vw,76px);font-weight:500;color:var(--green2);display:block;line-height:1}
+.stat b em{font-style:italic;color:var(--brass-deep)}
+.stat>span{display:block;margin-top:14px;font-size:11.5px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);line-height:1.7}
+@media(max-width:860px){.stats-grid{grid-template-columns:1fr 1fr}.stat{border-left:0;padding-left:0}}
+/* heritage timeline */
+.heritage{background:var(--green);color:var(--cream)}
+.heritage .eyebrow{color:#ecd9b4}
+.heritage .sec-head p{color:rgba(247,241,227,.78)}
+.timeline{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:44px;margin-top:20px}
+.timeline::before{content:'';position:absolute;left:0;right:0;top:9px;height:1px;background:rgba(201,168,106,.45)}
+.t-item{position:relative;padding-top:52px}
+.t-item::before{content:'';position:absolute;left:0;top:2px;width:15px;height:15px;border-radius:50%;background:var(--green);border:2px solid var(--brass-light)}
+.t-item .t-year{font-family:var(--serif);font-style:italic;font-size:34px;color:var(--brass-light);display:block;margin-bottom:12px}
+.t-item h3{font-size:27px;margin-bottom:12px}
+.t-item p{line-height:1.8;color:rgba(247,241,227,.76);font-size:15.5px;font-weight:300}
+@media(max-width:960px){.timeline{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.timeline{grid-template-columns:1fr}.timeline::before{display:none}.t-item{padding-top:36px}}
+/* testimonials */
+.testimonials{background:var(--cream)}
+.testimonials .eyebrow{color:var(--brass-deep)}
+.testimonials h2 em{color:var(--brass-deep)}
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.quote{background:var(--paper);border:1px solid var(--line);padding:36px 32px;position:relative}
+.quote::before{content:'“';font-family:var(--serif);font-size:72px;line-height:1;color:var(--brass);display:block;margin-bottom:6px}
+.quote p{font-family:var(--serif);font-size:21px;line-height:1.5;font-style:italic;color:#2c3a2e}
+.quote footer{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:11.5px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--brass-deep);background:none}
+@media(max-width:960px){.quote-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.quote-grid{grid-template-columns:1fr}}
+/* process */
+.process-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:start}
+.tank-wrap{position:sticky;top:120px}
+.tank{margin-top:44px;width:min(340px,80%);height:380px;border:2px solid rgba(247,241,227,.35);border-top:0;border-radius:0 0 36px 36px;position:relative;overflow:hidden;background:rgba(255,255,255,.03)}
+.tank-water{position:absolute;left:0;right:0;bottom:0;height:0%;background:linear-gradient(to top,#14532d,#2e7d5b)}
+.tank-water::before{content:'';position:absolute;top:-14px;left:-10%;width:120%;height:22px;background:radial-gradient(ellipse 60px 14px at 30px 12px,#2e7d5b 60%,transparent 61%),radial-gradient(ellipse 60px 14px at 110px 12px,#2e7d5b 60%,transparent 61%);background-size:140px 22px;animation:slosh 3.2s ease-in-out infinite alternate}
+@keyframes slosh{from{transform:translateX(-16px)}to{transform:translateX(16px)}}
+.tank-num{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2;color:#fff}
+.tank-num b{font-family:var(--serif);font-style:italic;font-size:110px;font-weight:500;line-height:1;text-shadow:0 6px 30px rgba(0,0,0,.35)}
+.tank-num span{font-size:11px;font-weight:600;letter-spacing:.36em;text-transform:uppercase;margin-top:10px}
+.steps{position:relative;padding-left:56px}
+.steps::before{content:'';position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:rgba(247,241,227,.15)}
+#stepFill{position:absolute;left:9px;top:8px;width:2px;height:0;background:var(--brass-light)}
+.step{position:relative;padding:34px 0;opacity:.35;transition:opacity .5s}
+.step::before{content:'';position:absolute;left:-56px;top:52px;width:20px;height:20px;border-radius:50%;border:2px solid rgba(247,241,227,.4);background:var(--green);transition:background .4s,border-color .4s}
+.step.active{opacity:1}
+.step.active::before{background:var(--brass-light);border-color:var(--brass-light)}
+.step h3{font-size:clamp(32px,3.4vw,46px);margin-bottom:12px}
+.step h3 em{font-style:italic;color:var(--brass-light)}
+.step p{line-height:1.8;color:rgba(247,241,227,.76);max-width:54ch;font-size:16.5px;font-weight:300}
+@media(max-width:960px){.process-grid{grid-template-columns:1fr}.tank-wrap{position:relative;top:0}}
+/* gallery */
+.gallery{background:var(--cream);overflow:hidden}
+.gallery .eyebrow{color:var(--brass-deep)}
+.gallery h2 em{color:var(--brass-deep)}
+.rail{display:flex;gap:28px;overflow-x:auto;padding:10px 4vw 84px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.rail figure{flex:none;width:min(560px,82vw);overflow:hidden;position:relative;aspect-ratio:4/3;border:6px solid #fff;box-shadow:0 24px 50px rgba(16,35,26,.18)}
+.rail figure:nth-child(even){transform:translateY(44px)}
+.rail img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.rail figure:hover img{transform:scale(1.07)}
+.rail figcaption{position:absolute;left:0;right:0;bottom:0;padding:70px 30px 26px;background:linear-gradient(to top,rgba(16,35,26,.88),transparent);color:#fff}
+.rail figcaption small{font-size:11px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:#ecd9b4}
+.rail figcaption b{display:block;font-family:var(--serif);font-size:31px;font-weight:500;margin-top:6px}
+.arrows{display:flex;gap:12px}
+.arrows button{width:58px;height:58px;border-radius:50%;border:1px solid rgba(16,35,26,.35);background:transparent;font-size:20px;cursor:pointer;transition:background .3s,color .3s}
+.arrows button:hover{background:var(--green);color:var(--cream)}
+/* areas */
+.areas{background:var(--paper);padding-top:20px}
+.areas .eyebrow{color:var(--brass-deep)}
+.areas h2 em{color:var(--brass-deep)}
+.area-chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:44px}
+.area-chips span{padding:12px 24px;border:1px solid rgba(143,112,56,.55);border-radius:999px;font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#3d4a3a;background:var(--cream)}
+/* cta */
+.cta{position:relative;background:#0d2a1e;color:#fff;text-align:center;overflow:hidden}
+#ripples{position:absolute;inset:0;width:100%;height:100%}
+.cta .wrap{position:relative;z-index:2}
+.cta .eyebrow{color:#ecd9b4}
+.cta h2{font-size:clamp(54px,8vw,116px);margin:26px 0 22px}
+.cta p{max-width:58ch;margin:0 auto;line-height:1.8;color:rgba(255,255,255,.86);font-size:17px;font-weight:300}
+.ripple-note{margin-top:34px;font-size:10.5px;font-weight:600;letter-spacing:.38em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.contact-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:80px;text-align:left}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(201,168,106,.35);padding:28px;backdrop-filter:blur(6px)}
+.card small{font-size:11px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:var(--brass-light)}
+.card b{display:block;font-family:var(--serif);font-size:24px;font-weight:500;margin-top:12px;line-height:1.35}
+.card span{display:block;margin-top:8px;color:rgba(255,255,255,.76);line-height:1.65;font-size:14.5px;font-weight:300}
+@media(max-width:960px){.contact-cards{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.contact-cards{grid-template-columns:1fr}}
+/* footer */
+footer.site{background:#081a12;color:var(--cream);padding:90px 0 40px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:50px}
+footer.site p{color:rgba(247,241,227,.66);line-height:1.8;margin-top:22px;max-width:38ch;font-size:15px;font-weight:300}
+footer.site h4{font-size:11px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:var(--brass-light);margin-bottom:22px}
+footer.site ul{list-style:none}
+footer.site li{margin-bottom:13px}
+footer.site li a{color:rgba(247,241,227,.82);font-size:15px}
+footer.site li a:hover{color:var(--brass-light)}
+.foot-base{margin-top:70px;padding-top:28px;border-top:1px solid var(--line-light);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:rgba(247,241,227,.56);padding-right:6px}
+.foot-base a{font-weight:600;letter-spacing:.26em;text-transform:uppercase;font-size:11px;color:var(--cream)}
+.concept{margin-top:16px;font-size:12px;color:rgba(247,241,227,.42)}
+@media(max-width:960px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){
+  section{padding:72px 0}
+  header{top:10px;width:94vw}
+  .nav{padding:8px 8px 8px 14px;gap:12px}
+  .logo-chip{padding:5px 14px}.logo-chip img{height:26px}
+  .nav .btn{padding:11px 16px;font-size:11px;letter-spacing:.1em}
+  .hero-content{padding:104px 0 84px;align-items:flex-end}
+  .hero-content h1{font-size:clamp(42px,12vw,58px)}
+  .hero-sub{font-size:15.5px;line-height:1.65}
+  .hero-ctas{gap:12px}
+  .hero-ctas .btn{padding:15px 22px;font-size:11.5px}
+  .heritage-line{font-size:10.5px;line-height:1.6;border-radius:18px;max-width:94%}
+  .dive-content h2{font-size:clamp(60px,19vw,104px)}
+  .dive-content p{font-size:15.5px}
+  .scroll-cue{bottom:16px;font-size:9.5px}
+  .mouse{width:22px;height:36px}
+  h2{font-size:clamp(36px,10vw,50px)}
+  .sec-head{margin-bottom:40px;gap:18px}
+  .acc-head{gap:16px;padding:22px 2px}
+  .acc-title{font-size:27px}
+  .acc-toggle{width:38px;height:38px}
+  .acc-body p{padding:0 2px 26px 0;font-size:15.5px}
+  .checks{grid-template-columns:1fr}
+  .collage{min-height:420px}
+  .badge{width:132px;height:132px}
+  .badge .core b{font-size:32px}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .stat{padding:34px 16px 6px}
+  .tank{height:300px;width:min(300px,86%)}
+  .tank-num b{font-size:80px}
+  .steps{padding-left:42px}
+  .step::before{left:-42px}
+  .rail figure{width:84vw}
+  .rail figcaption b{font-size:25px}
+  .cta h2{font-size:clamp(46px,13vw,72px)}
+  .contact-cards{margin-top:52px}
+  .foot-grid{grid-template-columns:1fr;gap:36px}
+  .marquee span{font-size:22px;padding:0 18px;gap:36px}
+}
+.pdf-hero{display:none}
+@media print{
+  header,#progress,.gauge,.scroll-cue,.marquee,.arrows,#ripples{display:none!important}
+  .hero-pin{display:none!important}
+  .pdf-hero{display:block;position:relative;height:92vh;overflow:hidden}
+  .pdf-hero img{width:100%;height:100%;object-fit:cover}
+  .reveal{opacity:1!important;transform:none!important}
+  .acc-body{max-height:none!important}
+  .rail{flex-wrap:wrap;overflow:visible}
+  .rail figure{transform:none!important}
+  section{padding:50px 0}
+  *{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<header id="header">
+  <div class="nav">
+    <a class="logo-chip" href="#top"><img src="https://irp.cdn-website.com/e42e88a4/dms3rep/multi/LOGO-FINAL.png" alt="Pamlico Pool Co."></a>
+    <nav>
+      <a href="#services">Services</a><a href="#about">About</a><a href="#heritage">Heritage</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-brass" href="tel:+14784521003">478-452-1003</a>
+  </div>
+</header>
+
+<div class="hero-pin" id="top">
+  <div class="hero-layer" id="heroSurface">
+    <img src="https://irp.cdn-website.com/e42e88a4/dms3rep/multi/opt/Zehmer+Tahoe+Blue+Pebble+-+Ivory+Travertine-1920w.jpg" alt="Infinity edge pool and pavilion overlooking the lake">
+    <div class="hero-scrim"></div>
+  </div>
+  <div class="hero-layer" id="heroUnder">
+    <img src="https://irp.cdn-website.com/e42e88a4/dms3rep/multi/opt/Boesch+pool-dbcc5949-1920w.jpg" alt="Rock waterfall pool beside the lake">
+    <div class="under-scrim"></div>
+    <div id="bubbles"></div>
+  </div>
+  <svg id="wave" viewBox="0 0 1440 70" preserveAspectRatio="none"><path id="wavePath" fill="rgba(46,125,91,0)" d="M0,40 C240,10 480,70 720,40 C960,10 1200,70 1440,40 L1440,70 L0,70 Z"/></svg>
+  <div class="hero-content" id="heroContent">
+    <div class="wrap">
+      <div class="eyebrow hero-anim">Milledgeville · Lake Oconee · Central Georgia</div>
+      <h1 class="hero-anim">Let us create the <em>pool of your dreams.</em></h1>
+      <p class="hero-sub hero-anim">Middle Georgia's swimming pool dealer. Exceptional swimming pool builders you can trust for a lifetime, designing and building in any shape or size you desire.</p>
+      <div class="hero-ctas hero-anim">
+        <a class="btn btn-brass" href="#contact">Request a Free Estimate →</a>
+        <a class="btn btn-glass" href="#gallery">See Our Pools</a>
+      </div>
+      <div><span class="heritage-line hero-anim">Leading pool company in Milledgeville since 1983</span></div>
+    </div>
+  </div>
+  <div class="dive-content" id="diveContent">
+    <h2>Since <em>1983.</em></h2>
+    <p class="dive-anim">Named for the Pamlico Sound, the largest lagoon along the East Coast. What better name for a pool company than an exquisite body of water?</p>
+    <div class="hero-ctas dive-anim" style="margin-top:0">
+      <a class="btn btn-white" href="#services">Explore Services →</a>
+      <a class="btn btn-glass" href="tel:+14784521003">Call 478-452-1003</a>
+    </div>
+  </div>
+  <div class="scroll-cue" id="scrollCue"><div class="mouse"></div>Scroll to dive in</div>
+  <div class="gauge" id="gauge">
+    <span class="g-label">Surface</span>
+    <div class="g-track"><div class="g-dot" id="gaugeDot"></div><div class="g-read" id="gaugeRead">0.0 FT</div></div>
+    <span class="g-label">8 FT</span>
+  </div>
+</div>
+<div class="pdf-hero"><img src="https://irp.cdn-website.com/e42e88a4/dms3rep/multi/opt/Zehmer+Tahoe+Blue+Pebble+-+Ivory+Travertine-1920w.jpg" alt=""></div>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack"></div></div>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal">Our Services</div>
+        <h2 class="reveal" style="margin-top:20px">Everything your pool needs, <em>for a lifetime.</em></h2>
+      </div>
+      <p class="reveal">Design and installation to repairs, maintenance, covers and accessories. One experienced team for the whole life of your pool.</p>
+    </div>
+    <div class="svc-grid">
+      <div id="accordion"></div>
+      <div class="svc-frame reveal"><div class="svc-media" id="svcMedia"><div class="svc-count" id="svcCount">01 / 06</div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="eyebrow reveal">About Us</div>
+      <h2 class="reveal">A legacy built on <em>family values.</em></h2>
+      <p class="reveal">Pamlico Pool Company has been the leading pool company in Milledgeville, Georgia <b>since 1983</b>. One of our original members, <b>Curtis Cox</b>, has been keeping up our legacy as the leading pool designer and builder in Middle Georgia.</p>
+      <p class="reveal">Our family values and morals pour over into our commitment to customer service. Using your yard's layout and your home's architectural style, our technicians design your pool with state-of-the-art computer programs, in any shape or size you desire, while we work hard to stay within your budget and still give you that 5-star excellence.</p>
+      <ul class="checks reveal">
+        <li>Premium-built swimming pools</li>
+        <li>Highly trained installers</li>
+        <li>Gunite and vinyl pools</li>
+        <li>Financing options available</li>
+      </ul>
+      <div class="about-ctas reveal">
+        <a class="btn btn-dark" href="#contact">Request a Free Estimate →</a>
+        <a class="btn btn-outline" href="#heritage">Our Heritage</a>
+      </div>
+    </div>
+    <div class="collage reveal">
+      <img class="c1" data-parallax="-30" src="https://irp.cdn-website.com/e42e88a4/dms3rep/multi/opt/Randy+Daniel8-1920w.jpg" alt="Freeform pool and spa overlooking the lake">
+      <img class="c2" data-parallax="40" src="https://irp.cdn-website.com/e42e88a4/dms3rep/multi/opt/DASHER4-1920w.jpg" alt="Long lap pool beside a Georgia home">
+      <img class="c3" data-parallax="-18" src="https://irp.cdn-website.com/e42e88a4/dms3rep/multi/opt/vinyl_07-1920w.jpg" alt="Vinyl pool with spa by the lake">
+      <div class="badge" aria-hidden="true">
+        <div class="disc"></div>
+        <svg viewBox="0 0 168 168"><defs><path id="ring" d="M84,84 m-62,0 a62,62 0 1,1 124,0 a62,62 0 1,1 -124,0"/></defs><text><textPath href="#ring">Pamlico Pool Company · Milledgeville Georgia · </textPath></text></svg>
+        <div class="core"><b>1983</b><span>Est.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="wrap stats-grid">
+    <div class="stat reveal"><b><span data-count="1983">0</span></b><span>Building in Milledgeville since</span></div>
+    <div class="stat reveal"><b><span data-count="6">0</span></b><span>Services, design to accessories</span></div>
+    <div class="stat reveal"><b><span data-count="16">0</span></b><span>Central Georgia communities served</span></div>
+    <div class="stat reveal"><b><span data-count="5">0</span><em>★</em></b><span>Excellence, within your budget</span></div>
+  </div>
+</section>
+
+<section class="heritage" id="heritage">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal">Our Heritage</div>
+        <h2 class="reveal" style="margin-top:20px">Four decades of <em>Middle Georgia summers.</em></h2>
+      </div>
+      <p class="reveal">Experience how easy it is to bring your family closer together in a fun-filled environment created just for you.</p>
+    </div>
+    <div class="timeline">
+      <div class="t-item reveal"><span class="t-year">1983</span><h3>The beginning</h3><p>Pamlico Pool Company begins in Milledgeville, Georgia, and grows into the area's leading pool company.</p></div>
+      <div class="t-item reveal"><span class="t-year">The name</span><h3>Pamlico Sound</h3><p>The name originates from the beautiful Pamlico Sound in North Carolina, the largest lagoon along the East Coast, an exquisite body of water.</p></div>
+      <div class="t-item reveal"><span class="t-year">The legacy</span><h3>Curtis Cox</h3><p>One of our original members keeps up the legacy as the leading pool designer and builder in Middle Georgia.</p></div>
+      <div class="t-item reveal"><span class="t-year">Today</span><h3>Design to care</h3><p>Gunite and vinyl pools, service and repair, covers and accessories, with financing options available across Central Georgia.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials" id="testimonials">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal">Testimonials</div>
+        <h2 class="reveal" style="margin-top:20px">Done right <em>the first time.</em></h2>
+      </div>
+      <p class="reveal" style="color:#46523f">In their own words, from the neighbors and families we build and care for across Middle Georgia.</p>
+    </div>
+    <div class="quote-grid" id="quoteGrid"></div>
+  </div>
+</section>
+
+<section class="dark" id="process">
+  <div class="wrap process-grid">
+    <div class="tank-wrap">
+      <div class="eyebrow reveal" style="color:#ecd9b4">How It Works</div>
+      <h2 class="reveal" style="margin-top:20px">From your yard to <em>your dreams.</em></h2>
+      <div class="tank" aria-hidden="true">
+        <div class="tank-water" id="tankWater"></div>
+        <div class="tank-num"><b id="tankNum">1</b><span id="tankLabel">Step 1 of 5</span></div>
+      </div>
+    </div>
+    <div class="steps" id="steps"><div id="stepFill"></div></div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap sec-head" style="margin-bottom:44px">
+    <div>
+      <div class="eyebrow reveal">Our Work</div>
+      <h2 class="reveal" style="margin-top:20px">The pictures <em>speak for themselves.</em></h2>
+    </div>
+    <div class="arrows reveal">
+      <button id="railPrev" aria-label="Previous">←</button>
+      <button id="railNext" aria-label="Next">→</button>
+    </div>
+  </div>
+  <div class="rail" id="rail"></div>
+</section>
+
+<section class="areas" id="areas">
+  <div class="wrap">
+    <div class="eyebrow reveal">Areas We Serve</div>
+    <h2 class="reveal" style="margin-top:20px">All of <em>Central Georgia.</em></h2>
+    <div class="area-chips reveal" id="areaChips"></div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <canvas id="ripples"></canvas>
+  <div class="wrap">
+    <div class="eyebrow center reveal">Free Estimate</div>
+    <h2 class="reveal">Ready for the pool <em>of your dreams?</em></h2>
+    <p class="reveal">Request a free estimate for a new pool, or inquire about service. Financing options are available, and our team is ready to design a pool to your unique needs and wants.</p>
+    <div class="hero-ctas reveal">
+      <a class="btn btn-brass" href="tel:+14784521003">Call 478-452-1003 →</a>
+      <a class="btn btn-glass" href="mailto:office@pamlicopools.com">office@pamlicopools.com</a>
+    </div>
+    <div class="ripple-note reveal">Touch the water, it ripples</div>
+    <div class="contact-cards">
+      <div class="card reveal"><small>Visit</small><b>2585 North Columbia Street</b><span>Milledgeville, GA 31061</span></div>
+      <div class="card reveal"><small>Hours</small><b>Monday to Friday</b><span>8:30 AM to 5:30 PM<br>Saturday closed · Sunday by appointment</span></div>
+      <div class="card reveal"><small>Call</small><b>478-452-1003</b><span>Free estimates for new pools and service inquiries.</span></div>
+      <div class="card reveal"><small>Email</small><b>office@pamlicopools.com</b><span>Also customerservice@pamlicopools.com and service@pamlicopools.com</span></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo-chip" href="#top" style="display:inline-flex"><img src="https://irp.cdn-website.com/e42e88a4/dms3rep/multi/LOGO-FINAL.png" alt="Pamlico Pool Co."></a>
+        <p>Middle Georgia's swimming pool dealer since 1983. Exceptional swimming pool builders you can trust for a lifetime.</p>
+      </div>
+      <div><h4>Services</h4><ul><li><a href="#services">Pool Design</a></li><li><a href="#services">Pool Installation</a></li><li><a href="#services">Repairs &amp; Maintenance</a></li><li><a href="#services">Covers &amp; Accessories</a></li></ul></div>
+      <div><h4>Explore</h4><ul><li><a href="#about">About</a></li><li><a href="#heritage">Heritage</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#areas">Areas We Serve</a></li></ul></div>
+      <div><h4>Get in Touch</h4><ul><li><a href="tel:+14784521003">478-452-1003</a></li><li><a href="mailto:office@pamlicopools.com">office@pamlicopools.com</a></li><li>2585 North Columbia Street<br>Milledgeville, GA 31061</li><li>Mon to Fri, 8:30 AM to 5:30 PM</li></ul></div>
+    </div>
+    <div class="foot-base">
+      <span>© Pamlico Pool Company. All rights reserved.</span>
+      <a href="#top" id="toTop">Back to surface ↑</a>
+    </div>
+    <div class="concept">Concept homepage design prepared for Pamlico Pool Company</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script>
+const CDN='https://irp.cdn-website.com/e42e88a4/dms3rep/multi/opt/';
+const services=[
+ {t:'Pool Design',img:CDN+'Williams+012323R1_010-1920w.jpg',alt:'Computer designed pool and outdoor living plan',p:'Understanding all the elements that go into building a swimming pool enables us to design to your unique individual needs and wants. Using your yard\u2019s layout and your home\u2019s architectural style, our technicians design your pool with state-of-the-art computer programs, in any shape or size you desire.'},
+ {t:'Pool Installation',img:CDN+'M.Butler5-1920w.jpg',alt:'Newly installed geometric pool and spa',p:'Gunite or vinyl, a first-rate swimming pool built by an experienced and dedicated pool designer will complement any style of home or business. We offer the most premium-built swimming pools and the most highly trained pool installers available today.'},
+ {t:'Pool Repairs',img:CDN+'Gene+Allgood-1920w.jpg',alt:'Freeform pool cared for by Pamlico',p:'From hot tub questions to equipment trouble, our technicians explain what needs doing and help you get it fixed. As one customer put it, he spent 20 minutes explaining what I need to do to fix the issue and helped me. So very helpful.'},
+ {t:'Pool Maintenance',img:CDN+'Randy+Daniel8-1920w.jpg',alt:'Sparkling maintained pool by the lake',p:'Keep the water you love ready every day. We remodeled our pool and they maintenance it now as well, says one Middle Georgia family. Great job all the way around.'},
+ {t:'Pool Covers',img:CDN+'pamlico+pool+cover-1920w.jpg',alt:'Safety cover fitted over a backyard pool',p:'Protect your pool, your family and your investment through every season with a properly fitted cover, measured and installed by the same team that builds our pools.'},
+ {t:'Accessories',img:CDN+'showroom1-1920w.jpg',alt:'Pool accessories and maintenance items in store',p:'Pool accessories and maintenance items in store, with a knowledgeable team to help you choose. Outstanding sales and service, our source for pool maintenance supplies.'}
+];
+const stepsData=[
+ {t:'Dream',p:'Tell us the pool you have been picturing. Any shape or size you desire, for your home, your yard and the way your family lives.'},
+ {t:'Design',p:'Our technicians design your pool with state-of-the-art computer programs, shaped by your yard\u2019s layout and your home\u2019s architectural style.'},
+ {t:'Build',p:'Highly trained installers bring the design to life, gunite or vinyl, while we work hard to stay within your swimming pool budget.'},
+ {t:'Finish',p:'The details that give you that 5-star excellence, from the finish underfoot to the first clear fill of water.'},
+ {t:'Swim',p:'Bring your family closer together in a fun-filled environment created just for you, then let us help you care for it for a lifetime.'}
+];
+const gallery=[
+ {img:CDN+'Zehmer+Tahoe+Blue+Pebble+-+Ivory+Travertine-1920w.jpg',tag:'Lake Oconee',t:'Infinity edge, ivory travertine'},
+ {img:CDN+'Boesch+pool-dbcc5949-1920w.jpg',tag:'Custom Build',t:'Rock waterfall by the lake'},
+ {img:CDN+'M.Butler5-1920w.jpg',tag:'Gunite',t:'Clean lines, raised spa'},
+ {img:CDN+'DASHER4-1920w.jpg',tag:'New Pool',t:'A long Georgia lap pool'},
+ {img:CDN+'vinyl_07-1920w.jpg',tag:'Vinyl',t:'Lakeside blue, spa alongside'},
+ {img:CDN+'Gene+Allgood-1920w.jpg',tag:'Freeform',t:'Shade trees and still water'}
+];
+const quotes=[
+ {q:'Best pool company in Middle Georgia!',n:'Glenda C.'},
+ {q:'Pamlico did a fantastic job, and everybody that sees our pool says it is very beautiful. Thank you Pamlico for making our pool dream come true!',n:'Mark S.'},
+ {q:'These are the folks you need to call, the pictures speak for themselves. Highly recommend if you are looking for done right the first time.',n:'HondaPro Alex'},
+ {q:'Pamlico Pool Company put in my parent\u2019s salt water pool. We have had no issues and have enjoyed it. The staff is amazing.',n:'Howard T.'},
+ {q:'My new liner looks fantastic! Great people to work with!',n:'Kelly T.'},
+ {q:'They remodeled our pool and maintenance it now as well. Great job all the way around!',n:'Aaron G.'}
+];
+const areas=['Milledgeville','Lake Oconee','Eatonton','Greensboro','Macon','Warner Robins','Gray','Madison','Athens','Watkinsville','Sparta','Gordon','Monticello','Jeffersonville','Dublin','Sandersville'];
+/* marquee ticker build */
+const words=['Gunite Pools','Vinyl Pools','Pool Design','Service & Repair','Pool Covers','Accessories','Financing Available','Since 1983'];
+const seq=words.map(w=>`<span>${w}<i></i></span>`).join('');
+document.getElementById('marqueeTrack').innerHTML=seq+seq;
+/* accordion */
+const acc=document.getElementById('accordion'),media=document.getElementById('svcMedia'),count=document.getElementById('svcCount');
+services.forEach((s,i)=>{
+  const d=document.createElement('div');d.className='acc-item'+(i===0?' open':'');
+  d.innerHTML=`<button class="acc-head"><span class="acc-num">0${i+1}</span><span class="acc-title">${s.t}</span><span class="acc-toggle">+</span></button><div class="acc-body"><p>${s.p}</p></div>`;
+  acc.appendChild(d);
+  const im=document.createElement('img');im.src=s.img;im.alt=s.alt;if(i===0)im.className='active';media.appendChild(im);
+});
+function setAcc(i){
+  document.querySelectorAll('.acc-item').forEach((el,j)=>{
+    const body=el.querySelector('.acc-body');
+    if(j===i){el.classList.add('open');body.style.maxHeight=body.scrollHeight+'px';}
+    else{el.classList.remove('open');body.style.maxHeight='0px';}
+  });
+  media.querySelectorAll('img').forEach((im,j)=>im.classList.toggle('active',j===i));
+  count.textContent='0'+(i+1)+' / 06';
+}
+document.querySelectorAll('.acc-head').forEach((h,i)=>h.addEventListener('click',()=>setAcc(i)));
+window.addEventListener('load',()=>setAcc(0));
+/* steps */
+const stepsEl=document.getElementById('steps');
+stepsData.forEach((s,i)=>{
+  const d=document.createElement('div');d.className='step';
+  d.innerHTML=`<h3><em>0${i+1}.</em> ${s.t}</h3><p>${s.p}</p>`;stepsEl.appendChild(d);
+});
+/* quotes */
+const qg=document.getElementById('quoteGrid');
+quotes.forEach(item=>{
+  const d=document.createElement('blockquote');d.className='quote reveal';
+  d.innerHTML=`<p>${item.q}</p><footer>${item.n}</footer>`;qg.appendChild(d);
+});
+/* areas */
+document.getElementById('areaChips').innerHTML=areas.map(a=>`<span>${a}, GA</span>`).join('');
+/* gallery */
+const rail=document.getElementById('rail');
+gallery.forEach(g=>{
+  const f=document.createElement('figure');
+  f.innerHTML=`<img src="${g.img}" alt="${g.t}" loading="lazy"><figcaption><small>${g.tag}</small><b>${g.t}</b></figcaption>`;
+  rail.appendChild(f);
+});
+document.getElementById('railNext').onclick=()=>rail.scrollBy({left:600,behavior:'smooth'});
+document.getElementById('railPrev').onclick=()=>rail.scrollBy({left:-600,behavior:'smooth'});
+let drag=null;
+rail.addEventListener('pointerdown',e=>{drag={x:e.clientX,l:rail.scrollLeft};rail.setPointerCapture(e.pointerId)});
+rail.addEventListener('pointermove',e=>{if(drag)rail.scrollLeft=drag.l-(e.clientX-drag.x)});
+rail.addEventListener('pointerup',()=>drag=null);
+/* bubbles */
+const bub=document.getElementById('bubbles');
+for(let i=0;i<36;i++){
+  const b=document.createElement('div');b.className='bubble';
+  const s=4+Math.random()*16;
+  b.style.cssText=`left:${Math.random()*100}%;bottom:-40px;width:${s}px;height:${s}px;animation-duration:${7+Math.random()*9}s;animation-delay:${-Math.random()*12}s`;
+  bub.appendChild(b);
+}
+/* reveals: IntersectionObserver so keyboard, anchor jumps and touch all trigger them */
+const revealIO=new IntersectionObserver(entries=>{
+  entries.forEach((en,i)=>{if(en.isIntersecting){en.target.style.transitionDelay=(Math.min(i,4)*70)+'ms';en.target.classList.add('in');revealIO.unobserve(en.target);}});
+},{threshold:.1,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>revealIO.observe(el));
+/* counters */
+const countIO=new IntersectionObserver(entries=>{
+  entries.forEach(en=>{
+    if(!en.isIntersecting)return;countIO.unobserve(en.target);
+    const el=en.target,target=parseInt(el.dataset.count,10),t0=performance.now();
+    (function tick(now){const p=Math.min(1,(now-t0)/1900),e=1-Math.pow(1-p,3);
+      el.textContent=Math.round(target*e);if(p<1)requestAnimationFrame(tick);})(t0);
+  });
+},{threshold:.35});
+document.querySelectorAll('[data-count]').forEach(el=>countIO.observe(el));
+window.addEventListener('load',()=>{if(window.ScrollTrigger)ScrollTrigger.refresh();});
+/* motion: guarded so content never depends on animation libraries loading */
+const hasGsap=typeof gsap!=='undefined'&&typeof ScrollTrigger!=='undefined';
+const hasLenis=typeof Lenis!=='undefined';
+if(!hasGsap){document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));}
+if(hasGsap){
+gsap.registerPlugin(ScrollTrigger);
+const lenis=hasLenis?new Lenis({lerp:.09,smoothWheel:true}):null;
+if(lenis){
+lenis.on('scroll',ScrollTrigger.update);
+gsap.ticker.add(t=>lenis.raf(t*1000));
+}
+gsap.ticker.lagSmoothing(0);
+/* header hide/show + progress */
+let lastY=0;const header=document.getElementById('header');
+const onScrollPos=(scroll,limit)=>{
+  document.getElementById('progress').style.width=(scroll/limit*100)+'%';
+  if(scroll>lastY&&scroll>240)header.classList.add('hidden');else header.classList.remove('hidden');
+  lastY=scroll;
+};
+if(lenis)lenis.on('scroll',({scroll,limit})=>onScrollPos(scroll,limit));
+window.addEventListener('scroll',()=>onScrollPos(window.scrollY,document.documentElement.scrollHeight-innerHeight),{passive:true});
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+  const id=a.getAttribute('href');if(id.length>1&&document.querySelector(id)){e.preventDefault();(lenis?lenis.scrollTo(id,{offset:-70}):document.querySelector(id).scrollIntoView({behavior:'smooth'}));}
+}));
+document.getElementById('toTop').addEventListener('click',e=>{e.preventDefault();if(lenis)lenis.scrollTo(0);else window.scrollTo({top:0,behavior:'smooth'});});
+/* hero entrance */
+gsap.from('#heroContent .wrap',{y:44,opacity:0,duration:1.1,ease:'power3.out',delay:.1});
+/* hero dive timeline */
+const gaugeDot=document.getElementById('gaugeDot'),gaugeRead=document.getElementById('gaugeRead'),wave=document.getElementById('wave');
+const tl=gsap.timeline({scrollTrigger:{trigger:'.hero-pin',start:'top top',end:'+=260%',scrub:1,pin:true,anticipatePin:1,
+  onUpdate:self=>{
+    const ft=(self.progress*8).toFixed(1);
+    gaugeRead.textContent=ft+' FT';
+    gaugeDot.style.top=(self.progress*100)+'%';
+    gaugeRead.style.top=(self.progress*100)+'%';
+  }}});
+tl.fromTo('#heroSurface img',{scale:1.12},{scale:1.32,ease:'none',duration:1},0)
+  .fromTo('.hero-anim',{y:0,opacity:1},{y:-70,opacity:0,stagger:.05,ease:'none',duration:.28},0)
+  .fromTo('#scrollCue',{opacity:1},{opacity:0,duration:.12},0)
+  .fromTo('#heroUnder',{clipPath:'inset(100% 0 0 0)'},{clipPath:'inset(0% 0 0 0)',ease:'none',duration:.55},.18)
+  .fromTo('#heroUnder img',{scale:1.15},{scale:1.02,ease:'none',duration:.8},.18)
+  .fromTo(wave,{bottom:'-72px'},{bottom:'100%',ease:'none',duration:.55},.18)
+  .fromTo('#diveContent',{opacity:0},{opacity:1,duration:.16},.66)
+  .fromTo('#diveContent h2',{y:70,scale:.94},{y:0,scale:1,duration:.2,ease:'none'},.66)
+  .fromTo('.dive-anim',{y:44,opacity:0},{y:0,opacity:1,stagger:.06,duration:.16},.72)
+  .to({},{duration:.14});
+/* collage parallax */
+document.querySelectorAll('[data-parallax]').forEach(el=>{
+  gsap.to(el,{y:parseFloat(el.dataset.parallax),ease:'none',scrollTrigger:{trigger:'.collage',start:'top bottom',end:'bottom top',scrub:1}});
+});
+/* process tank scrub */
+const stepEls=document.querySelectorAll('.step');
+ScrollTrigger.create({trigger:'#steps',start:'top 65%',end:'bottom 55%',scrub:1,
+  onUpdate:self=>{
+    const p=self.progress,idx=Math.min(4,Math.floor(p*5));
+    document.getElementById('tankWater').style.height=(p*100)+'%';
+    document.getElementById('stepFill').style.height=(p*100)+'%';
+    document.getElementById('tankNum').textContent=idx+1;
+    document.getElementById('tankLabel').textContent='Step '+(idx+1)+' of 5';
+    stepEls.forEach((el,j)=>el.classList.toggle('active',j===idx));
+  }});
+} /* end hasGsap */
+/* caustics ripples */
+const cv=document.getElementById('ripples'),ctx=cv.getContext('2d');let ripples=[];
+function sizeCanvas(){cv.width=cv.offsetWidth;cv.height=cv.offsetHeight;}
+sizeCanvas();window.addEventListener('resize',sizeCanvas);
+cv.parentElement.addEventListener('pointermove',e=>{
+  const r=cv.getBoundingClientRect();
+  ripples.push({x:e.clientX-r.left,y:e.clientY-r.top,r:2,a:.55});
+  if(ripples.length>60)ripples.shift();
+});
+(function draw(t){
+  requestAnimationFrame(draw);
+  const w=cv.width,h=cv.height;if(!w)return;
+  ctx.clearRect(0,0,w,h);
+  const g=ctx.createLinearGradient(0,0,0,h);
+  g.addColorStop(0,'#16402c');g.addColorStop(1,'#0a2418');
+  ctx.fillStyle=g;ctx.fillRect(0,0,w,h);
+  ctx.globalCompositeOperation='lighter';
+  for(let i=0;i<26;i++){
+    const x=(Math.sin(t*.00021+i*1.7)*.5+.5)*w,y=(Math.cos(t*.00017+i*2.3)*.5+.5)*h;
+    const rg=ctx.createRadialGradient(x,y,0,x,y,150+60*Math.sin(t*.0004+i));
+    rg.addColorStop(0,'rgba(46,125,91,.15)');rg.addColorStop(1,'rgba(46,125,91,0)');
+    ctx.fillStyle=rg;ctx.beginPath();ctx.arc(x,y,220,0,7);ctx.fill();
+  }
+  ripples=ripples.filter(r=>r.a>.01);
+  ripples.forEach(r=>{
+    r.r+=2.4;r.a*=.965;
+    ctx.strokeStyle=`rgba(236,217,180,${r.a})`;ctx.lineWidth=1.6;
+    ctx.beginPath();ctx.ellipse(r.x,r.y,r.r*1.7,r.r,0,0,7);ctx.stroke();
+    ctx.strokeStyle=`rgba(255,255,255,${r.a*.6})`;
+    ctx.beginPath();ctx.ellipse(r.x,r.y,r.r*1.1,r.r*.62,0,0,7);ctx.stroke();
+  });
+  ctx.globalCompositeOperation='source-over';
+})(0);
+</script>
+</body>
+</html>

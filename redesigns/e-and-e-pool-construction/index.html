@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E and E Pool Construction LLC | Luxury Pools, Gilbert and Phoenix Area</title>
+<meta name="description" content="Locally owned luxury pool construction and remodeling in Gilbert, Queen Creek and the Phoenix area. Over 17 years of experience. AZROC 309416 K-05 Dual License.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#141210; --sand:#e9dfd0; --sand2:#f4eee3; --paper:#fbf8f1;
+  --clay:#b4552d; --clay-deep:#8f3f1f; --pool:#0a2e44; --pool2:#0e3d5c; --aqua:#3fa7c4;
+  --muted:#6d6257; --line:rgba(20,18,16,.16); --line-light:rgba(244,238,227,.18);
+  --display:'Marcellus',Georgia,serif; --sans:'Outfit',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:var(--sans);background:var(--ink);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+.wrap{width:min(1340px,92vw);margin:0 auto}
+.eyebrow{font-size:11.5px;font-weight:600;letter-spacing:.38em;text-transform:uppercase;display:flex;align-items:center;gap:14px}
+.eyebrow::before{content:'';width:34px;height:1px;background:var(--clay);flex:none}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.06;letter-spacing:.01em}
+h2{font-size:clamp(40px,5.2vw,72px)}
+h2 em,h1 em{font-style:normal;color:var(--clay)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:17px 32px;border-radius:2px;font-size:12.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;transition:transform .35s cubic-bezier(.2,.8,.2,1),background .3s,color .3s;white-space:nowrap}
+.btn:hover{transform:translateY(-3px)}
+.btn-clay{background:var(--clay);color:#fff7ee}
+.btn-clay:hover{background:var(--clay-deep)}
+.btn-glass{background:rgba(20,18,16,.28);color:#fff;border:1px solid rgba(255,255,255,.55);backdrop-filter:blur(8px)}
+.btn-dark{background:var(--ink);color:var(--sand2)}
+.btn-outline{border:1px solid rgba(20,18,16,.45);color:var(--ink)}
+.btn-white{background:var(--paper);color:var(--ink)}
+.reveal{opacity:0;transform:translateY(44px);transition:opacity 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.outline-num{font-family:var(--display);color:transparent;-webkit-text-stroke:1px rgba(180,85,45,.55);line-height:.9}
+/* progress + header */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--clay);z-index:200}
+header{position:fixed;top:0;left:0;width:100%;z-index:150;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .4s}
+header.hidden{transform:translateY(-110%);opacity:0}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px 4vw;background:rgba(16,14,12,.62);border-bottom:1px solid rgba(244,238,227,.18);backdrop-filter:blur(14px)}
+.wordmark{display:flex;align-items:baseline;gap:14px;color:var(--sand2)}
+.wordmark b{font-family:var(--display);font-weight:400;font-size:30px;letter-spacing:.06em}
+.wordmark b i{font-style:normal;color:var(--clay)}
+.wordmark span{font-size:10px;font-weight:600;letter-spacing:.34em;text-transform:uppercase;opacity:.8}
+.nav nav{display:flex;gap:34px}
+.nav nav a{color:var(--sand2);font-size:11.5px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;opacity:.92}
+.nav nav a:hover{color:#e8a37c}
+.nav .btn{padding:13px 24px}
+@media(max-width:960px){.nav nav{display:none}.wordmark span{display:none}}
+/* hero dive, bottom-right composition */
+.hero-pin{position:relative;height:100vh;overflow:hidden;background:var(--ink)}
+.hero-layer{position:absolute;inset:0}
+.hero-layer img{width:100%;height:100%;object-fit:cover}
+#heroSurface img{transform:scale(1.12)}
+.hero-scrim{position:absolute;inset:0;background:linear-gradient(260deg,rgba(16,14,12,.78) 0%,rgba(16,14,12,.38) 48%,rgba(16,14,12,.05) 78%),linear-gradient(to top,rgba(16,14,12,.72),transparent 46%)}
+#heroUnder{clip-path:inset(100% 0 0 0);will-change:clip-path}
+#heroUnder img{transform:scale(1.15);object-position:50% 70%}
+.under-scrim{position:absolute;inset:0;background:linear-gradient(to top,rgba(6,26,40,.74),rgba(6,26,40,.14) 55%,rgba(6,26,40,.3))}
+#wave{position:absolute;left:0;width:100%;height:70px;bottom:-72px;pointer-events:none;z-index:5}
+.bubble{position:absolute;border:1.5px solid rgba(255,255,255,.55);border-radius:50%;background:rgba(255,255,255,.06);animation:rise linear infinite;pointer-events:none}
+@keyframes rise{0%{transform:translateY(0) translateX(0);opacity:0}12%{opacity:.9}88%{opacity:.7}100%{transform:translateY(-105vh) translateX(26px);opacity:0}}
+.hero-side{position:absolute;left:34px;top:50%;transform:translateY(-50%) rotate(180deg);writing-mode:vertical-rl;z-index:8;color:rgba(255,255,255,.85);font-size:10.5px;font-weight:600;letter-spacing:.44em;text-transform:uppercase;display:flex;align-items:center;gap:18px}
+.hero-side::after{content:'';width:1px;height:90px;background:rgba(255,255,255,.45)}
+.hero-content{position:absolute;inset:0;z-index:6;display:flex;align-items:flex-end;padding:120px 0 92px}
+.hero-content .wrap{color:#fff;text-align:right;display:flex;flex-direction:column;align-items:flex-end}
+.hero-content .eyebrow{color:#f0c9ae;flex-direction:row-reverse}
+.hero-content .eyebrow::before{background:#e8a37c}
+.hero-content h1{font-size:clamp(46px,6.6vw,98px);max-width:12ch;margin:20px 0 18px}
+.hero-sub{font-size:clamp(15.5px,1.45vw,19px);line-height:1.65;max-width:50ch;color:rgba(255,255,255,.9);font-weight:400}
+.hero-ctas{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap;justify-content:flex-end}
+.lic-line{margin-top:22px;display:inline-flex;align-items:center;gap:12px;padding:11px 18px;border:1px solid rgba(232,163,124,.6);background:rgba(16,14,12,.5);backdrop-filter:blur(8px);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#f6ddc9}
+.dive-content{position:absolute;inset:0;z-index:7;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;opacity:0;padding:0 6vw}
+.dive-content h2{font-size:clamp(64px,12.5vw,180px);color:#fff}
+.dive-content h2 em{color:#e8a37c}
+.dive-content p{font-size:clamp(15.5px,1.55vw,20px);max-width:56ch;line-height:1.65;color:rgba(255,255,255,.92);margin:18px 0 34px}
+.scroll-cue{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);z-index:8;color:#fff;text-align:center;font-size:10.5px;font-weight:600;letter-spacing:.36em;text-transform:uppercase}
+.mouse{width:24px;height:40px;border:1.5px solid rgba(255,255,255,.75);border-radius:12px;margin:0 auto 11px;position:relative}
+.mouse::after{content:'';position:absolute;left:50%;top:8px;width:4px;height:9px;margin-left:-2px;border-radius:3px;background:var(--clay);animation:cue 1.9s ease-in-out infinite}
+@keyframes cue{0%,100%{transform:translateY(0);opacity:1}55%{transform:translateY(12px);opacity:.15}}
+.gauge{position:absolute;right:44px;top:50%;transform:translateY(-50%);height:54vh;z-index:9;display:flex;flex-direction:column;align-items:center;color:#fff}
+.gauge .g-label{writing-mode:vertical-rl;font-size:10px;font-weight:600;letter-spacing:.4em;text-transform:uppercase;opacity:.85}
+.gauge .g-track{position:relative;flex:1;width:1px;background:rgba(255,255,255,.4);margin:16px 0}
+.gauge .g-dot{position:absolute;left:50%;top:0;width:11px;height:11px;border-radius:50%;background:var(--clay);transform:translate(-50%,-50%);box-shadow:0 0 18px 4px rgba(180,85,45,.7)}
+.gauge .g-read{position:absolute;right:18px;top:0;transform:translateY(-50%);background:rgba(16,14,12,.75);border:1px solid rgba(232,163,124,.55);padding:5px 11px;font-size:11px;font-weight:600;letter-spacing:.12em;white-space:nowrap}
+@media(max-width:820px){.gauge,.hero-side{display:none}}
+@media(max-height:820px) and (min-width:761px){
+  .hero-content{padding:104px 0 74px}
+  .hero-content h1{font-size:clamp(40px,5.2vw,72px);margin:14px 0 12px}
+  .hero-sub{font-size:15.5px;line-height:1.55}
+  .hero-ctas{margin-top:20px}.lic-line{margin-top:16px;padding:9px 14px}
+  .btn{padding:14px 26px}
+}
+/* marquee */
+.marquee{background:var(--pool);border-top:1px solid var(--line-light);border-bottom:1px solid var(--line-light);overflow:hidden;padding:24px 0}
+.marquee-track{display:flex;width:max-content;animation:scrollx 32s linear infinite}
+.marquee span{font-family:var(--display);font-size:clamp(22px,2.5vw,36px);letter-spacing:.04em;color:var(--sand2);padding:0 26px;white-space:nowrap;display:flex;align-items:center;gap:52px}
+.marquee i{width:9px;height:9px;background:var(--clay);flex:none;transform:rotate(45deg)}
+@keyframes scrollx{to{transform:translateX(-50%)}}
+section{padding:clamp(90px,10vw,140px) 0;position:relative}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:60px;flex-wrap:wrap}
+.sec-head p{max-width:44ch;line-height:1.7;font-size:16.5px}
+.dark{background:var(--pool);color:var(--sand2)}
+.dark .sec-head p{color:rgba(244,238,227,.75)}
+.grid-bg{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cpath d='M160 0H0v160' fill='none' stroke='%23141210' stroke-opacity='.07'/%3E%3C/svg%3E")}
+/* services architectural grid panels */
+.svc-layout{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:start}
+.svc-panels{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line-light);border-left:1px solid var(--line-light)}
+.panel{border-right:1px solid var(--line-light);border-bottom:1px solid var(--line-light);padding:34px 30px 38px;cursor:pointer;background:transparent;text-align:left;color:rgba(244,238,227,.55);transition:background .4s,color .4s;font-family:var(--sans);position:relative}
+.panel .outline-num{font-size:64px;display:block;margin-bottom:18px;-webkit-text-stroke-color:rgba(232,163,124,.6)}
+.panel h3{font-size:27px;color:inherit;margin-bottom:12px}
+.panel p{font-size:15px;line-height:1.7;max-height:0;overflow:hidden;transition:max-height .6s cubic-bezier(.2,.8,.2,1)}
+.panel:hover{color:var(--sand2)}
+.panel.open{background:rgba(244,238,227,.06);color:var(--sand2)}
+.panel.open p{max-height:220px}
+.panel.open::after{content:'';position:absolute;left:0;top:0;width:4px;height:100%;background:var(--clay)}
+.panel.wide{grid-column:span 2}
+.svc-media{position:sticky;top:104px;overflow:hidden;aspect-ratio:4/4.9}
+.svc-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .8s ease,transform 1.4s ease}
+.svc-media img.active{opacity:1;transform:scale(1)}
+.svc-count{position:absolute;right:18px;bottom:18px;z-index:3;background:rgba(10,20,28,.65);border:1px solid rgba(244,238,227,.35);backdrop-filter:blur(8px);color:#fff;padding:8px 15px;font-size:11.5px;font-weight:600;letter-spacing:.22em}
+@media(max-width:960px){.svc-layout{grid-template-columns:1fr}.svc-media{position:relative;top:0;aspect-ratio:4/3}}
+@media(max-width:560px){.svc-panels{grid-template-columns:1fr}.panel.wide{grid-column:span 1}}
+/* about */
+.about{background:var(--sand2)}
+.about-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:70px;align-items:center}
+.about .eyebrow{color:var(--clay-deep)}
+.about h2{margin:22px 0 26px}
+.about h2 em{color:var(--clay)}
+.about p{line-height:1.8;color:#463d33;font-size:17px;margin-bottom:18px}
+.checks{list-style:none;margin:28px 0 38px;display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.checks li{padding:16px 18px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);font-weight:600;font-size:14.5px;letter-spacing:.02em;display:flex;gap:12px;align-items:center}
+.checks li::before{content:'';width:8px;height:8px;background:var(--clay);transform:rotate(45deg);flex:none}
+.about-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.collage{position:relative;min-height:640px}
+.collage img{position:absolute;object-fit:cover;box-shadow:0 30px 70px rgba(20,18,16,.3)}
+.collage .c1{width:66%;height:72%;left:0;top:0}
+.collage .c2{width:50%;height:56%;right:0;top:15%}
+.collage .c3{width:44%;height:42%;left:13%;bottom:0}
+.badge{position:absolute;right:5%;bottom:3%;width:168px;height:168px;z-index:4}
+.badge .disc{position:absolute;inset:0;border-radius:50%;background:var(--clay);box-shadow:0 24px 50px rgba(143,63,31,.45)}
+.badge svg{position:absolute;inset:0;animation:spin 18s linear infinite}
+.badge svg text{font-size:12px;font-weight:600;letter-spacing:.26em;fill:#fff7ee;text-transform:uppercase;font-family:var(--sans)}
+.badge .core{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff7ee}
+.badge .core b{font-family:var(--display);font-size:42px;font-weight:400;line-height:1}
+.badge .core span{font-size:9.5px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;margin-top:5px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:960px){.about-grid{grid-template-columns:1fr}.collage{min-height:480px}}
+/* stats, done properly */
+.stats{background:var(--sand2);padding-top:0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.stat{padding:46px 30px 40px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);position:relative}
+.stat b{font-family:var(--display);font-size:clamp(52px,5.4vw,82px);font-weight:400;color:var(--pool2);display:block;line-height:1}
+.stat b em{font-style:normal;color:var(--clay)}
+.stat>span{display:block;margin-top:14px;font-size:11.5px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);line-height:1.7}
+@media(max-width:860px){.stats-grid{grid-template-columns:1fr 1fr}}
+/* testimonials */
+.voices{background:var(--paper)}
+.voices .eyebrow{color:var(--clay-deep)}
+.voice-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.voice{padding:44px 36px 40px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column}
+.voice .outline-num{font-size:58px;margin-bottom:22px}
+.voice blockquote{font-size:17.5px;line-height:1.75;color:#3c342b;flex:1}
+.voice figcaption{margin-top:28px;padding-top:20px;border-top:1px solid var(--line)}
+.voice figcaption b{font-family:var(--display);font-size:20px;font-weight:400;display:block}
+.voice figcaption span{font-size:11px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--clay-deep)}
+@media(max-width:960px){.voice-grid{grid-template-columns:1fr}}
+/* process */
+.process-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:start}
+.tank-wrap{position:sticky;top:112px}
+.tank{margin-top:44px;width:min(330px,82%);height:380px;border:2px solid rgba(244,238,227,.35);border-top:0;position:relative;overflow:hidden;background:rgba(255,255,255,.03)}
+.tank-water{position:absolute;left:0;right:0;bottom:0;height:0%;background:linear-gradient(to top,#0a4a6e,#3fa7c4)}
+.tank-water::before{content:'';position:absolute;top:-14px;left:-10%;width:120%;height:22px;background:radial-gradient(ellipse 60px 14px at 30px 12px,#3fa7c4 60%,transparent 61%),radial-gradient(ellipse 60px 14px at 110px 12px,#3fa7c4 60%,transparent 61%);background-size:140px 22px;animation:slosh 3.2s ease-in-out infinite alternate}
+@keyframes slosh{from{transform:translateX(-16px)}to{transform:translateX(16px)}}
+.tank-num{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2;color:#fff}
+.tank-num b{font-family:var(--display);font-size:118px;font-weight:400;line-height:1;text-shadow:0 6px 30px rgba(0,0,0,.35)}
+.tank-num span{font-size:10.5px;font-weight:600;letter-spacing:.36em;text-transform:uppercase;margin-top:10px}
+.steps{position:relative;padding-left:56px}
+.steps::before{content:'';position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:rgba(244,238,227,.15)}
+#stepFill{position:absolute;left:9px;top:8px;width:2px;height:0;background:var(--clay)}
+.step{position:relative;padding:38px 0;opacity:.35;transition:opacity .5s}
+.step::before{content:'';position:absolute;left:-56px;top:56px;width:18px;height:18px;border:2px solid rgba(244,238,227,.4);background:var(--pool);transform:rotate(45deg);transition:background .4s,border-color .4s}
+.step.active{opacity:1}
+.step.active::before{background:var(--clay);border-color:var(--clay)}
+.step h3{font-size:clamp(30px,3.2vw,44px);margin-bottom:12px}
+.step h3 em{font-style:normal;color:#e8a37c}
+.step p{line-height:1.75;color:rgba(244,238,227,.78);max-width:54ch;font-size:16.5px}
+@media(max-width:960px){.process-grid{grid-template-columns:1fr}.tank-wrap{position:relative;top:0}}
+/* gallery */
+.gallery{background:var(--sand2);overflow:hidden}
+.gallery .eyebrow{color:var(--clay-deep)}
+.rail{display:flex;gap:24px;overflow-x:auto;padding:10px 4vw 84px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.rail figure{flex:none;width:min(560px,82vw);overflow:hidden;position:relative;aspect-ratio:4/3}
+.rail figure:nth-child(even){transform:translateY(44px)}
+.rail img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.rail figure:hover img{transform:scale(1.07)}
+.rail figcaption{position:absolute;left:0;right:0;bottom:0;padding:70px 30px 26px;background:linear-gradient(to top,rgba(10,22,32,.88),transparent);color:#fff}
+.rail figcaption small{font-size:10.5px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:#f0c9ae}
+.rail figcaption b{display:block;font-family:var(--display);font-size:29px;font-weight:400;margin-top:6px}
+.arrows{display:flex;gap:12px}
+.arrows button{width:56px;height:56px;border:1px solid rgba(20,18,16,.4);background:transparent;font-size:19px;cursor:pointer;transition:background .3s,color .3s}
+.arrows button:hover{background:var(--ink);color:var(--sand2)}
+/* cta */
+.cta{position:relative;background:#07263c;color:#fff;text-align:center;overflow:hidden}
+#ripples{position:absolute;inset:0;width:100%;height:100%}
+.cta .wrap{position:relative;z-index:2}
+.cta .eyebrow{justify-content:center;color:#f0c9ae}
+.cta .eyebrow::after{content:'';width:34px;height:1px;background:var(--clay)}
+.cta h2{font-size:clamp(52px,7.6vw,112px);margin:26px 0 22px}
+.cta h2 em{color:#e8a37c}
+.cta p{max-width:58ch;margin:0 auto;line-height:1.75;color:rgba(255,255,255,.86);font-size:17px}
+.cta .hero-ctas{justify-content:center}
+.ripple-note{margin-top:34px;font-size:10.5px;font-weight:600;letter-spacing:.36em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.contact-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:80px;text-align:left;border-top:1px solid rgba(255,255,255,.22);border-left:1px solid rgba(255,255,255,.22)}
+.card{border-right:1px solid rgba(255,255,255,.22);border-bottom:1px solid rgba(255,255,255,.22);padding:30px 28px;background:rgba(255,255,255,.04);backdrop-filter:blur(6px)}
+.card small{font-size:10.5px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:#e8a37c}
+.card b{display:block;font-family:var(--display);font-size:23px;font-weight:400;margin-top:13px;line-height:1.35}
+.card span{display:block;margin-top:9px;color:rgba(255,255,255,.76);line-height:1.65;font-size:14.5px}
+@media(max-width:960px){.contact-cards{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.contact-cards{grid-template-columns:1fr}}
+/* footer */
+footer{background:#0d0b09;color:var(--sand2);padding:90px 0 40px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:50px}
+footer p{color:rgba(244,238,227,.65);line-height:1.75;margin-top:22px;max-width:38ch;font-size:15px}
+footer h4{font-size:10.5px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:#e8a37c;margin-bottom:22px}
+footer ul{list-style:none}
+footer li{margin-bottom:13px}
+footer li a{color:rgba(244,238,227,.82);font-size:15px}
+footer li a:hover{color:#e8a37c}
+.logo-chip{display:inline-flex;background:#000;padding:10px 16px;border:1px solid rgba(244,238,227,.2)}
+.logo-chip img{height:44px;width:auto}
+.foot-base{margin-top:70px;padding-top:28px;border-top:1px solid var(--line-light);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:rgba(244,238,227,.55)}
+.foot-base a{font-weight:600;letter-spacing:.26em;text-transform:uppercase;font-size:10.5px;color:var(--sand2)}
+.concept{margin-top:16px;font-size:12px;color:rgba(244,238,227,.4)}
+@media(max-width:960px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){
+  section{padding:72px 0}
+  .nav{padding:12px 5vw}
+  .wordmark b{font-size:24px}
+  .nav .btn{padding:11px 15px;font-size:10.5px;letter-spacing:.12em}
+  .hero-content{padding:100px 0 84px}
+  .hero-content .wrap{text-align:left;align-items:flex-start}
+  .hero-content .eyebrow{flex-direction:row}
+  .hero-content h1{font-size:clamp(40px,11.5vw,56px);max-width:11ch}
+  .hero-sub{font-size:15.5px;line-height:1.6}
+  .hero-ctas{justify-content:flex-start;gap:12px}
+  .hero-ctas .btn{padding:15px 21px;font-size:11.5px}
+  .lic-line{font-size:10.5px;line-height:1.6;max-width:94%}
+  .dive-content h2{font-size:clamp(54px,16vw,96px)}
+  .dive-content p{font-size:15.5px}
+  .scroll-cue{bottom:16px;font-size:9.5px}
+  .mouse{width:21px;height:35px}
+  h2{font-size:clamp(34px,9.5vw,48px)}
+  .sec-head{margin-bottom:40px;gap:18px}
+  .panel{padding:26px 22px 30px}
+  .panel .outline-num{font-size:48px}
+  .checks{grid-template-columns:1fr}
+  .collage{min-height:420px}
+  .badge{width:132px;height:132px}
+  .badge .core b{font-size:32px}
+  .stat{padding:34px 20px 30px}
+  .voice{padding:34px 26px 32px}
+  .tank{height:300px;width:min(300px,86%)}
+  .tank-num b{font-size:84px}
+  .steps{padding-left:42px}
+  .step::before{left:-42px}
+  .rail figure{width:84vw}
+  .rail figcaption b{font-size:23px}
+  .cta h2{font-size:clamp(44px,12.5vw,68px)}
+  .contact-cards{margin-top:52px}
+  .foot-grid{grid-template-columns:1fr;gap:36px}
+  .marquee span{font-size:21px;padding:0 18px;gap:36px}
+}
+/* print flattening */
+.pdf-hero{display:none}
+@media print{
+  header,#progress,.gauge,.hero-side,.scroll-cue,.marquee,.arrows,#ripples{display:none!important}
+  .hero-pin{display:none!important}
+  .pdf-hero{display:block;position:relative;height:92vh;overflow:hidden}
+  .pdf-hero img{width:100%;height:100%;object-fit:cover}
+  .reveal{opacity:1!important;transform:none!important}
+  .panel p{max-height:none!important}
+  .rail{flex-wrap:wrap;overflow:visible}
+  .rail figure{transform:none!important}
+  section{padding:50px 0}
+  *{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<header id="header">
+  <div class="nav">
+    <a class="wordmark" href="#top"><b>E <i>&amp;</i> E</b><span>Pool Construction LLC</span></a>
+    <nav>
+      <a href="#services">Services</a><a href="#about">About</a><a href="#process">Process</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-clay" href="tel:+16024128513">602-412-8513</a>
+  </div>
+</header>
+
+<!-- HERO DIVE -->
+<div class="hero-pin" id="top">
+  <div class="hero-layer" id="heroSurface">
+    <img src="https://eandepools-az.com/wp-content/uploads/2024/05/IMG_4414-e1716995811941-1.jpg" alt="Geometric luxury pool and spa with travertine deck in Arizona">
+    <div class="hero-scrim"></div>
+  </div>
+  <div class="hero-layer" id="heroUnder">
+    <img src="https://eandepools-az.com/wp-content/uploads/2024/05/New-pool-and-spa-Led-colored-lights.jpg" alt="Pool glowing blue at desert dusk beside a saguaro">
+    <div class="under-scrim"></div>
+    <div id="bubbles"></div>
+  </div>
+  <svg id="wave" viewBox="0 0 1440 70" preserveAspectRatio="none"><path id="wavePath" fill="rgba(63,167,196,0)" d="M0,40 C240,10 480,70 720,40 C960,10 1200,70 1440,40 L1440,70 L0,70 Z"/></svg>
+  <div class="hero-side hero-anim">Gilbert · Queen Creek · Phoenix Area</div>
+  <div class="hero-content" id="heroContent">
+    <div class="wrap">
+      <div class="eyebrow hero-anim">Luxury Pool Construction · Arizona</div>
+      <h1 class="hero-anim">Dive into your <em>dream pool.</em></h1>
+      <p class="hero-sub hero-anim">With over 17 years of experience, our locally owned and operated team specializes in luxury new pool construction and remodeling. Transform your backyard into a personal oasis.</p>
+      <div class="hero-ctas hero-anim">
+        <a class="btn btn-clay" href="#contact">Get a Free Consultation →</a>
+        <a class="btn btn-glass" href="#gallery">See Our Work</a>
+      </div>
+      <div class="lic-line hero-anim">AZROC 309416 · K-05 Dual License · Residential and Commercial</div>
+    </div>
+  </div>
+  <div class="dive-content" id="diveContent">
+    <h2>Desert <em>oasis.</em></h2>
+    <p class="dive-anim">Crafting your perfect oasis, from luxurious new pool constructions to elegant remodels, personalized aquatic havens that reflect your unique style.</p>
+    <div class="hero-ctas dive-anim" style="justify-content:center;margin-top:0">
+      <a class="btn btn-white" href="#services">Explore Services →</a>
+      <a class="btn btn-glass" href="tel:+16024128513">Call 602-412-8513</a>
+    </div>
+  </div>
+  <div class="scroll-cue" id="scrollCue"><div class="mouse"></div>Scroll to dive in</div>
+  <div class="gauge" id="gauge">
+    <span class="g-label">Surface</span>
+    <div class="g-track"><div class="g-dot" id="gaugeDot"></div><div class="g-read" id="gaugeRead">0.0 FT</div></div>
+    <span class="g-label">8 FT</span>
+  </div>
+</div>
+<div class="pdf-hero"><img src="https://eandepools-az.com/wp-content/uploads/2024/05/IMG_4414-e1716995811941-1.jpg" alt=""></div>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack"></div></div>
+
+<!-- SERVICES -->
+<section class="dark" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal" style="color:#f0c9ae">What We Do</div>
+        <h2 class="reveal" style="margin-top:20px">Crafting your <em>perfect oasis.</em></h2>
+      </div>
+      <p class="reveal">From luxurious new pool constructions to elegant remodels, we create personalized aquatic havens that enhance your home's beauty. Select a panel to explore.</p>
+    </div>
+    <div class="svc-layout">
+      <div class="svc-panels" id="panels"></div>
+      <div class="svc-media" id="svcMedia"><div class="svc-count" id="svcCount">01 / 05</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about grid-bg" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="eyebrow reveal">Who We Are</div>
+      <h2 class="reveal">Mastering pools for <em>over 17 years.</em></h2>
+      <p class="reveal">Based in Gilbert, Arizona, E and E Pool Construction is a locally owned and operated team with over 17 years of expertise, dedicated to bringing your vision to life and transforming ordinary backyards into extraordinary retreats in the Phoenix area.</p>
+      <p class="reveal">With a strong focus on craftsmanship, we offer unparalleled services in new pool construction and remodeling. Residential or commercial, every project is handled with the utmost care and precision.</p>
+      <ul class="checks reveal">
+        <li>Locally owned and operated</li>
+        <li>Residential and commercial</li>
+        <li>AZROC 309416, K-05 Dual License</li>
+        <li>Innovative custom design</li>
+      </ul>
+      <div class="about-ctas reveal">
+        <a class="btn btn-dark" href="#contact">Get a Free Quote →</a>
+        <a class="btn btn-outline" href="#gallery">View the Gallery</a>
+      </div>
+    </div>
+    <div class="collage reveal">
+      <img class="c1" data-parallax="-30" src="https://eandepools-az.com/wp-content/uploads/2024/06/Rock-Cavern.jpg" alt="Freeform pool with rock grotto and palms">
+      <img class="c2" data-parallax="40" src="https://eandepools-az.com/wp-content/uploads/2024/06/Rock-Bridge-to-Island-Spa.jpg" alt="Island spa with rock bridge">
+      <img class="c3" data-parallax="-18" src="https://eandepools-az.com/wp-content/uploads/2024/06/firepit-surround.jpg" alt="Stone firepit and seating in a desert backyard">
+      <div class="badge" aria-hidden="true">
+        <div class="disc"></div>
+        <svg viewBox="0 0 168 168"><defs><path id="ring" d="M84,84 m-62,0 a62,62 0 1,1 124,0 a62,62 0 1,1 -124,0"/></defs><text><textPath href="#ring">Locally owned · Gilbert Arizona · E and E Pools · </textPath></text></svg>
+        <div class="core"><b>17+</b><span>Years</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="wrap stats-grid">
+    <div class="stat reveal"><b><span data-count="17">0</span><em>+</em></b><span>Years of experience, as stated by the team</span></div>
+    <div class="stat reveal"><b><span data-count="5">0</span></b><span>Services, construction to backyard living</span></div>
+    <div class="stat reveal"><b><span data-count="3">0</span></b><span>Steps from dream to reality</span></div>
+    <div class="stat reveal"><b><span data-count="2">0</span></b><span>Residential and commercial, dual licensed</span></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="voices grid-bg" id="voices">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal">What Our Clients Say</div>
+        <h2 class="reveal" style="margin-top:20px">Neighbors who <em>dove in.</em></h2>
+      </div>
+      <p class="reveal" style="color:var(--muted)">Testimonials from satisfied clients who have experienced our commitment to excellence, in their own words.</p>
+    </div>
+    <div class="voice-grid">
+      <figure class="voice reveal"><span class="outline-num">01</span><blockquote>Arnold is an amazing customer service specialist, hired him to totally redo our pool and it looks better than ever. I am very pleased with E and E Pools and would highly recommend them to anyone.</blockquote><figcaption><b>Carlos V.</b><span>Tempe, AZ</span></figcaption></figure>
+      <figure class="voice reveal"><span class="outline-num">02</span><blockquote>E and E has done work for us throughout the years and helped solve problems when we had them, and helped with a few pool replasters also, and beat the other estimates each time. They have never let us down.</blockquote><figcaption><b>Kenny K.</b><span>Mesa, AZ</span></figcaption></figure>
+      <figure class="voice reveal"><span class="outline-num">03</span><blockquote>Moved into our home and previous owners had shut off the pump. Water was a bit murky. Arnold and his guys came and cleaned the pool and the pump. Water is crystal clear. We're in the pool every day now.</blockquote><figcaption><b>Tau T.</b><span>Pool Owner</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="dark" id="process">
+  <div class="wrap process-grid">
+    <div class="tank-wrap">
+      <div class="eyebrow reveal" style="color:#f0c9ae">How It Works</div>
+      <h2 class="reveal" style="margin-top:20px">From dream <em>to reality.</em></h2>
+      <div class="tank" aria-hidden="true">
+        <div class="tank-water" id="tankWater"></div>
+        <div class="tank-num"><b id="tankNum">1</b><span id="tankLabel">Step 1 of 3</span></div>
+      </div>
+    </div>
+    <div class="steps" id="steps"><div id="stepFill"></div></div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery grid-bg" id="gallery">
+  <div class="wrap sec-head" style="margin-bottom:44px">
+    <div>
+      <div class="eyebrow reveal">Our Work</div>
+      <h2 class="reveal" style="margin-top:20px">Ordinary backyards, <em>extraordinary retreats.</em></h2>
+    </div>
+    <div class="arrows reveal">
+      <button id="railPrev" aria-label="Previous">←</button>
+      <button id="railNext" aria-label="Next">→</button>
+    </div>
+  </div>
+  <div class="rail" id="rail"></div>
+</section>
+
+<!-- CTA + CONTACT -->
+<section class="cta" id="contact">
+  <canvas id="ripples"></canvas>
+  <div class="wrap">
+    <div class="eyebrow reveal">Get a Free Quote</div>
+    <h2 class="reveal">Ready to <em>get started?</em></h2>
+    <p class="reveal">Contact us today to begin your pool transformation journey. Call for a free consultation, or send a note and tell us about your backyard.</p>
+    <div class="hero-ctas reveal">
+      <a class="btn btn-clay" href="tel:+16024128513">Call 602-412-8513 →</a>
+      <a class="btn btn-glass" href="mailto:eandepools0@gmail.com">eandepools0@gmail.com</a>
+    </div>
+    <div class="ripple-note reveal">Touch the water, it ripples</div>
+    <div class="contact-cards">
+      <div class="card reveal"><small>Build and Remodel</small><b>Luxury pools, residential and commercial</b><span>New construction, remodeling, repairs, leak detection and backyard living.</span></div>
+      <div class="card reveal"><small>Visit</small><b>24871 South Ellsworth Road, Suite 100</b><span>Queen Creek, AZ 85142<br>Based in Gilbert, serving the Phoenix area.</span></div>
+      <div class="card reveal"><small>Licensed</small><b>AZROC 309416</b><span>K-05 Dual License</span></div>
+      <div class="card reveal"><small>Get in Touch</small><b>602-412-8513</b><span>eandepools0@gmail.com<br>Follow @eandepools on Instagram.</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo-chip" href="#top"><img src="https://eandepools-az.com/wp-content/uploads/2024/05/EandEPools.png" alt="E and E Pools logo"></a>
+        <p>Locally owned luxury pool construction and remodeling in Gilbert, Queen Creek and the Phoenix area, with over 17 years of experience.</p>
+      </div>
+      <div><h4>Services</h4><ul><li><a href="#services">New Pool Construction</a></li><li><a href="#services">Remodeling</a></li><li><a href="#services">Repairs</a></li><li><a href="#services">Leak Detection</a></li><li><a href="#services">Backyard Living</a></li></ul></div>
+      <div><h4>Explore</h4><ul><li><a href="#about">About</a></li><li><a href="#voices">Testimonials</a></li><li><a href="#process">Process</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h4>Get in Touch</h4><ul><li><a href="tel:+16024128513">602-412-8513</a></li><li><a href="mailto:eandepools0@gmail.com">eandepools0@gmail.com</a></li><li>24871 South Ellsworth Road, Suite 100<br>Queen Creek, AZ 85142</li><li>AZROC 309416, K-05 Dual License</li></ul></div>
+    </div>
+    <div class="foot-base">
+      <span>© E and E Pool Construction LLC. All rights reserved.</span>
+      <a href="#top" id="toTop">Back to surface ↑</a>
+    </div>
+    <div class="concept">Concept homepage design prepared for E and E Pool Construction LLC</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script>
+const U='https://eandepools-az.com/wp-content/uploads/';
+const services=[
+ {t:'New Pool Construction',img:U+'2024/05/IMG_4414-e1716995811941-1.jpg',alt:'Geometric luxury pool and spa with travertine deck',p:'Luxury new pool construction designed around your home and your life outside. Detailed plans and 3D renderings first, then top-quality materials and skilled craftsmanship.'},
+ {t:'Remodeling',img:U+'2024/06/Rock-Cavern.jpg',alt:'Remodeled freeform pool with rock grotto',p:'Elegant remodels that bring a dated pool back to life. New tile, new surfaces, new decking, and a backyard that feels brand new again.'},
+ {t:'Repairs',img:U+'2024/06/After-3-spillways-to-one.jpg',alt:'Pool with raised spillway spa',p:'Pool repairs handled with the utmost care and precision, from equipment and pumps to the details that keep water crystal clear.'},
+ {t:'Leak Detection',img:U+'2024/05/IMG_5194.jpg',alt:'Aerial view of a freeform pool',p:'Losing water? We find the problem and solve it, the way we have for clients across the Phoenix area for over 17 years.'},
+ {t:'Backyard Living',img:U+'2024/06/firepit-surround.jpg',alt:'Stone firepit and seating area',wide:true,p:'Firepits, decking, turf and shade. Complete outdoor living spaces that turn an ordinary backyard into an extraordinary retreat, residential or commercial.'}
+];
+const stepsData=[
+ {t:'Consultation and Design',p:'We understand your vision and create detailed plans and 3D renderings, so you see your desert oasis before a single shovel hits the ground.'},
+ {t:'Construction and Execution',p:'Our team builds your pool with top-quality materials and skilled craftsmanship, handled with the utmost care and precision from start to finish.'},
+ {t:'Final Inspection and Handover',p:'We ensure every detail meets your satisfaction. Then the water is yours, crystal clear and ready for every day of the Arizona summer.'}
+];
+const gallery=[
+ {img:U+'2024/05/IMG_7610.jpg',tag:'New Build',t:'Adobe lines, desert water'},
+ {img:U+'2024/06/New-pool-with-artificial-turf.jpg',tag:'Backyard Living',t:'Turf, loungers and long afternoons'},
+ {img:U+'2024/06/Rock-Cavern.jpg',tag:'Remodel',t:'Rock grotto, palm shade'},
+ {img:U+'2024/05/IMG_5194.jpg',tag:'Custom Shape',t:'Freeform from above'},
+ {img:U+'2024/06/Deck-Pool-Spa-1.jpg',tag:'Pool and Spa',t:'Island spa, travertine deck'},
+ {img:U+'2024/05/IMG_7573-copy.jpg',tag:'Commercial',t:'Built for laps, built to last'}
+];
+/* marquee ticker build */
+const words=['New Pool Construction','Remodeling','Repairs','Leak Detection','Backyard Living','Residential and Commercial','Over 17 Years'];
+const seq=words.map(w=>`<span>${w}<i></i></span>`).join('');
+document.getElementById('marqueeTrack').innerHTML=seq+seq;
+/* service grid panels synced to crossfading image */
+const panels=document.getElementById('panels'),media=document.getElementById('svcMedia'),count=document.getElementById('svcCount');
+services.forEach((s,i)=>{
+  const b=document.createElement('button');
+  b.className='panel'+(s.wide?' wide':'')+(i===0?' open':'');
+  b.innerHTML=`<span class="outline-num">0${i+1}</span><h3>${s.t}</h3><p>${s.p}</p>`;
+  b.addEventListener('click',()=>setPanel(i));
+  panels.appendChild(b);
+  const im=document.createElement('img');im.src=s.img;im.alt=s.alt;if(i===0)im.className='active';media.appendChild(im);
+});
+function setPanel(i){
+  panels.querySelectorAll('.panel').forEach((el,j)=>el.classList.toggle('open',j===i));
+  media.querySelectorAll('img').forEach((im,j)=>im.classList.toggle('active',j===i));
+  count.textContent='0'+(i+1)+' / 05';
+}
+/* steps */
+const stepsEl=document.getElementById('steps');
+stepsData.forEach((s,i)=>{
+  const d=document.createElement('div');d.className='step';
+  d.innerHTML=`<h3><em>0${i+1}.</em> ${s.t}</h3><p>${s.p}</p>`;stepsEl.appendChild(d);
+});
+/* gallery rail */
+const rail=document.getElementById('rail');
+gallery.forEach(g=>{
+  const f=document.createElement('figure');
+  f.innerHTML=`<img src="${g.img}" alt="${g.t}" loading="lazy"><figcaption><small>${g.tag}</small><b>${g.t}</b></figcaption>`;
+  rail.appendChild(f);
+});
+document.getElementById('railNext').onclick=()=>rail.scrollBy({left:600,behavior:'smooth'});
+document.getElementById('railPrev').onclick=()=>rail.scrollBy({left:-600,behavior:'smooth'});
+let drag=null;
+rail.addEventListener('pointerdown',e=>{drag={x:e.clientX,l:rail.scrollLeft};rail.setPointerCapture(e.pointerId)});
+rail.addEventListener('pointermove',e=>{if(drag)rail.scrollLeft=drag.l-(e.clientX-drag.x)});
+rail.addEventListener('pointerup',()=>drag=null);
+/* bubbles */
+const bub=document.getElementById('bubbles');
+for(let i=0;i<36;i++){
+  const b=document.createElement('div');b.className='bubble';
+  const s=4+Math.random()*16;
+  b.style.cssText=`left:${Math.random()*100}%;bottom:-40px;width:${s}px;height:${s}px;animation-duration:${7+Math.random()*9}s;animation-delay:${-Math.random()*12}s`;
+  bub.appendChild(b);
+}
+/* reveals first: content never depends on animation libraries */
+const revealIO=new IntersectionObserver(entries=>{
+  entries.forEach((en,i)=>{if(en.isIntersecting){en.target.style.transitionDelay=(Math.min(i,4)*70)+'ms';en.target.classList.add('in');revealIO.unobserve(en.target);}});
+},{threshold:.1,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>revealIO.observe(el));
+/* counters */
+const countIO=new IntersectionObserver(entries=>{
+  entries.forEach(en=>{
+    if(!en.isIntersecting)return;countIO.unobserve(en.target);
+    const el=en.target,target=parseInt(el.dataset.count,10),t0=performance.now();
+    (function tick(now){const p=Math.min(1,(now-t0)/1900),e=1-Math.pow(1-p,3);
+      el.textContent=Math.round(target*e);if(p<1)requestAnimationFrame(tick);})(t0);
+  });
+},{threshold:.35});
+document.querySelectorAll('[data-count]').forEach(el=>countIO.observe(el));
+window.addEventListener('load',()=>{if(window.ScrollTrigger)ScrollTrigger.refresh();});
+/* motion, guarded */
+const hasGsap=typeof gsap!=='undefined'&&typeof ScrollTrigger!=='undefined';
+const hasLenis=typeof Lenis!=='undefined';
+if(!hasGsap){document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));}
+if(hasGsap){
+gsap.registerPlugin(ScrollTrigger);
+const lenis=hasLenis?new Lenis({lerp:.09,smoothWheel:true}):null;
+if(lenis){
+lenis.on('scroll',ScrollTrigger.update);
+gsap.ticker.add(t=>lenis.raf(t*1000));
+}
+gsap.ticker.lagSmoothing(0);
+let lastY=0;const header=document.getElementById('header');
+const onScrollPos=(scroll,limit)=>{
+  document.getElementById('progress').style.width=(limit>0?scroll/limit*100:0)+'%';
+  if(scroll>lastY&&scroll>240)header.classList.add('hidden');else header.classList.remove('hidden');
+  lastY=scroll;
+};
+if(lenis)lenis.on('scroll',({scroll,limit})=>onScrollPos(scroll,limit));
+window.addEventListener('scroll',()=>onScrollPos(window.scrollY,document.documentElement.scrollHeight-innerHeight),{passive:true});
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+  const id=a.getAttribute('href');if(id.length>1&&document.querySelector(id)){e.preventDefault();(lenis?lenis.scrollTo(id,{offset:-70}):document.querySelector(id).scrollIntoView({behavior:'smooth'}));}
+}));
+document.getElementById('toTop').addEventListener('click',e=>{e.preventDefault();if(lenis)lenis.scrollTo(0);else window.scrollTo({top:0,behavior:'smooth'});});
+gsap.from('#heroContent .wrap',{y:44,opacity:0,duration:1.1,ease:'power3.out',delay:.1});
+const gaugeDot=document.getElementById('gaugeDot'),gaugeRead=document.getElementById('gaugeRead'),wave=document.getElementById('wave');
+const tl=gsap.timeline({scrollTrigger:{trigger:'.hero-pin',start:'top top',end:'+=260%',scrub:1,pin:true,anticipatePin:1,
+  onUpdate:self=>{
+    gaugeRead.textContent=(self.progress*8).toFixed(1)+' FT';
+    gaugeDot.style.top=(self.progress*100)+'%';
+    gaugeRead.style.top=(self.progress*100)+'%';
+  }}});
+tl.fromTo('#heroSurface img',{scale:1.12},{scale:1.32,ease:'none',duration:1},0)
+  .fromTo('.hero-anim',{y:0,opacity:1},{y:-70,opacity:0,stagger:.05,ease:'none',duration:.28},0)
+  .fromTo('#scrollCue',{opacity:1},{opacity:0,duration:.12},0)
+  .fromTo('#heroUnder',{clipPath:'inset(100% 0 0 0)'},{clipPath:'inset(0% 0 0 0)',ease:'none',duration:.55},.18)
+  .fromTo('#heroUnder img',{scale:1.15},{scale:1.02,ease:'none',duration:.8},.18)
+  .fromTo(wave,{bottom:'-72px'},{bottom:'100%',ease:'none',duration:.55},.18)
+  .fromTo('#diveContent',{opacity:0},{opacity:1,duration:.16},.66)
+  .fromTo('#diveContent h2',{y:70,scale:.94},{y:0,scale:1,duration:.2,ease:'none'},.66)
+  .fromTo('.dive-anim',{y:44,opacity:0},{y:0,opacity:1,stagger:.06,duration:.16},.72)
+  .to({},{duration:.14});
+document.querySelectorAll('[data-parallax]').forEach(el=>{
+  gsap.to(el,{y:parseFloat(el.dataset.parallax),ease:'none',scrollTrigger:{trigger:'.collage',start:'top bottom',end:'bottom top',scrub:1}});
+});
+const stepEls=document.querySelectorAll('.step'),nSteps=stepEls.length;
+ScrollTrigger.create({trigger:'#steps',start:'top 65%',end:'bottom 55%',scrub:1,
+  onUpdate:self=>{
+    const p=self.progress,idx=Math.min(nSteps-1,Math.floor(p*nSteps));
+    document.getElementById('tankWater').style.height=(p*100)+'%';
+    document.getElementById('stepFill').style.height=(p*100)+'%';
+    document.getElementById('tankNum').textContent=idx+1;
+    document.getElementById('tankLabel').textContent='Step '+(idx+1)+' of '+nSteps;
+    stepEls.forEach((el,j)=>el.classList.toggle('active',j===idx));
+  }});
+} /* end hasGsap */
+/* caustics ripples, independent of libraries */
+const cv=document.getElementById('ripples'),ctx=cv.getContext('2d');let ripples=[];
+function sizeCanvas(){cv.width=cv.offsetWidth;cv.height=cv.offsetHeight;}
+sizeCanvas();window.addEventListener('resize',sizeCanvas);
+cv.parentElement.addEventListener('pointermove',e=>{
+  const r=cv.getBoundingClientRect();
+  ripples.push({x:e.clientX-r.left,y:e.clientY-r.top,r:2,a:.55});
+  if(ripples.length>60)ripples.shift();
+});
+(function draw(t){
+  requestAnimationFrame(draw);
+  const w=cv.width,h=cv.height;if(!w)return;
+  ctx.clearRect(0,0,w,h);
+  const g=ctx.createLinearGradient(0,0,0,h);
+  g.addColorStop(0,'#0a3a56');g.addColorStop(1,'#051c2c');
+  ctx.fillStyle=g;ctx.fillRect(0,0,w,h);
+  ctx.globalCompositeOperation='lighter';
+  for(let i=0;i<26;i++){
+    const x=(Math.sin(t*.00021+i*1.7)*.5+.5)*w,y=(Math.cos(t*.00017+i*2.3)*.5+.5)*h;
+    const rg=ctx.createRadialGradient(x,y,0,x,y,150+60*Math.sin(t*.0004+i));
+    rg.addColorStop(0,'rgba(63,167,196,.15)');rg.addColorStop(1,'rgba(63,167,196,0)');
+    ctx.fillStyle=rg;ctx.beginPath();ctx.arc(x,y,220,0,7);ctx.fill();
+  }
+  ripples=ripples.filter(r=>r.a>.01);
+  ripples.forEach(r=>{
+    r.r+=2.4;r.a*=.965;
+    ctx.strokeStyle=`rgba(240,201,174,${r.a})`;ctx.lineWidth=1.6;
+    ctx.beginPath();ctx.ellipse(r.x,r.y,r.r*1.7,r.r,0,0,7);ctx.stroke();
+    ctx.strokeStyle=`rgba(255,255,255,${r.a*.6})`;
+    ctx.beginPath();ctx.ellipse(r.x,r.y,r.r*1.1,r.r*.62,0,0,7);ctx.stroke();
+  });
+  ctx.globalCompositeOperation='source-over';
+})(0);
+</script>
+</body>
+</html>

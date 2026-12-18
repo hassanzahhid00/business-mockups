@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resolution Pool Service | Crystal Clear Pools, Every Week</title>
+<meta name="description" content="Licensed, CPO-certified pool cleaning, repair, remodeling and a mobile pool store serving Broward County, Florida since 2021.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0a2340; --navy:#0d2f52; --aqua:#0ea5b7; --aqua-deep:#08798a; --coral:#ff6b4a;
+  --white:#ffffff; --mist:#eef7f8; --muted:#57707f; --line:rgba(10,35,64,.14); --line-light:rgba(255,255,255,.18);
+  --serif:'Instrument Serif',Georgia,serif; --sans:'Instrument Sans',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:var(--sans);background:var(--white);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+.wrap{width:min(1320px,92vw);margin:0 auto}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;display:flex;align-items:center;gap:12px;color:var(--aqua-deep)}
+.eyebrow::before{content:'';width:26px;height:2px;background:var(--coral);flex:none}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.02;letter-spacing:-.01em}
+h2{font-size:clamp(42px,5.2vw,74px)}
+h2 em,h1 em{font-style:italic;color:var(--coral);padding-right:.09em}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 30px;border-radius:999px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;transition:transform .35s cubic-bezier(.2,.8,.2,1),background .3s,color .3s;white-space:nowrap}
+.btn:hover{transform:translateY(-3px)}
+.btn-coral{background:var(--coral);color:#fff}
+.btn-coral:hover{background:#ff8266}
+.btn-navy{background:var(--ink);color:#fff}
+.btn-line{border:1px solid rgba(10,35,64,.35);color:var(--ink);background:transparent}
+.btn-glass{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.5);backdrop-filter:blur(8px)}
+.btn-white{background:#fff;color:var(--ink)}
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--coral);z-index:200}
+header{position:fixed;top:16px;left:50%;transform:translateX(-50%);width:min(1320px,94vw);z-index:150;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .4s}
+header.hidden{transform:translate(-50%,-140%);opacity:0}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:22px;padding:9px 10px 9px 16px;border-radius:999px;background:rgba(255,255,255,.82);border:1px solid rgba(10,35,64,.1);backdrop-filter:blur(14px);box-shadow:0 16px 44px rgba(10,35,64,.14)}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.brand b{font-family:var(--serif);font-size:23px;font-weight:400;line-height:1;display:block}
+.brand small{font-size:9.5px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--aqua-deep)}
+.nav nav{display:flex;gap:32px}
+.nav nav a{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+.nav nav a:hover{color:var(--coral)}
+.nav .btn{padding:13px 24px}
+@media(max-width:980px){.nav nav{display:none}}
+/* editorial split hero */
+.hero-pin{position:relative;height:100vh;min-height:640px;overflow:hidden;background:var(--white)}
+.hero-photo{position:absolute;top:0;right:0;width:56%;height:100%;overflow:hidden}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+#heroSurface img{transform:scale(1.1)}
+.hero-under{position:absolute;top:0;right:0;width:56%;height:100%;overflow:hidden;clip-path:inset(100% 0 0 0);will-change:clip-path;z-index:3}
+.hero-under img{width:100%;height:100%;object-fit:cover;transform:scale(1.14)}
+.under-scrim{position:absolute;inset:0;background:linear-gradient(to top,rgba(6,42,66,.66),rgba(6,42,66,.1) 55%,rgba(6,42,66,.25))}
+.bubble{position:absolute;border:1.5px solid rgba(255,255,255,.6);border-radius:50%;background:rgba(255,255,255,.07);animation:rise linear infinite;pointer-events:none}
+@keyframes rise{0%{transform:translateY(0) translateX(0);opacity:0}12%{opacity:.9}88%{opacity:.7}100%{transform:translateY(-105vh) translateX(24px);opacity:0}}
+.hero-panel{position:absolute;z-index:6;left:4vw;top:50%;transform:translateY(-50%);width:min(640px,52vw);background:var(--white);padding:clamp(34px,4vw,58px);box-shadow:0 34px 90px rgba(10,35,64,.16)}
+.hero-panel h1{font-size:clamp(48px,5.6vw,86px);margin:20px 0 18px}
+.hero-sub{font-size:17px;line-height:1.7;color:#38566b;max-width:48ch}
+.hero-ctas{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap}
+.trust-line{margin-top:26px;padding-top:20px;border-top:1px solid var(--line);display:flex;gap:22px;flex-wrap:wrap;font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.trust-line b{color:var(--aqua-deep)}
+.hero-index{position:absolute;z-index:6;left:4vw;bottom:30px;font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+.dive-content{position:absolute;z-index:7;top:0;right:0;width:56%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;opacity:0;padding:0 5vw}
+.dive-content h2{font-size:clamp(76px,10vw,160px);color:#fff}
+.dive-content h2 em{color:var(--coral)}
+.dive-content p{font-size:17px;line-height:1.65;max-width:44ch;color:rgba(255,255,255,.94);margin:14px 0 30px}
+.scroll-cue{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:8;color:var(--ink);text-align:center;font-size:10.5px;font-weight:700;letter-spacing:.32em;text-transform:uppercase}
+.mouse{width:24px;height:40px;border:2px solid rgba(10,35,64,.55);border-radius:13px;margin:0 auto 10px;position:relative;background:rgba(255,255,255,.5)}
+.mouse::after{content:'';position:absolute;left:50%;top:7px;width:4px;height:9px;margin-left:-2px;border-radius:3px;background:var(--coral);animation:cue 1.9s ease-in-out infinite}
+@keyframes cue{0%,100%{transform:translateY(0);opacity:1}55%{transform:translateY(12px);opacity:.15}}
+.gauge{position:absolute;right:30px;top:50%;transform:translateY(-50%);height:54vh;z-index:9;display:flex;flex-direction:column;align-items:center;color:#fff;text-shadow:0 1px 10px rgba(6,42,66,.6)}
+.gauge .g-label{writing-mode:vertical-rl;font-size:10px;font-weight:700;letter-spacing:.4em;text-transform:uppercase}
+.gauge .g-track{position:relative;flex:1;width:1px;background:rgba(255,255,255,.55);margin:14px 0}
+.gauge .g-dot{position:absolute;left:50%;top:0;width:11px;height:11px;border-radius:50%;background:var(--coral);transform:translate(-50%,-50%);box-shadow:0 0 16px 4px rgba(255,107,74,.7)}
+.gauge .g-read{position:absolute;right:18px;top:0;transform:translateY(-50%);background:rgba(10,35,64,.78);padding:5px 11px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.12em;white-space:nowrap}
+@media(max-width:760px){.gauge{display:none}}
+@media(max-height:820px) and (min-width:761px){
+  .hero-panel{padding:32px 40px}
+  .hero-panel h1{font-size:clamp(40px,4.6vw,64px);margin:14px 0 12px}
+  .hero-sub{font-size:15.5px;line-height:1.6}
+  .hero-ctas{margin-top:20px}.trust-line{margin-top:18px;padding-top:14px}
+  .btn{padding:14px 24px}
+}
+/* marquee */
+.marquee{background:var(--ink);overflow:hidden;padding:24px 0}
+.marquee-track{display:flex;width:max-content;animation:scrollx 30s linear infinite}
+.marquee span{font-family:var(--serif);font-style:italic;font-size:clamp(24px,2.6vw,36px);color:#fff;padding:0 26px;white-space:nowrap;display:flex;align-items:center;gap:52px}
+.marquee i{width:9px;height:9px;border:2px solid var(--coral);border-radius:50%;flex:none}
+@keyframes scrollx{to{transform:translateX(-50%)}}
+section{padding:clamp(88px,10vw,136px) 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:60px;flex-wrap:wrap}
+.sec-head h2{margin-top:20px}
+.sec-head p{max-width:44ch;line-height:1.7;font-size:16.5px;color:#38566b}
+/* editorial index services */
+.svc-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:64px;align-items:start}
+.acc-item{border-top:1px solid var(--line)}
+.acc-item:last-child{border-bottom:1px solid var(--line)}
+.acc-head{width:100%;background:none;border:0;cursor:pointer;display:flex;align-items:baseline;gap:28px;padding:30px 2px;text-align:left;color:rgba(10,35,64,.38);transition:color .35s}
+.acc-num{font-family:var(--serif);font-style:italic;font-size:clamp(34px,3.6vw,54px);color:var(--aqua);line-height:1;min-width:74px}
+.acc-item.open .acc-num{color:var(--coral)}
+.acc-title{font-family:var(--serif);font-size:clamp(30px,3.4vw,48px);flex:1;line-height:1.05}
+.acc-toggle{width:44px;height:44px;flex:none;align-self:center;border-radius:50%;border:1px solid rgba(10,35,64,.3);display:grid;place-items:center;font-size:21px;font-weight:300;transition:background .35s,color .35s,transform .45s}
+.acc-item.open .acc-head{color:var(--ink)}
+.acc-item.open .acc-toggle{background:var(--coral);color:#fff;transform:rotate(45deg);border-color:var(--coral)}
+.acc-body{max-height:0;overflow:hidden;transition:max-height .65s cubic-bezier(.2,.8,.2,1)}
+.acc-body p{padding:0 2px 34px 102px;line-height:1.75;color:#38566b;font-size:16.5px;max-width:58ch}
+.svc-media{position:relative;border-radius:6px;overflow:hidden;aspect-ratio:4/4.6;position:sticky;top:110px;box-shadow:0 30px 70px rgba(10,35,64,.18)}
+.svc-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .8s ease,transform 1.4s ease}
+.svc-media img.active{opacity:1;transform:scale(1)}
+.svc-count{position:absolute;right:18px;bottom:18px;z-index:3;background:rgba(10,35,64,.72);color:#fff;padding:8px 16px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.2em}
+@media(max-width:960px){.svc-grid{grid-template-columns:1fr}.svc-media{position:relative;top:0;aspect-ratio:4/3}}
+/* about */
+.about{background:var(--mist)}
+.about-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:70px;align-items:center}
+.about h2{margin:20px 0 24px}
+.about p{line-height:1.8;color:#38566b;font-size:17px;margin-bottom:18px}
+.checks{list-style:none;margin:26px 0 36px;display:grid;grid-template-columns:1fr 1fr;gap:14px 26px}
+.checks li{display:flex;gap:12px;align-items:center;font-weight:600;font-size:15.5px}
+.checks li::before{content:'✓';width:26px;height:26px;flex:none;border-radius:50%;background:var(--aqua);color:#fff;display:grid;place-items:center;font-size:13px}
+.collage{position:relative;min-height:620px}
+.collage img{position:absolute;border-radius:6px;object-fit:cover;box-shadow:0 28px 64px rgba(10,35,64,.22)}
+.collage .c1{width:70%;height:74%;left:0;top:0}
+.collage .c2{width:50%;height:54%;right:0;top:18%}
+.collage .c3{width:44%;height:40%;left:16%;bottom:0}
+.badge{position:absolute;right:4%;bottom:2%;width:170px;height:170px;z-index:4}
+.badge .disc{position:absolute;inset:0;border-radius:50%;background:var(--coral);box-shadow:0 22px 46px rgba(255,107,74,.42)}
+.badge svg{position:absolute;inset:0;animation:spin 18s linear infinite}
+.badge svg text{font-size:12px;font-weight:700;letter-spacing:.22em;fill:#fff;text-transform:uppercase;font-family:var(--sans)}
+.badge .core{position:absolute;inset:34px;border-radius:50%;overflow:hidden;border:3px solid #fff}
+.badge .core img{width:100%;height:100%;object-fit:cover}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:960px){.about-grid{grid-template-columns:1fr}.collage{min-height:460px}}
+/* stats */
+.stats{background:var(--mist);padding-top:0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.stat{padding:48px 28px 8px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat b{font-family:var(--serif);font-size:clamp(46px,5vw,72px);font-weight:400;color:var(--ink);display:block;line-height:1}
+.stat b em{font-style:italic;color:var(--coral)}
+.stat>span{display:block;margin-top:13px;font-size:11.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);line-height:1.7}
+@media(max-width:860px){.stats-grid{grid-template-columns:1fr 1fr}.stat{border-left:0;padding-left:0}}
+/* service areas */
+.areas{background:var(--ink);color:#fff}
+.areas .eyebrow{color:#8fd8e2}
+.areas .sec-head p{color:rgba(255,255,255,.72)}
+.area-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line-light)}
+.area{display:flex;align-items:baseline;gap:18px;padding:24px 10px;border-bottom:1px solid var(--line-light);transition:background .3s,padding-left .3s}
+.area:hover{background:rgba(255,255,255,.05);padding-left:20px}
+.area small{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--coral)}
+.area b{font-family:var(--serif);font-weight:400;font-size:clamp(23px,2.4vw,33px)}
+@media(max-width:960px){.area-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.area-grid{grid-template-columns:1fr}}
+/* reviews editorial */
+.reviews{background:var(--white)}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line)}
+.review{padding:44px 36px 10px;border-left:1px solid var(--line)}
+.review:first-child{border-left:0;padding-left:0}
+.review .mark{font-family:var(--serif);font-size:76px;line-height:.6;color:var(--aqua);display:block;margin-bottom:26px}
+.review p{font-family:var(--serif);font-size:clamp(21px,2vw,26px);line-height:1.45}
+.review footer{margin-top:28px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.review footer b{color:var(--ink);display:block;margin-bottom:5px}
+@media(max-width:960px){.review-grid{grid-template-columns:1fr}.review{border-left:0;padding-left:0}}
+/* process */
+.process{background:var(--navy);color:#fff}
+.process .eyebrow{color:#8fd8e2}
+.process-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:start}
+.tank-wrap{position:sticky;top:120px}
+.tank{margin-top:42px;width:min(330px,82%);height:370px;border:2px solid rgba(255,255,255,.35);border-top:0;border-radius:0 0 34px 34px;position:relative;overflow:hidden;background:rgba(255,255,255,.03)}
+.tank-water{position:absolute;left:0;right:0;bottom:0;height:0%;background:linear-gradient(to top,#08798a,#17b8cb)}
+.tank-water::before{content:'';position:absolute;top:-14px;left:-10%;width:120%;height:22px;background:radial-gradient(ellipse 60px 14px at 30px 12px,#17b8cb 60%,transparent 61%),radial-gradient(ellipse 60px 14px at 110px 12px,#17b8cb 60%,transparent 61%);background-size:140px 22px;animation:slosh 3.2s ease-in-out infinite alternate}
+@keyframes slosh{from{transform:translateX(-16px)}to{transform:translateX(16px)}}
+.tank-num{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2;color:#fff}
+.tank-num b{font-family:var(--serif);font-style:italic;font-size:106px;font-weight:400;line-height:1;text-shadow:0 6px 28px rgba(0,0,0,.35)}
+.tank-num span{font-size:11px;font-weight:700;letter-spacing:.32em;text-transform:uppercase;margin-top:10px}
+.steps{position:relative;padding-left:54px}
+.steps::before{content:'';position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:rgba(255,255,255,.16)}
+#stepFill{position:absolute;left:9px;top:8px;width:2px;height:0;background:var(--coral)}
+.step{position:relative;padding:32px 0;opacity:.35;transition:opacity .5s}
+.step::before{content:'';position:absolute;left:-54px;top:50px;width:20px;height:20px;border-radius:50%;border:2px solid rgba(255,255,255,.45);background:var(--navy);transition:background .4s,border-color .4s}
+.step.active{opacity:1}
+.step.active::before{background:var(--coral);border-color:var(--coral)}
+.step h3{font-size:clamp(30px,3.2vw,44px);margin-bottom:11px}
+.step h3 em{font-style:italic;color:var(--coral)}
+.step p{line-height:1.75;color:rgba(255,255,255,.76);max-width:54ch;font-size:16.5px}
+@media(max-width:960px){.process-grid{grid-template-columns:1fr}.tank-wrap{position:relative;top:0}}
+/* gallery */
+.gallery{background:var(--mist);overflow:hidden}
+.rail{display:flex;gap:26px;overflow-x:auto;padding:10px 4vw 80px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.rail figure{flex:none;width:min(540px,82vw);border-radius:6px;overflow:hidden;position:relative;aspect-ratio:4/3}
+.rail figure:nth-child(even){transform:translateY(42px)}
+.rail img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.rail figure:hover img{transform:scale(1.07)}
+.rail figcaption{position:absolute;left:0;right:0;bottom:0;padding:66px 28px 24px;background:linear-gradient(to top,rgba(10,35,64,.86),transparent);color:#fff}
+.rail figcaption small{font-size:11px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:#9fe3ec}
+.rail figcaption b{display:block;font-family:var(--serif);font-weight:400;font-size:29px;margin-top:6px}
+.arrows{display:flex;gap:12px}
+.arrows button{width:56px;height:56px;border-radius:50%;border:1px solid rgba(10,35,64,.35);background:transparent;font-size:19px;cursor:pointer;transition:background .3s,color .3s}
+.arrows button:hover{background:var(--ink);color:#fff}
+/* cta */
+.cta{position:relative;background:#072a47;color:#fff;text-align:center;overflow:hidden}
+#ripples{position:absolute;inset:0;width:100%;height:100%}
+.cta .wrap{position:relative;z-index:2}
+.cta .eyebrow{justify-content:center;color:#8fd8e2}
+.cta .eyebrow::after{content:'';width:26px;height:2px;background:var(--coral)}
+.cta h2{font-size:clamp(54px,8vw,114px);margin:24px 0 20px}
+.cta p{max-width:58ch;margin:0 auto;line-height:1.75;color:rgba(255,255,255,.86);font-size:17px}
+.cta .hero-ctas{justify-content:center}
+.ripple-note{margin-top:32px;font-size:11px;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.contact-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:76px;text-align:left}
+.card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:27px;backdrop-filter:blur(6px)}
+.card small{font-size:11px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:#8fd8e2}
+.card b{display:block;font-family:var(--serif);font-weight:400;font-size:23px;margin-top:11px;line-height:1.35}
+.card span{display:block;margin-top:8px;color:rgba(255,255,255,.76);line-height:1.6;font-size:14.5px}
+@media(max-width:960px){.contact-cards{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.contact-cards{grid-template-columns:1fr}}
+footer.site{background:#051a30;color:#fff;padding:86px 0 38px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:48px}
+footer.site p{color:rgba(255,255,255,.64);line-height:1.75;margin-top:20px;max-width:38ch;font-size:15px}
+footer.site h4{font-size:11px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:#8fd8e2;margin-bottom:20px}
+footer.site ul{list-style:none}
+footer.site li{margin-bottom:12px;color:rgba(255,255,255,.8);font-size:15px}
+footer.site li a:hover{color:var(--coral)}
+.foot-brand{display:flex;align-items:center;gap:13px}
+.foot-brand img{width:52px;height:52px;border-radius:50%;object-fit:cover}
+.foot-brand b{font-family:var(--serif);font-weight:400;font-size:27px}
+.foot-base{margin-top:66px;padding-top:26px;border-top:1px solid var(--line-light);display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:13px;color:rgba(255,255,255,.55)}
+.foot-base a{font-weight:700;letter-spacing:.22em;text-transform:uppercase;font-size:11px;color:#fff}
+.concept{margin-top:15px;font-size:12px;color:rgba(255,255,255,.42)}
+@media(max-width:960px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){
+  section{padding:70px 0}
+  header{top:10px;width:94vw}
+  .nav{padding:7px 7px 7px 12px;gap:10px}
+  .brand img{width:36px;height:36px}
+  .brand b{font-size:18px}.brand small{display:none}
+  .nav .btn{padding:11px 15px;font-size:11px;letter-spacing:.08em}
+  .hero-photo,.hero-under,.dive-content{width:100%}
+  .hero-panel{left:4vw;right:4vw;width:auto;top:auto;bottom:76px;transform:none;padding:28px 24px}
+  .hero-panel h1{font-size:clamp(40px,11vw,54px)}
+  .hero-sub{font-size:15px;line-height:1.6}
+  .hero-ctas{gap:10px}.hero-ctas .btn{padding:14px 20px;font-size:12px}
+  .trust-line{gap:14px;font-size:10.5px}
+  .hero-index{display:none}
+  .dive-content{padding:0 7vw}
+  .dive-content h2{font-size:clamp(64px,19vw,104px)}
+  .dive-content p{font-size:15.5px}
+  .scroll-cue{bottom:14px;font-size:10px;color:#fff;text-shadow:0 1px 8px rgba(6,42,66,.7)}
+  .mouse{width:21px;height:34px}
+  h2{font-size:clamp(34px,9.5vw,48px)}
+  .sec-head{margin-bottom:38px;gap:16px}
+  .acc-head{gap:16px;padding:22px 2px}
+  .acc-num{font-size:32px;min-width:48px}
+  .acc-title{font-size:27px}
+  .acc-toggle{width:36px;height:36px}
+  .acc-body p{padding:0 2px 24px 0;font-size:15.5px}
+  .checks{grid-template-columns:1fr}
+  .collage{min-height:410px}
+  .badge{width:130px;height:130px}
+  .badge .core{inset:26px}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .stat{padding:32px 14px 6px}
+  .review{padding:34px 0 4px}
+  .tank{height:290px;width:min(290px,86%)}
+  .tank-num b{font-size:78px}
+  .steps{padding-left:40px}
+  .step::before{left:-40px}
+  .rail figure{width:84vw}
+  .rail figcaption b{font-size:23px}
+  .cta h2{font-size:clamp(46px,13vw,70px)}
+  .contact-cards{margin-top:50px}
+  .foot-grid{grid-template-columns:1fr;gap:34px}
+  .marquee span{font-size:22px;padding:0 18px;gap:36px}
+}
+.pdf-hero{display:none}
+@media print{
+  header,#progress,.gauge,.scroll-cue,.marquee,.arrows,#ripples{display:none!important}
+  .hero-pin{display:none!important}
+  .pdf-hero{display:block;position:relative;height:92vh;overflow:hidden}
+  .pdf-hero img{width:100%;height:100%;object-fit:cover}
+  .reveal{opacity:1!important;transform:none!important}
+  .acc-body{max-height:none!important}
+  .rail{flex-wrap:wrap;overflow:visible}
+  .rail figure{transform:none!important}
+  section{padding:48px 0}
+  *{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<header id="header">
+  <div class="nav">
+    <a class="brand" href="#top">
+      <img src="https://www.resolutionpoolservice.com/airo-assets/images/pages/home/hero-turtle-badge" alt="Resolution Pool Service turtle logo">
+      <span><b>Resolution</b><small>Pool Service · Broward County</small></span>
+    </a>
+    <nav>
+      <a href="#services">Services</a><a href="#about">About</a><a href="#areas">Areas</a><a href="#process">Process</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-coral" href="tel:+19548227574">(954) 822-7574</a>
+  </div>
+</header>
+
+<div class="hero-pin" id="top">
+  <div class="hero-photo" id="heroSurface">
+    <img src="https://www.resolutionpoolservice.com/airo-assets/images/pages/about/team-group" alt="Pool glowing blue in the evening in Broward County">
+  </div>
+  <div class="hero-under" id="heroUnder">
+    <img src="https://www.resolutionpoolservice.com/airo-assets/images/pages/home/cta-background" alt="Sunlight rippling across pool water">
+    <div class="under-scrim"></div>
+    <div id="bubbles"></div>
+  </div>
+  <div class="hero-panel" id="heroPanel">
+    <div class="eyebrow hero-anim">Pool Cleaning · Repair · Mobile Pool Store</div>
+    <h1 class="hero-anim">Crystal clear pools, <em>every week.</em></h1>
+    <p class="hero-sub hero-anim">Licensed, CPO-certified pool cleaning and maintenance serving Broward County homeowners since 2021. Reliable scheduling, transparent pricing, and a team that shows up.</p>
+    <div class="hero-ctas hero-anim">
+      <a class="btn btn-coral" href="#contact">Get a Free Quote →</a>
+      <a class="btn btn-line" href="#services">View Services</a>
+    </div>
+    <div class="trust-line hero-anim">
+      <span><b>CPO</b> Certified</span><span><b>Licensed</b> &amp; Insured</span><span>Since <b>2021</b></span>
+    </div>
+  </div>
+  <div class="hero-index">Coral Springs, Florida · Est. 2021</div>
+  <div class="dive-content" id="diveContent">
+    <h2>Resolved<em>.</em></h2>
+    <p class="dive-anim">Cleaning, repairs, remodeling and supplies delivered to your door. One call, and your pool problem is handled.</p>
+    <div class="hero-ctas dive-anim" style="justify-content:center;margin-top:0">
+      <a class="btn btn-white" href="#services">Explore Services →</a>
+      <a class="btn btn-glass" href="tel:+19548227574">Call or Text</a>
+    </div>
+  </div>
+  <div class="scroll-cue" id="scrollCue"><div class="mouse"></div>Scroll to dive in</div>
+  <div class="gauge" id="gauge">
+    <span class="g-label">Surface</span>
+    <div class="g-track"><div class="g-dot" id="gaugeDot"></div><div class="g-read" id="gaugeRead">0.0 FT</div></div>
+    <span class="g-label">8 FT</span>
+  </div>
+</div>
+<div class="pdf-hero"><img src="https://www.resolutionpoolservice.com/airo-assets/images/pages/about/team-group" alt=""></div>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack"></div></div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal">What We Offer</div>
+        <h2 class="reveal">Pool care, <em>made simple.</em></h2>
+      </div>
+      <p class="reveal">From weekly cleaning to supplies delivered to your door, we handle everything so you can enjoy your pool. Residential and commercial, including HOAs, hotels and apartment complexes.</p>
+    </div>
+    <div class="svc-grid">
+      <div id="accordion"></div>
+      <div class="svc-media" id="svcMedia"><div class="svc-count" id="svcCount">01 / 04</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="eyebrow reveal">Our Story</div>
+      <h2 class="reveal">Built on a <em>simple promise.</em></h2>
+      <p class="reveal">Resolution Pool Service was founded in 2021 by Dominic, a Broward County native and certified pool technician who saw a gap in the local market: homeowners deserved a pool company that showed up on time, communicated clearly, and stood behind its work.</p>
+      <p class="reveal">What started as a one-truck operation out of Coral Springs has grown into a team of four licensed professionals covering every corner of Broward County. We know these neighborhoods, we know these pools.</p>
+      <ul class="checks reveal">
+        <li>CPO-certified technicians on every visit</li>
+        <li>Flat-rate transparent pricing</li>
+        <li>Reliable weekly scheduling</li>
+        <li>Fully licensed and insured in Florida</li>
+        <li>Same-day response for urgent issues</li>
+        <li>Free estimates, no surprises</li>
+      </ul>
+      <div class="hero-ctas reveal" style="margin-top:0">
+        <a class="btn btn-navy" href="#contact">Request a Free Quote →</a>
+        <a class="btn btn-line" href="#areas">Where We Work</a>
+      </div>
+    </div>
+    <div class="collage reveal">
+      <img class="c1" data-parallax="-28" src="https://www.resolutionpoolservice.com/airo-assets/images/pages/home/service-cleaning" alt="Resolution technician skimming a pool">
+      <img class="c2" data-parallax="38" src="https://www.resolutionpoolservice.com/airo-assets/images/pages/pool-store/hero" alt="Resolution mobile pool store truck">
+      <img class="c3" data-parallax="-16" src="https://www.resolutionpoolservice.com/airo-assets/images/pages/home/why-choose-us" alt="Pool and spa under palm trees in Florida">
+      <div class="badge" aria-hidden="true">
+        <div class="disc"></div>
+        <svg viewBox="0 0 170 170"><defs><path id="ring" d="M85,85 m-66,0 a66,66 0 1,1 132,0 a66,66 0 1,1 -132,0"/></defs><text><textPath href="#ring">Inspect · Maintain · Mobile Pool Store · </textPath></text></svg>
+        <div class="core"><img src="https://www.resolutionpoolservice.com/airo-assets/images/pages/home/hero-turtle-badge" alt=""></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="wrap stats-grid">
+    <div class="stat reveal"><b><span data-count="200">0</span><em>+</em></b><span>Pools serviced across Broward County</span></div>
+    <div class="stat reveal"><b><span data-count="2021">0</span></b><span>Founded in Coral Springs by Dominic</span></div>
+    <div class="stat reveal"><b><span data-count="4">0</span></b><span>Licensed professionals on the team</span></div>
+    <div class="stat reveal"><b><span data-count="100">0</span><em>%</em></b><span>Licensed and insured in Florida</span></div>
+  </div>
+</section>
+
+<section class="areas" id="areas">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal">Where We Work</div>
+        <h2 class="reveal">Serving all of <em>Broward County.</em></h2>
+      </div>
+      <p class="reveal">Our crews are on the road every day keeping Broward County pools clean, safe and beautiful, from Coral Springs to Hollywood.</p>
+    </div>
+    <div class="area-grid reveal" id="areaGrid"></div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal">Customer Reviews</div>
+        <h2 class="reveal">What our <em>clients say.</em></h2>
+      </div>
+      <p class="reveal">Homeowners across Broward County trust Resolution week after week. Here is why, in their words.</p>
+    </div>
+    <div class="review-grid">
+      <article class="review reveal"><span class="mark">&ldquo;</span><p>Resolution Pool Service has been maintaining our pool for three years. Always on time, always thorough. Our pool has never looked better.</p><footer><b>Maria G.</b>Coral Springs, FL</footer></article>
+      <article class="review reveal"><span class="mark">&ldquo;</span><p>Dominic and his team are the best. Professional, knowledgeable, and they actually care about the quality of their work. Highly recommend.</p><footer><b>James R.</b>Parkland, FL</footer></article>
+      <article class="review reveal"><span class="mark">&ldquo;</span><p>Finally found a pool service company I can trust. They show up every week without fail and my pool is always crystal clear. Worth every penny.</p><footer><b>Lisa T.</b>Weston, FL</footer></article>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="wrap process-grid">
+    <div class="tank-wrap">
+      <div class="eyebrow reveal">How It Works</div>
+      <h2 class="reveal" style="margin-top:20px">From first call to <em>crystal clear.</em></h2>
+      <div class="tank" aria-hidden="true">
+        <div class="tank-water" id="tankWater"></div>
+        <div class="tank-num"><b id="tankNum">1</b><span id="tankLabel">Step 1 of 5</span></div>
+      </div>
+    </div>
+    <div class="steps" id="steps"><div id="stepFill"></div></div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap sec-head" style="margin-bottom:42px">
+    <div>
+      <div class="eyebrow reveal">On the Route</div>
+      <h2 class="reveal">Broward pools, <em>kept clear.</em></h2>
+    </div>
+    <div class="arrows reveal">
+      <button id="railPrev" aria-label="Previous">←</button>
+      <button id="railNext" aria-label="Next">→</button>
+    </div>
+  </div>
+  <div class="rail" id="rail"></div>
+</section>
+
+<section class="cta" id="contact">
+  <canvas id="ripples"></canvas>
+  <div class="wrap">
+    <div class="eyebrow reveal">Free Estimates</div>
+    <h2 class="reveal">Let's talk about <em>your pool.</em></h2>
+    <p class="reveal">Request a free estimate, ask about a repair, or get answers to any pool question. We respond within one business day, and urgent issues get a same-day response.</p>
+    <div class="hero-ctas reveal">
+      <a class="btn btn-coral" href="tel:+19548227574">Call or Text (954) 822-7574 →</a>
+      <a class="btn btn-glass" href="mailto:resolutionpoolservice@gmail.com">resolutionpoolservice@gmail.com</a>
+    </div>
+    <div class="ripple-note reveal">Touch the water, it ripples</div>
+    <div class="contact-cards">
+      <div class="card reveal"><small>Call or Text</small><b>(954) 822-7574</b><span>Call or text anytime for a free quote.</span></div>
+      <div class="card reveal"><small>Email</small><b>resolutionpoolservice@gmail.com</b><span>We reply within one business day.</span></div>
+      <div class="card reveal"><small>Hours</small><b>Mon to Sat, 8 AM to 6:30 PM</b><span>Sunday closed.</span></div>
+      <div class="card reveal"><small>Service Area</small><b>All of Broward County</b><span>Headquartered in Coral Springs, Florida.</span></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><img src="https://www.resolutionpoolservice.com/airo-assets/images/pages/home/hero-turtle-badge" alt="Resolution Pool Service turtle logo"><b>Resolution Pool Service</b></div>
+        <p>Broward County's trusted pool professionals, delivering expert cleaning, repair and remodeling since 2021. Inspect, maintain, mobile pool store.</p>
+      </div>
+      <div><h4>Services</h4><ul><li><a href="#services">Pool Cleaning</a></li><li><a href="#services">Pool Repairs</a></li><li><a href="#services">Pool Remodeling</a></li><li><a href="#services">Mobile Pool Store</a></li></ul></div>
+      <div><h4>Explore</h4><ul><li><a href="#about">About Us</a></li><li><a href="#areas">Service Areas</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#contact">Free Estimates</a></li></ul></div>
+      <div><h4>Get in Touch</h4><ul><li><a href="tel:+19548227574">(954) 822-7574</a></li><li><a href="mailto:resolutionpoolservice@gmail.com">resolutionpoolservice@gmail.com</a></li><li>Coral Springs, FL</li><li>Mon to Sat, 8 AM to 6:30 PM</li></ul></div>
+    </div>
+    <div class="foot-base">
+      <span>© Resolution Pool Service. All rights reserved. Licensed &amp; Insured, Florida.</span>
+      <a href="#top" id="toTop">Back to surface ↑</a>
+    </div>
+    <div class="concept">Concept homepage design prepared for Resolution Pool Service</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script>
+const IMG='https://www.resolutionpoolservice.com/airo-assets/images/';
+const services=[
+ {t:'Weekly Pool Cleaning',img:IMG+'pages/home/service-cleaning',alt:'Technician skimming a Broward County pool',p:'Florida\u2019s climate demands consistent pool maintenance. Our certified technicians handle chemical balancing and water testing, skimming, brushing and vacuuming, filter cleaning and backwashing, equipment inspection and reporting, and algae prevention and treatment, on a schedule that fits your lifestyle.'},
+ {t:'Repairs & Equipment',img:IMG+'pages/home/cta-background',alt:'Clear blue pool water',p:'Pumps, filters, heaters and replacement parts from top brands, installed by our certified technicians. Variable-speed pumps, cartridge and DE filters, heat pumps, automation systems and LED lighting, with same-day response for urgent issues.'},
+ {t:'Remodeling & Resurfacing',img:IMG+'pages/home/why-choose-us',alt:'Pool and spa with palm trees',p:'From routine maintenance to complete transformations, Resolution delivers professional results for residential and commercial pools across Broward County. Ask us about remodeling and resurfacing during your free estimate.'},
+ {t:'The Mobile Pool Store',img:IMG+'pages/pool-store/hero',alt:'Resolution mobile pool store truck',p:'Get the chemicals, equipment and supplies you need delivered right to your door. Call or text, we confirm availability and pricing on the spot, then leave supplies poolside, in your equipment area, or at the door. No trips to the store required.'}
+];
+const areas=['Coral Springs','Parkland','Coconut Creek','Margate','Tamarac','Sunrise','Deerfield Beach','Lighthouse Point','Boca Raton','Pompano Beach','Fort Lauderdale','Hollywood','Pembroke Pines','Weston','Plantation','North Lauderdale','Oakland Park','Wilton Manors'];
+const stepsData=[
+ {t:'Call or text',p:'Tell us about your pool and what you need. Free estimates, and we respond within one business day.'},
+ {t:'Inspect & test',p:'A CPO-certified technician checks your water chemistry and equipment, and reports what they find clearly.'},
+ {t:'Clean & balance',p:'Skimming, brushing, vacuuming, filter care and chemical balancing, done on a reliable weekly schedule.'},
+ {t:'Report & restock',p:'Equipment inspection reporting on every visit, and supplies delivered poolside by our mobile pool store.'},
+ {t:'Swim',p:'Crystal clear, every week. You enjoy the pool, we handle everything behind it.'}
+];
+const gallery=[
+ {img:IMG+'pages/about/team-group',tag:'Evening Swim',t:'Blue hour, Broward style'},
+ {img:IMG+'pages/home/service-cleaning',tag:'Weekly Service',t:'On the route, every week'},
+ {img:IMG+'pages/home/why-choose-us',tag:'Pool & Spa',t:'Palms overhead, water clear'},
+ {img:IMG+'pages/pool-store/hero',tag:'Mobile Store',t:'The store that comes to you'},
+ {img:IMG+'pages/home/cta-background',tag:'Water Chemistry',t:'Balanced, tested, sparkling'}
+];
+const words=['Weekly Cleaning','Chemical Balancing','Pool Repairs','Remodeling','Resurfacing','Mobile Pool Store','Free Estimates','Broward County'];
+const seq=words.map(w=>`<span>${w}<i></i></span>`).join('');
+document.getElementById('marqueeTrack').innerHTML=seq+seq;
+const acc=document.getElementById('accordion'),media=document.getElementById('svcMedia'),count=document.getElementById('svcCount');
+services.forEach((s,i)=>{
+  const d=document.createElement('div');d.className='acc-item'+(i===0?' open':'');
+  d.innerHTML=`<button class="acc-head"><span class="acc-num">0${i+1}</span><span class="acc-title">${s.t}</span><span class="acc-toggle">+</span></button><div class="acc-body"><p>${s.p}</p></div>`;
+  acc.appendChild(d);
+  const im=document.createElement('img');im.src=s.img;im.alt=s.alt;if(i===0)im.className='active';media.appendChild(im);
+});
+function setAcc(i){
+  document.querySelectorAll('.acc-item').forEach((el,j)=>{
+    const body=el.querySelector('.acc-body');
+    if(j===i){el.classList.add('open');body.style.maxHeight=body.scrollHeight+'px';}
+    else{el.classList.remove('open');body.style.maxHeight='0px';}
+  });
+  media.querySelectorAll('img').forEach((im,j)=>im.classList.toggle('active',j===i));
+  count.textContent='0'+(i+1)+' / 04';
+}
+document.querySelectorAll('.acc-head').forEach((h,i)=>h.addEventListener('click',()=>setAcc(i)));
+window.addEventListener('load',()=>setAcc(0));
+const areaGrid=document.getElementById('areaGrid');
+areas.forEach((a,i)=>{
+  const d=document.createElement('div');d.className='area';
+  d.innerHTML=`<small>${String(i+1).padStart(2,'0')}</small><b>${a}</b>`;
+  areaGrid.appendChild(d);
+});
+const stepsEl=document.getElementById('steps');
+stepsData.forEach((s,i)=>{
+  const d=document.createElement('div');d.className='step';
+  d.innerHTML=`<h3><em>0${i+1}.</em> ${s.t}</h3><p>${s.p}</p>`;stepsEl.appendChild(d);
+});
+const rail=document.getElementById('rail');
+gallery.forEach(g=>{
+  const f=document.createElement('figure');
+  f.innerHTML=`<img src="${g.img}" alt="${g.t}" loading="lazy"><figcaption><small>${g.tag}</small><b>${g.t}</b></figcaption>`;
+  rail.appendChild(f);
+});
+document.getElementById('railNext').onclick=()=>rail.scrollBy({left:580,behavior:'smooth'});
+document.getElementById('railPrev').onclick=()=>rail.scrollBy({left:-580,behavior:'smooth'});
+let drag=null;
+rail.addEventListener('pointerdown',e=>{drag={x:e.clientX,l:rail.scrollLeft};rail.setPointerCapture(e.pointerId)});
+rail.addEventListener('pointermove',e=>{if(drag)rail.scrollLeft=drag.l-(e.clientX-drag.x)});
+rail.addEventListener('pointerup',()=>drag=null);
+const bub=document.getElementById('bubbles');
+for(let i=0;i<34;i++){
+  const b=document.createElement('div');b.className='bubble';
+  const s=4+Math.random()*15;
+  b.style.cssText=`left:${Math.random()*100}%;bottom:-40px;width:${s}px;height:${s}px;animation-duration:${7+Math.random()*9}s;animation-delay:${-Math.random()*12}s`;
+  bub.appendChild(b);
+}
+/* reveals and counters run first, independent of animation libraries */
+const revealIO=new IntersectionObserver(entries=>{
+  entries.forEach((en,i)=>{if(en.isIntersecting){en.target.style.transitionDelay=(Math.min(i,4)*70)+'ms';en.target.classList.add('in');revealIO.unobserve(en.target);}});
+},{threshold:.1,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>revealIO.observe(el));
+const countIO=new IntersectionObserver(entries=>{
+  entries.forEach(en=>{
+    if(!en.isIntersecting)return;countIO.unobserve(en.target);
+    const el=en.target,target=parseInt(el.dataset.count,10),t0=performance.now();
+    (function tick(now){const p=Math.min(1,(now-t0)/1900),e=1-Math.pow(1-p,3);
+      el.textContent=Math.round(target*e);if(p<1)requestAnimationFrame(tick);})(t0);
+  });
+},{threshold:.35});
+document.querySelectorAll('[data-count]').forEach(el=>countIO.observe(el));
+window.addEventListener('load',()=>{if(window.ScrollTrigger)ScrollTrigger.refresh();});
+/* guarded motion system */
+const hasGsap=typeof gsap!=='undefined'&&typeof ScrollTrigger!=='undefined';
+const hasLenis=typeof Lenis!=='undefined';
+if(!hasGsap){document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));}
+if(hasGsap){
+gsap.registerPlugin(ScrollTrigger);
+const lenis=hasLenis?new Lenis({lerp:.09,smoothWheel:true}):null;
+if(lenis){
+lenis.on('scroll',ScrollTrigger.update);
+gsap.ticker.add(t=>lenis.raf(t*1000));
+}
+gsap.ticker.lagSmoothing(0);
+let lastY=0;const header=document.getElementById('header');
+const onScrollPos=(scroll,limit)=>{
+  document.getElementById('progress').style.width=(limit>0?scroll/limit*100:0)+'%';
+  if(scroll>lastY&&scroll>240)header.classList.add('hidden');else header.classList.remove('hidden');
+  lastY=scroll;
+};
+if(lenis)lenis.on('scroll',({scroll,limit})=>onScrollPos(scroll,limit));
+window.addEventListener('scroll',()=>onScrollPos(window.scrollY,document.documentElement.scrollHeight-innerHeight),{passive:true});
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+  const id=a.getAttribute('href');if(id.length>1&&document.querySelector(id)){e.preventDefault();(lenis?lenis.scrollTo(id,{offset:-70}):document.querySelector(id).scrollIntoView({behavior:'smooth'}));}
+}));
+document.getElementById('toTop').addEventListener('click',e=>{e.preventDefault();if(lenis)lenis.scrollTo(0);else window.scrollTo({top:0,behavior:'smooth'});});
+const panelY=window.innerWidth>760?-50:0;
+gsap.from('#heroPanel > *',{y:34,opacity:0,duration:.9,stagger:.09,ease:'power3.out',delay:.15,clearProps:'all'});
+const gaugeDot=document.getElementById('gaugeDot'),gaugeRead=document.getElementById('gaugeRead');
+const tl=gsap.timeline({scrollTrigger:{trigger:'.hero-pin',start:'top top',end:'+=260%',scrub:1,pin:true,anticipatePin:1,
+  onUpdate:self=>{
+    gaugeRead.textContent=(self.progress*8).toFixed(1)+' FT';
+    gaugeDot.style.top=(self.progress*100)+'%';
+    gaugeRead.style.top=(self.progress*100)+'%';
+  }}});
+tl.fromTo('#heroSurface img',{scale:1.1},{scale:1.3,ease:'none',duration:1},0)
+  .fromTo('.hero-anim',{y:0,opacity:1},{y:-56,opacity:0,stagger:.05,ease:'none',duration:.28},0)
+  .fromTo('#heroPanel',{xPercent:0,yPercent:panelY,opacity:1},{xPercent:-118,yPercent:panelY,opacity:0,ease:'none',duration:.4},.04)
+  .fromTo('.hero-index',{opacity:1},{opacity:0,duration:.12},0)
+  .fromTo('#scrollCue',{opacity:1},{opacity:0,duration:.12},0)
+  .fromTo('#heroUnder',{clipPath:'inset(100% 0 0 0)'},{clipPath:'inset(0% 0 0 0)',ease:'none',duration:.55},.18)
+  .fromTo('#heroUnder img',{scale:1.14},{scale:1.02,ease:'none',duration:.8},.18)
+  .fromTo('#diveContent',{opacity:0},{opacity:1,duration:.16},.66)
+  .fromTo('#diveContent h2',{y:66,scale:.94},{y:0,scale:1,duration:.2,ease:'none'},.66)
+  .fromTo('.dive-anim',{y:42,opacity:0},{y:0,opacity:1,stagger:.06,duration:.16},.72)
+  .to({},{duration:.14});
+document.querySelectorAll('[data-parallax]').forEach(el=>{
+  gsap.to(el,{y:parseFloat(el.dataset.parallax),ease:'none',scrollTrigger:{trigger:'.collage',start:'top bottom',end:'bottom top',scrub:1}});
+});
+const stepEls=document.querySelectorAll('.step');
+ScrollTrigger.create({trigger:'#steps',start:'top 65%',end:'bottom 55%',scrub:1,
+  onUpdate:self=>{
+    const p=self.progress,idx=Math.min(4,Math.floor(p*5));
+    document.getElementById('tankWater').style.height=(p*100)+'%';
+    document.getElementById('stepFill').style.height=(p*100)+'%';
+    document.getElementById('tankNum').textContent=idx+1;
+    document.getElementById('tankLabel').textContent='Step '+(idx+1)+' of 5';
+    stepEls.forEach((el,j)=>el.classList.toggle('active',j===idx));
+  }});
+} /* end guarded motion */
+/* caustics ripples, independent of libraries */
+const cv=document.getElementById('ripples'),ctx=cv.getContext('2d');let ripples=[];
+function sizeCanvas(){cv.width=cv.offsetWidth;cv.height=cv.offsetHeight;}
+sizeCanvas();window.addEventListener('resize',sizeCanvas);
+cv.parentElement.addEventListener('pointermove',e=>{
+  const r=cv.getBoundingClientRect();
+  ripples.push({x:e.clientX-r.left,y:e.clientY-r.top,r:2,a:.55});
+  if(ripples.length>60)ripples.shift();
+});
+(function draw(t){
+  requestAnimationFrame(draw);
+  const w=cv.width,h=cv.height;if(!w)return;
+  ctx.clearRect(0,0,w,h);
+  const g=ctx.createLinearGradient(0,0,0,h);
+  g.addColorStop(0,'#0a3d5c');g.addColorStop(1,'#062540');
+  ctx.fillStyle=g;ctx.fillRect(0,0,w,h);
+  ctx.globalCompositeOperation='lighter';
+  for(let i=0;i<26;i++){
+    const x=(Math.sin(t*.00021+i*1.7)*.5+.5)*w,y=(Math.cos(t*.00017+i*2.3)*.5+.5)*h;
+    const rg=ctx.createRadialGradient(x,y,0,x,y,150+60*Math.sin(t*.0004+i));
+    rg.addColorStop(0,'rgba(23,184,203,.15)');rg.addColorStop(1,'rgba(23,184,203,0)');
+    ctx.fillStyle=rg;ctx.beginPath();ctx.arc(x,y,220,0,7);ctx.fill();
+  }
+  ripples=ripples.filter(r=>r.a>.01);
+  ripples.forEach(r=>{
+    r.r+=2.4;r.a*=.965;
+    ctx.strokeStyle=`rgba(255,150,120,${r.a})`;ctx.lineWidth=1.6;
+    ctx.beginPath();ctx.ellipse(r.x,r.y,r.r*1.7,r.r,0,0,7);ctx.stroke();
+    ctx.strokeStyle=`rgba(255,255,255,${r.a*.6})`;
+    ctx.beginPath();ctx.ellipse(r.x,r.y,r.r*1.1,r.r*.62,0,0,7);ctx.stroke();
+  });
+  ctx.globalCompositeOperation='source-over';
+})(0);
+</script>
+</body>
+</html>

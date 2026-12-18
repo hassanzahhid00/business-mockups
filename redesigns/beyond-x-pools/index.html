@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beyond X Pool Cleaning and Repair LLC | Chandler, AZ</title>
+<meta name="description" content="Pool cleaning, routine maintenance, filter service, acid washing, bead-blasting and repairs in Chandler, Arizona. Certified, licensed and insured since 2010. Free inspection and quote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#050b14; --navy:#0a1626; --panel:#0e1e33; --panel2:#12263f;
+  --cyan:#22d3ee; --cyan-hot:#00e5ff; --white:#ffffff; --muted:#8fa3b8;
+  --line:rgba(34,211,238,.18); --line-soft:rgba(255,255,255,.1);
+  --display:'Space Grotesk',system-ui,sans-serif; --sans:'Inter',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:var(--sans);background:var(--ink);color:var(--white);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+.wrap{width:min(1320px,92vw);margin:0 auto;position:relative;z-index:2}
+.eyebrow{font-family:var(--display);font-size:12px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:var(--cyan);display:flex;align-items:center;gap:14px}
+.eyebrow::before{content:'✕';color:var(--cyan-hot);font-size:14px;letter-spacing:0}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.0;text-transform:uppercase;letter-spacing:.01em}
+h2{font-size:clamp(40px,5.2vw,72px)}
+h2 .x,h1 .x{color:var(--cyan-hot)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:17px 32px;font-family:var(--display);font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,16px 100%,0 calc(100% - 16px));transition:transform .35s cubic-bezier(.2,.8,.2,1),background .3s,color .3s;white-space:nowrap}
+.btn:hover{transform:translateY(-3px)}
+.btn-cyan{background:var(--cyan);color:#03222b}
+.btn-cyan:hover{background:var(--cyan-hot)}
+.btn-ghost{background:rgba(5,11,20,.45);color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.5);backdrop-filter:blur(8px)}
+.btn-white{background:#fff;color:var(--ink)}
+.btn-dark{background:var(--ink);color:#fff}
+.reveal{opacity:0;transform:translateY(44px);transition:opacity 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.xmark{position:absolute;font-family:var(--display);font-weight:700;line-height:.8;color:transparent;-webkit-text-stroke:2px rgba(34,211,238,.16);pointer-events:none;user-select:none;z-index:0}
+/* progress + header */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--cyan-hot);z-index:200;box-shadow:0 0 14px rgba(0,229,255,.8)}
+header{position:fixed;top:16px;left:50%;transform:translateX(-50%);width:min(1320px,94vw);z-index:150;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .4s}
+header.hidden{transform:translate(-50%,-140%);opacity:0}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px 16px 14px 26px;background:rgba(5,11,20,.88);border:1px solid var(--line);backdrop-filter:blur(14px);box-shadow:0 18px 50px rgba(0,0,0,.5);clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,22px 100%,0 calc(100% - 22px))}
+.wordmark{font-family:var(--display);font-weight:700;font-size:24px;letter-spacing:.14em;text-transform:uppercase;line-height:1}
+.wordmark .x{color:var(--cyan-hot)}
+.wordmark small{display:block;font-size:9px;letter-spacing:.42em;color:var(--muted);margin-top:5px;font-weight:600}
+.nav nav{display:flex;gap:34px}
+.nav nav a{font-family:var(--display);font-size:12px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.9)}
+.nav nav a:hover{color:var(--cyan-hot)}
+.nav .btn{padding:13px 24px}
+@media(max-width:900px){.nav nav{display:none}}
+/* hero dive, centered */
+.hero-pin{position:relative;height:100vh;overflow:hidden;background:var(--ink)}
+.hero-layer{position:absolute;inset:0}
+.hero-layer img{width:100%;height:100%;object-fit:cover}
+#heroSurface img{transform:scale(1.12)}
+.hero-scrim{position:absolute;inset:0;background:linear-gradient(to top,rgba(5,11,20,.92),rgba(5,11,20,.35) 48%,rgba(5,11,20,.55))}
+#heroUnder{clip-path:inset(100% 0 0 0);will-change:clip-path}
+#heroUnder img{transform:scale(1.15);object-position:50% 70%}
+.under-scrim{position:absolute;inset:0;background:linear-gradient(to top,rgba(3,20,32,.88),rgba(3,20,32,.2) 55%,rgba(3,20,32,.45))}
+#wave{position:absolute;left:0;width:100%;height:70px;bottom:-72px;pointer-events:none;z-index:5}
+.bubble{position:absolute;border:1.5px solid rgba(0,229,255,.6);border-radius:50%;background:rgba(0,229,255,.07);animation:rise linear infinite;pointer-events:none}
+@keyframes rise{0%{transform:translateY(0) translateX(0);opacity:0}12%{opacity:.95}88%{opacity:.7}100%{transform:translateY(-105vh) translateX(26px);opacity:0}}
+.hero-x{position:absolute;right:-4vw;top:6vh;font-size:62vh;z-index:3;-webkit-text-stroke:2px rgba(0,229,255,.28)}
+.hero-content{position:absolute;inset:0;z-index:6;display:flex;align-items:center;justify-content:center;text-align:center;padding:128px 0 110px}
+.hero-content .eyebrow{justify-content:center}
+.hero-content h1{font-size:clamp(46px,7.4vw,108px);margin:22px auto 20px;max-width:14ch}
+.hero-sub{font-size:clamp(16px,1.5vw,20px);line-height:1.65;max-width:58ch;margin:0 auto;color:rgba(255,255,255,.9);font-weight:500}
+.hero-ctas{display:flex;gap:16px;margin-top:30px;flex-wrap:wrap;justify-content:center}
+.depthbar{margin:38px auto 0;width:min(560px,86vw);text-align:left}
+.depthbar .db-labels{display:flex;justify-content:space-between;font-family:var(--display);font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.75);margin-bottom:10px}
+.depthbar .db-labels b{color:var(--cyan-hot)}
+.db-track{position:relative;height:6px;background:rgba(255,255,255,.18)}
+.db-fill{position:absolute;left:0;top:0;height:100%;width:0;background:var(--cyan-hot);box-shadow:0 0 16px rgba(0,229,255,.9)}
+.db-fill::after{content:'✕';position:absolute;right:-9px;top:50%;transform:translateY(-54%);color:var(--cyan-hot);font-size:18px;font-weight:700;text-shadow:0 0 12px rgba(0,229,255,.9)}
+.dive-content{position:absolute;inset:0;z-index:7;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;opacity:0;padding:0 6vw}
+.dive-content h2{font-size:clamp(64px,13vw,190px)}
+.dive-content p{font-size:clamp(16px,1.6vw,21px);max-width:56ch;line-height:1.65;color:rgba(255,255,255,.94);margin:20px 0 34px;font-weight:500}
+.scroll-cue{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);z-index:8;color:#fff;text-align:center;font-family:var(--display);font-size:11px;font-weight:700;letter-spacing:.36em;text-transform:uppercase}
+.mouse{width:26px;height:42px;border:2px solid rgba(255,255,255,.75);margin:0 auto 12px;position:relative;clip-path:polygon(0 0,calc(100% - 8px) 0,100% 8px,100% 100%,8px 100%,0 calc(100% - 8px))}
+.mouse::after{content:'';position:absolute;left:50%;top:8px;width:4px;height:9px;margin-left:-2px;background:var(--cyan-hot);animation:cue 1.9s ease-in-out infinite}
+@keyframes cue{0%,100%{transform:translateY(0);opacity:1}55%{transform:translateY(13px);opacity:.15}}
+@media(max-height:820px) and (min-width:761px){
+  .hero-content{padding:110px 0 84px}
+  .hero-content h1{font-size:clamp(40px,5.6vw,76px);margin:14px auto 12px}
+  .hero-sub{font-size:16px;line-height:1.55}
+  .hero-ctas{margin-top:20px}.depthbar{margin-top:24px}
+  .btn{padding:14px 26px}
+}
+/* marquee */
+.marquee{background:var(--navy);border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:24px 0}
+.marquee-track{display:flex;width:max-content;animation:scrollx 28s linear infinite}
+.marquee span{font-family:var(--display);font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:clamp(22px,2.5vw,34px);color:#fff;padding:0 28px;white-space:nowrap;display:flex;align-items:center;gap:56px}
+.marquee i{color:var(--cyan-hot);font-style:normal;font-size:.8em}
+@keyframes scrollx{to{transform:translateX(-50%)}}
+section{padding:clamp(90px,10vw,140px) 0;position:relative;overflow:hidden}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:64px;flex-wrap:wrap}
+.sec-head p{max-width:44ch;line-height:1.7;font-size:16.5px;color:var(--muted)}
+.dark{background:var(--navy)}
+.diag-top{clip-path:polygon(0 56px,100% 0,100% 100%,0 100%);margin-top:-56px;padding-top:calc(clamp(90px,10vw,140px) + 56px)}
+.diag-both{clip-path:polygon(0 56px,100% 0,100% calc(100% - 56px),0 100%);padding-top:calc(clamp(90px,10vw,140px) + 56px);padding-bottom:calc(clamp(90px,10vw,140px) + 56px)}
+/* services: big numbered list, sharp */
+.svc-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:start}
+.acc-item{border-top:1px solid var(--line-soft);transition:background .35s}
+.acc-item:last-child{border-bottom:1px solid var(--line-soft)}
+.acc-item.open{background:var(--panel)}
+.acc-head{width:100%;background:none;border:0;cursor:pointer;display:flex;align-items:center;gap:26px;padding:28px 18px;text-align:left;color:rgba(255,255,255,.42);transition:color .35s,padding-left .35s}
+.acc-head:hover{color:#fff}
+.acc-num{font-family:var(--display);font-weight:700;font-size:16px;color:var(--cyan);letter-spacing:.1em}
+.acc-title{font-family:var(--display);font-size:clamp(26px,3.2vw,44px);font-weight:700;text-transform:uppercase;flex:1;line-height:1.05}
+.acc-toggle{width:44px;height:44px;flex:none;border:1px solid rgba(255,255,255,.35);display:grid;place-items:center;font-size:22px;font-weight:300;color:#fff;transition:background .35s,color .35s,transform .45s}
+.acc-item.open .acc-head{color:#fff;padding-left:30px}
+.acc-item.open .acc-toggle{background:var(--cyan);color:#03222b;transform:rotate(45deg);border-color:var(--cyan)}
+.acc-body{max-height:0;overflow:hidden;transition:max-height .65s cubic-bezier(.2,.8,.2,1)}
+.acc-body p{padding:0 18px 32px 76px;line-height:1.75;color:var(--muted);font-size:16.5px;max-width:58ch}
+.svc-media{position:relative;overflow:hidden;aspect-ratio:4/4.6;position:sticky;top:124px;clip-path:polygon(0 0,calc(100% - 44px) 0,100% 44px,100% 100%,44px 100%,0 calc(100% - 44px));border:1px solid var(--line)}
+.svc-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.07);transition:opacity .8s ease,transform 1.4s ease}
+.svc-media img.active{opacity:1;transform:scale(1)}
+.svc-count{position:absolute;right:0;bottom:0;z-index:3;background:var(--cyan);color:#03222b;padding:10px 18px;font-family:var(--display);font-size:13px;font-weight:700;letter-spacing:.22em}
+@media(max-width:960px){.svc-grid{grid-template-columns:1fr}.svc-media{position:relative;top:0;aspect-ratio:4/3}}
+/* about, white section for contrast */
+.about{background:#fff;color:var(--ink)}
+.about .xmark{-webkit-text-stroke:2px rgba(5,11,20,.1);right:-3vw;top:2%}
+.about-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:70px;align-items:center}
+.about .eyebrow{color:#0891b2}
+.about h2{margin:22px 0 26px}
+.about h2 .x{color:#0891b2}
+.about p{line-height:1.8;color:#3c4b5c;font-size:17px;margin-bottom:18px}
+.checks{list-style:none;margin:28px 0 38px;display:grid;grid-template-columns:1fr 1fr;gap:14px 26px}
+.checks li{display:flex;gap:12px;align-items:center;font-weight:700;font-size:15.5px}
+.checks li::before{content:'✕';width:26px;height:26px;flex:none;background:var(--cyan);color:#03222b;display:grid;place-items:center;font-size:13px;font-weight:800}
+.about-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.collage{position:relative;min-height:640px}
+.collage img{position:absolute;object-fit:cover;box-shadow:0 30px 70px rgba(5,11,20,.3)}
+.collage .c1{width:68%;height:72%;left:0;top:0;clip-path:polygon(0 0,100% 0,100% calc(100% - 40px),calc(100% - 40px) 100%,0 100%)}
+.collage .c2{width:52%;height:56%;right:0;top:16%;clip-path:polygon(40px 0,100% 0,100% 100%,0 100%,0 40px)}
+.collage .c3{width:46%;height:42%;left:14%;bottom:0}
+.badge{position:absolute;right:4%;bottom:2%;width:168px;height:168px;z-index:4}
+.badge .disc{position:absolute;inset:14px;background:var(--ink);transform:rotate(45deg);box-shadow:0 24px 50px rgba(5,11,20,.4)}
+.badge svg{position:absolute;inset:0;animation:spin 18s linear infinite}
+.badge svg text{font-size:12px;font-weight:700;letter-spacing:.26em;fill:#0891b2;text-transform:uppercase;font-family:var(--display)}
+.badge .core{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff}
+.badge .core b{font-family:var(--display);font-size:36px;font-weight:700;line-height:1;color:var(--cyan-hot)}
+.badge .core span{font-size:10px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;margin-top:5px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:960px){.about-grid{grid-template-columns:1fr}.collage{min-height:480px}}
+/* stats */
+.stats{background:#fff;color:var(--ink);padding-top:0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink)}
+.stat{padding:48px 30px 10px;border-left:1px solid rgba(5,11,20,.14)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat b{font-family:var(--display);font-size:clamp(46px,5vw,74px);font-weight:700;color:var(--ink);display:block;line-height:1}
+.stat b em{font-style:normal;color:#0891b2}
+.stat>span{display:block;margin-top:14px;font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:#5b6b7d;line-height:1.7}
+@media(max-width:860px){.stats-grid{grid-template-columns:1fr 1fr}.stat{border-left:0;padding-left:0}}
+/* testimonials */
+.reviews{background:var(--navy)}
+.reviews .xmark{left:-3vw;bottom:-6%;font-size:44vh}
+.review-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.review{background:var(--panel);border:1px solid var(--line);padding:42px;position:relative;clip-path:polygon(0 0,calc(100% - 34px) 0,100% 34px,100% 100%,34px 100%,0 calc(100% - 34px))}
+.review .stars{color:var(--cyan-hot);letter-spacing:.4em;font-size:15px;margin-bottom:22px}
+.review p{line-height:1.8;color:rgba(255,255,255,.85);font-size:16.5px}
+.review footer{margin-top:26px;padding-top:20px;border-top:1px solid var(--line-soft);display:flex;justify-content:space-between;font-family:var(--display);font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+.review footer span{color:var(--muted)}
+.promise{margin-top:26px;background:var(--cyan);color:#03222b;padding:38px 42px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;clip-path:polygon(0 0,calc(100% - 34px) 0,100% 34px,100% 100%,34px 100%,0 calc(100% - 34px))}
+.promise h3{font-size:clamp(24px,3vw,38px)}
+.promise p{max-width:52ch;line-height:1.7;font-weight:600}
+@media(max-width:960px){.review-grid{grid-template-columns:1fr}}
+/* process */
+.process-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:start}
+.tank-wrap{position:sticky;top:132px}
+.tank{margin-top:44px;width:min(340px,80%);height:380px;border:2px solid rgba(34,211,238,.45);border-top:0;position:relative;overflow:hidden;background:rgba(255,255,255,.03);clip-path:polygon(0 0,100% 0,100% calc(100% - 34px),calc(100% - 34px) 100%,34px 100%,0 calc(100% - 34px))}
+.tank-water{position:absolute;left:0;right:0;bottom:0;height:0%;background:linear-gradient(to top,#0369a1,#22d3ee)}
+.tank-water::before{content:'';position:absolute;top:-14px;left:-10%;width:120%;height:22px;background:radial-gradient(ellipse 60px 14px at 30px 12px,#22d3ee 60%,transparent 61%),radial-gradient(ellipse 60px 14px at 110px 12px,#22d3ee 60%,transparent 61%);background-size:140px 22px;animation:slosh 3.2s ease-in-out infinite alternate}
+@keyframes slosh{from{transform:translateX(-16px)}to{transform:translateX(16px)}}
+.tank-num{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2;color:#fff}
+.tank-num b{font-family:var(--display);font-size:110px;font-weight:700;line-height:1;text-shadow:0 6px 30px rgba(0,0,0,.4)}
+.tank-num span{font-family:var(--display);font-size:11px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;margin-top:10px}
+.steps{position:relative;padding-left:56px}
+.steps::before{content:'';position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:rgba(255,255,255,.14)}
+#stepFill{position:absolute;left:9px;top:8px;width:2px;height:0;background:var(--cyan-hot);box-shadow:0 0 12px rgba(0,229,255,.8)}
+.step{position:relative;padding:34px 0;opacity:.32;transition:opacity .5s}
+.step::before{content:'✕';position:absolute;left:-56px;top:46px;width:20px;height:20px;display:grid;place-items:center;font-size:13px;font-weight:800;color:rgba(255,255,255,.4);transition:color .4s}
+.step.active{opacity:1}
+.step.active::before{color:var(--cyan-hot);text-shadow:0 0 12px rgba(0,229,255,.9)}
+.step h3{font-size:clamp(28px,3.2vw,42px);margin-bottom:12px}
+.step h3 .x{color:var(--cyan-hot)}
+.step p{line-height:1.75;color:var(--muted);max-width:54ch;font-size:16.5px}
+@media(max-width:960px){.process-grid{grid-template-columns:1fr}.tank-wrap{position:relative;top:0}}
+/* gallery */
+.gallery{background:#fff;color:var(--ink);overflow:hidden}
+.gallery .eyebrow{color:#0891b2}
+.gallery h2 .x{color:#0891b2}
+.rail{display:flex;gap:26px;overflow-x:auto;padding:10px 4vw 84px;scrollbar-width:none;cursor:grab;position:relative;z-index:2}
+.rail::-webkit-scrollbar{display:none}
+.rail figure{flex:none;width:min(540px,82vw);overflow:hidden;position:relative;aspect-ratio:4/3;clip-path:polygon(0 0,calc(100% - 36px) 0,100% 36px,100% 100%,36px 100%,0 calc(100% - 36px))}
+.rail figure:nth-child(even){transform:translateY(44px)}
+.rail img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.rail figure:hover img{transform:scale(1.07)}
+.rail figcaption{position:absolute;left:0;right:0;bottom:0;padding:70px 30px 26px;background:linear-gradient(to top,rgba(5,11,20,.88),transparent);color:#fff}
+.rail figcaption small{font-family:var(--display);font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--cyan-hot)}
+.rail figcaption b{display:block;font-family:var(--display);font-size:28px;font-weight:700;text-transform:uppercase;margin-top:6px}
+.arrows{display:flex;gap:12px}
+.arrows button{width:58px;height:58px;border:1px solid rgba(5,11,20,.4);background:transparent;font-size:20px;cursor:pointer;transition:background .3s,color .3s;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px))}
+.arrows button:hover{background:var(--ink);color:#fff}
+/* cta */
+.cta{position:relative;background:#04101e;color:#fff;text-align:center;overflow:hidden}
+#ripples{position:absolute;inset:0;width:100%;height:100%}
+.cta .wrap{position:relative;z-index:2}
+.cta .eyebrow{justify-content:center}
+.cta h2{font-size:clamp(52px,8vw,116px);margin:26px 0 22px}
+.cta p{max-width:58ch;margin:0 auto;line-height:1.75;color:rgba(255,255,255,.85);font-size:17px}
+.cta .hero-ctas{justify-content:center}
+.ripple-note{margin-top:34px;font-family:var(--display);font-size:11px;font-weight:700;letter-spacing:.36em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+.contact-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:80px;text-align:left}
+.card{background:rgba(14,30,51,.72);border:1px solid var(--line);padding:28px;backdrop-filter:blur(6px);clip-path:polygon(0 0,calc(100% - 24px) 0,100% 24px,100% 100%,24px 100%,0 calc(100% - 24px))}
+.card small{font-family:var(--display);font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--cyan-hot)}
+.card b{display:block;font-family:var(--display);font-size:22px;font-weight:700;text-transform:uppercase;margin-top:12px;line-height:1.3}
+.card span{display:block;margin-top:8px;color:var(--muted);line-height:1.65;font-size:14.5px}
+@media(max-width:960px){.contact-cards{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.contact-cards{grid-template-columns:1fr}}
+/* footer */
+footer.site{background:#03080f;color:#fff;padding:90px 0 40px;position:relative;overflow:hidden}
+footer.site .xmark{right:-2vw;bottom:-10%;font-size:40vh}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:50px;position:relative;z-index:2}
+footer.site p{color:var(--muted);line-height:1.75;margin-top:22px;max-width:38ch;font-size:15px}
+footer.site h4{font-family:var(--display);font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--cyan-hot);margin-bottom:22px}
+footer.site ul{list-style:none}
+footer.site li{margin-bottom:13px;color:rgba(255,255,255,.82);font-size:15px;line-height:1.6}
+footer.site li a:hover{color:var(--cyan-hot)}
+.foot-base{margin-top:70px;padding-top:28px;border-top:1px solid var(--line-soft);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--muted);position:relative;z-index:2}
+.foot-base a{font-family:var(--display);font-weight:700;letter-spacing:.24em;text-transform:uppercase;font-size:11px;color:#fff}
+.concept{margin-top:16px;font-size:12px;color:rgba(143,163,184,.65);position:relative;z-index:2}
+@media(max-width:960px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){
+  section{padding:72px 0}
+  .diag-top{clip-path:polygon(0 34px,100% 0,100% 100%,0 100%);margin-top:-34px;padding-top:106px}
+  .diag-both{clip-path:polygon(0 34px,100% 0,100% calc(100% - 34px),0 100%);padding-top:106px;padding-bottom:106px}
+  header{top:10px;width:94vw}
+  .nav{padding:10px 10px 10px 18px;gap:12px}
+  .wordmark{font-size:19px}
+  .nav .btn{padding:11px 16px;font-size:11px;letter-spacing:.1em}
+  .hero-content{padding:104px 0 92px}
+  .hero-content h1{font-size:clamp(38px,11vw,54px)}
+  .hero-sub{font-size:15.5px;line-height:1.6}
+  .hero-ctas{gap:12px}
+  .hero-ctas .btn{padding:15px 22px;font-size:12px}
+  .depthbar{margin-top:26px}
+  .hero-x{font-size:44vh;right:-16vw}
+  .dive-content h2{font-size:clamp(56px,18vw,100px)}
+  .dive-content p{font-size:15.5px}
+  .scroll-cue{bottom:16px;font-size:10px}
+  .mouse{width:22px;height:36px}
+  h2{font-size:clamp(32px,9.5vw,46px)}
+  .sec-head{margin-bottom:40px;gap:18px}
+  .acc-head{gap:16px;padding:22px 12px}
+  .acc-title{font-size:24px}
+  .acc-toggle{width:38px;height:38px}
+  .acc-body p{padding:0 12px 26px 12px;font-size:15.5px}
+  .checks{grid-template-columns:1fr}
+  .collage{min-height:420px}
+  .badge{width:132px;height:132px}
+  .badge .core b{font-size:28px}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .stat{padding:34px 16px 6px}
+  .review{padding:30px 24px}
+  .promise{padding:30px 24px}
+  .tank{height:300px;width:min(300px,86%)}
+  .tank-num b{font-size:80px}
+  .steps{padding-left:42px}
+  .step::before{left:-42px}
+  .rail figure{width:84vw}
+  .rail figcaption b{font-size:22px}
+  .cta h2{font-size:clamp(44px,13vw,70px)}
+  .contact-cards{margin-top:52px}
+  .foot-grid{grid-template-columns:1fr;gap:36px}
+  .marquee span{font-size:20px;padding:0 18px;gap:36px}
+}
+.pdf-hero{display:none}
+@media print{
+  header,#progress,.scroll-cue,.marquee,.arrows,#ripples,.xmark{display:none!important}
+  .hero-pin{display:none!important}
+  .pdf-hero{display:block;position:relative;height:92vh;overflow:hidden}
+  .pdf-hero img{width:100%;height:100%;object-fit:cover}
+  .reveal{opacity:1!important;transform:none!important}
+  .acc-body{max-height:none!important}
+  .rail{flex-wrap:wrap;overflow:visible}
+  .rail figure{transform:none!important}
+  section{padding:50px 0;clip-path:none!important;margin-top:0!important}
+  *{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<header id="header">
+  <div class="nav">
+    <a class="wordmark" href="#top">Beyond <span class="x">X</span><small>Pool Cleaning &amp; Repair</small></a>
+    <nav>
+      <a href="#services">Services</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-cyan" href="tel:+14808617673">480.861.7673</a>
+  </div>
+</header>
+
+<!-- HERO DIVE -->
+<div class="hero-pin" id="top">
+  <div class="hero-layer" id="heroSurface">
+    <img src="https://images.squarespace-cdn.com/content/v1/56e60cb67da24f27961a88eb/1467593043183-VH7OGUBIPP2E1PR6Q7X6/Pool+Umbrella+copy.jpg?format=2000w" alt="Clean pool and spa serviced by Beyond X in Chandler, Arizona">
+    <div class="hero-scrim"></div>
+  </div>
+  <div class="hero-layer" id="heroUnder">
+    <img src="https://images.squarespace-cdn.com/content/v1/56e60cb67da24f27961a88eb/1467516525080-44VX3PLTGAJQB4IB8GRG/pool+clean+1.jpg?format=2000w" alt="Sparkling clean pool water">
+    <div class="under-scrim"></div>
+    <div id="bubbles"></div>
+  </div>
+  <div class="xmark hero-x" aria-hidden="true">X</div>
+  <svg id="wave" viewBox="0 0 1440 70" preserveAspectRatio="none"><path id="wavePath" fill="rgba(34,211,238,.0)" d="M0,40 C240,10 480,70 720,40 C960,10 1200,70 1440,40 L1440,70 L0,70 Z"/></svg>
+  <div class="hero-content" id="heroContent">
+    <div class="wrap">
+      <div class="eyebrow hero-anim">Pool Cleaning &amp; Repair · Chandler, Arizona</div>
+      <h1 class="hero-anim"><span class="x">X</span>ceeding <span class="x">X</span>pectations is goal one</h1>
+      <p class="hero-sub hero-anim">You expect your pool to be ready whenever you need it. We handle the cleaning, balancing, filters and repairs, so you can schedule it and forget it.</p>
+      <div class="hero-ctas hero-anim">
+        <a class="btn btn-cyan" href="#contact">Get a Free Quote →</a>
+        <a class="btn btn-ghost" href="#services">See Services</a>
+      </div>
+      <div class="depthbar" id="depthbar" aria-hidden="true">
+        <div class="db-labels"><span>Surface</span><b id="gaugeRead">0.0 FT</b><span>8 FT</span></div>
+        <div class="db-track"><div class="db-fill" id="gaugeFill"></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="dive-content" id="diveContent">
+    <h2>Beyond <span class="x">clean.</span></h2>
+    <p class="dive-anim">Certified, licensed and insured since 2010. One-time cleans, routine maintenance, acid washing, bead-blasting and honest repairs across Chandler and surrounding areas.</p>
+    <div class="hero-ctas dive-anim" style="justify-content:center;margin-top:0">
+      <a class="btn btn-white" href="#services">Explore Services →</a>
+      <a class="btn btn-ghost" href="tel:+14808617673">Call 480.861.7673</a>
+    </div>
+  </div>
+  <div class="scroll-cue" id="scrollCue"><div class="mouse"></div>Scroll to dive in</div>
+</div>
+<div class="pdf-hero"><img src="https://images.squarespace-cdn.com/content/v1/56e60cb67da24f27961a88eb/1467593043183-VH7OGUBIPP2E1PR6Q7X6/Pool+Umbrella+copy.jpg?format=2000w" alt=""></div>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack"></div></div>
+
+<!-- SERVICES -->
+<section class="dark" id="services">
+  <div class="xmark" style="right:-3vw;top:0;font-size:52vh" aria-hidden="true">X</div>
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal">What We Do</div>
+        <h2 class="reveal" style="margin-top:20px">Six ways we keep it <span class="x">blue.</span></h2>
+      </div>
+      <p class="reveal">Refreshingly cool, crisp, clean water is the whole reason you own a pool. Spend time in your beautiful pool, not sweating over it.</p>
+    </div>
+    <div class="svc-grid">
+      <div id="accordion"></div>
+      <div class="svc-media" id="svcMedia"><div class="svc-count" id="svcCount">01 / 06</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about diag-top" id="about">
+  <div class="xmark" aria-hidden="true">X</div>
+  <div class="wrap about-grid">
+    <div>
+      <div class="eyebrow reveal">About Me</div>
+      <h2 class="reveal">My name is <span class="x">Keith Doucette.</span></h2>
+      <p class="reveal">I started Beyond X in 2010 with one mission: to exceed customer expectations. We do that by being certified, licensed, and insured, and by offering friendly dependable service at consistently competitive pricing.</p>
+      <p class="reveal">I have been blessed over the years with a beautiful family and a business I love, the business of helping people. I have enjoyed serving the fine folks of Chandler, AZ and surrounding areas, and I look forward to many more.</p>
+      <ul class="checks reveal">
+        <li>Certified, licensed and insured</li>
+        <li>Free inspection and quote</li>
+        <li>Pay for work done, not guesswork</li>
+        <li>Friendly, dependable service</li>
+      </ul>
+      <div class="about-ctas reveal">
+        <a class="btn btn-dark" href="#contact">Get a Free Quote →</a>
+        <a class="btn btn-cyan" href="tel:+14808617673">480.861.7673</a>
+      </div>
+    </div>
+    <div class="collage reveal">
+      <img class="c1" data-parallax="-30" src="https://images.squarespace-cdn.com/content/v1/56e60cb67da24f27961a88eb/1472681965709-H4N8G2PEVO5K3OIVX3GE/FB_IMG_1472680785650.jpg?format=1200w" alt="Owner Keith Doucette cleaning a pool">
+      <img class="c2" data-parallax="40" src="https://images.squarespace-cdn.com/content/v1/56e60cb67da24f27961a88eb/1468133931808-MWS356EQZVZMOBZLXBRP/Pool+After.jpg?format=1200w" alt="Pool after a Beyond X cleaning">
+      <img class="c3" data-parallax="-18" src="https://images.squarespace-cdn.com/content/v1/56e60cb67da24f27961a88eb/1467591391824-DZ46DMAXV3ZECM9NNX9L/Filter+clean+copy.jpg?format=1200w" alt="Bead-blasting a pool filter clean">
+      <div class="badge" aria-hidden="true">
+        <div class="disc"></div>
+        <svg viewBox="0 0 168 168"><defs><path id="ring" d="M84,84 m-66,0 a66,66 0 1,1 132,0 a66,66 0 1,1 -132,0"/></defs><text><textPath href="#ring">Licensed · Certified · Insured · Beyond X · </textPath></text></svg>
+        <div class="core"><b>2010</b><span>Since</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="wrap stats-grid">
+    <div class="stat reveal"><b><span data-count="2010">0</span></b><span>Started with one mission, exceed expectations</span></div>
+    <div class="stat reveal"><b><span data-count="6">0</span></b><span>Core services, cleaning to repairs</span></div>
+    <div class="stat reveal"><b><span data-count="12">0</span><em>h</em></b><span>Open weekdays, 5 AM to 5 PM</span></div>
+    <div class="stat reveal"><b><span data-count="0">0</span></b><span>Guesswork. Pay for work done</span></div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews diag-both" id="reviews">
+  <div class="xmark" aria-hidden="true">X</div>
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal">Happy Customers</div>
+        <h2 class="reveal" style="margin-top:20px">Word from <span class="x">the deck.</span></h2>
+      </div>
+      <p class="reveal">Feedback is an important tool. We use it to gauge our effectiveness, and shape our mission to provide the best service possible.</p>
+    </div>
+    <div class="review-grid">
+      <article class="review reveal">
+        <div class="stars">★★★★★</div>
+        <p>I thought this was by far the best experience I've had with a pool company. I had a leaking pipe near the pump that needed replaced. Keith came out to Gilbert quick and replaced the pipe. He also took the time to answer questions and explain the other maintenance I should do. After cleaning up the filters and adjusting the vacuum the pool never ran better. I didn't expect same day service. Thanks.</p>
+        <footer>Michael W. <span>Customer review</span></footer>
+      </article>
+      <article class="review reveal">
+        <div class="stars">★★★★★</div>
+        <p>Keith and his son run an honest small business. Their quality and customer service is exemplary. Keith is highly diligent and proactively identifies issues and fixes them. This saves cost before problems snowball. He consciously attempts to save you money while providing quality service. The pool was always available whenever my daughter decided to invite friends for a pool party. I highly recommend Beyond X.</p>
+        <footer>Som S. <span>Customer review</span></footer>
+      </article>
+    </div>
+    <div class="promise reveal">
+      <h3>Our promise</h3>
+      <p>We set the bar higher for quality you can count on. Beyond X expects to leave you happy with our service, confident in our work, and pleased with your "new" pool.</p>
+      <a class="btn btn-dark" href="#contact">Start With a Free Inspection →</a>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="dark" id="process">
+  <div class="wrap process-grid">
+    <div class="tank-wrap">
+      <div class="eyebrow reveal">How It Works</div>
+      <h2 class="reveal" style="margin-top:20px">Schedule it. <span class="x">Forget it.</span></h2>
+      <div class="tank" aria-hidden="true">
+        <div class="tank-water" id="tankWater"></div>
+        <div class="tank-num"><b id="tankNum">1</b><span id="tankLabel">Step 1 of 5</span></div>
+      </div>
+    </div>
+    <div class="steps" id="steps"><div id="stepFill"></div></div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery diag-top" id="gallery">
+  <div class="wrap sec-head" style="margin-bottom:44px">
+    <div>
+      <div class="eyebrow reveal">See Our Handy Work</div>
+      <h2 class="reveal" style="margin-top:20px">Green to <span class="x">clean.</span></h2>
+    </div>
+    <div class="arrows reveal">
+      <button id="railPrev" aria-label="Previous">←</button>
+      <button id="railNext" aria-label="Next">→</button>
+    </div>
+  </div>
+  <div class="rail" id="rail"></div>
+</section>
+
+<!-- CTA + CONTACT -->
+<section class="cta" id="contact">
+  <canvas id="ripples"></canvas>
+  <div class="wrap">
+    <div class="eyebrow reveal">Get a Quote</div>
+    <h2 class="reveal">Ready for <span class="x">beyond clean?</span></h2>
+    <p class="reveal">For a free inspection and quote, call us today. We believe you should pay for work done, not guesswork, and our estimate is always free.</p>
+    <div class="hero-ctas reveal">
+      <a class="btn btn-cyan" href="tel:+14808617673">Call 480.861.7673 →</a>
+      <a class="btn btn-ghost" href="mailto:beyondxpools@gmail.com">beyondxpools@gmail.com</a>
+    </div>
+    <div class="ripple-note reveal">Touch the water, it ripples</div>
+    <div class="contact-cards">
+      <div class="card reveal"><small>Service Area</small><b>Chandler, AZ</b><span>Serving Chandler and surrounding areas, including Gilbert.</span></div>
+      <div class="card reveal"><small>Visit</small><b>2875 W Ray Rd</b><span>Ste. 6-158, Chandler, AZ 85224</span></div>
+      <div class="card reveal"><small>Hours</small><b>Mon to Fri 5 to 5</b><span>Saturday 8 AM to 3 PM. Sunday closed.</span></div>
+      <div class="card reveal"><small>Get in Touch</small><b>480.861.7673</b><span>beyondxpools@gmail.com<br>Free inspection and quote.</span></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="xmark" aria-hidden="true">X</div>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="wordmark" href="#top">Beyond <span class="x">X</span><small>Pool Cleaning &amp; Repair</small></a>
+        <p>Certified, licensed and insured pool cleaning and repair in Chandler, Arizona since 2010. Xceeding Xpectations is goal one.</p>
+      </div>
+      <div><h4>Services</h4><ul><li><a href="#services">Routine Maintenance</a></li><li><a href="#services">One-Time Cleaning</a></li><li><a href="#services">Acid Washing</a></li><li><a href="#services">Bead-Blasting</a></li><li><a href="#services">Repairs</a></li></ul></div>
+      <div><h4>Explore</h4><ul><li><a href="#about">About Keith</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#process">Process</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h4>Get in Touch</h4><ul><li><a href="tel:+14808617673">480.861.7673</a></li><li><a href="mailto:beyondxpools@gmail.com">beyondxpools@gmail.com</a></li><li>2875 W Ray Rd Ste. 6-158<br>Chandler, AZ 85224</li><li>Mon to Fri 5 AM to 5 PM<br>Sat 8 AM to 3 PM</li></ul></div>
+    </div>
+    <div class="foot-base">
+      <span>© Beyond X Pool Cleaning and Repair LLC. All rights reserved.</span>
+      <a href="#top" id="toTop">Back to surface ↑</a>
+    </div>
+    <div class="concept">Concept homepage design prepared for Beyond X Pool Cleaning and Repair LLC</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script>
+const CDN='https://images.squarespace-cdn.com/content/v1/56e60cb67da24f27961a88eb/';
+const services=[
+ {t:'Routine Maintenance',img:CDN+'1472681902664-G4ZX1BVCH18Q927T6MZM/FB_IMG_1472680772393.jpg?format=1500w',alt:'Keith netting and brushing a pool on a routine visit',p:'Regular use can dirty or even damage a pool, so regular attention to all of its parts is crucial. Weekly chemical balancing, brushing, netting and emptying leaf baskets, plus monthly chlorine and acid treatments. Schedule it and forget it.'},
+ {t:'One-Time Cleaning',img:CDN+'1467516525080-44VX3PLTGAJQB4IB8GRG/pool+clean+1.jpg?format=1500w',alt:'Sparkling pool after a one-time cleaning',p:'Party coming up, or the pool just got away from you? We do one-time pool cleaning and services that bring back refreshingly cool, crisp, clean water, the whole reason you own a pool.'},
+ {t:'Green Pool Cleanup',img:CDN+'1467592803632-MHZZXPPVKE29VUFWSQ0M/Pool+Before.jpg?format=1500w',alt:'Green pool before a Beyond X cleanup',p:'Clean pools are blue. If yours has gone green, we will make it look like new again, filters included, and explain the maintenance that keeps it from coming back.'},
+ {t:'Filter Cleaning',img:CDN+'1467591391824-DZ46DMAXV3ZECM9NNX9L/Filter+clean+copy.jpg?format=1500w',alt:'Bead-blasting a pool filter clean',p:'Filter cleaning and replacement, done right. A clean filter is the difference between a pool that struggles and a pool that never ran better.'},
+ {t:'Acid Wash & Bead-Blast',img:CDN+'1468133931808-MWS356EQZVZMOBZLXBRP/Pool+After.jpg?format=1500w',alt:'Pool surface refreshed after treatment',p:'Over time algae and stains build up that simple brushing cannot fix. Acid washing removes those layers, perfectly timed to prevent streaking. Bead-blasting blasts calcium deposits off tile and grout with fine-grained abrasive, refreshing tired surfaces.'},
+ {t:'Pool Repair',img:CDN+'1472681965709-H4N8G2PEVO5K3OIVX3GE/FB_IMG_1472680785650.jpg?format=1500w',alt:'Owner Keith Doucette at work on a pool',p:'A broken pool is scary. Most problems are manageable, but you need a good troubleshooter, and an honest one. Leaks, filters, motors, pumps and pop-up cleaning systems, inspected and repaired for a very fair price.'}
+];
+const stepsData=[
+ {t:'Inspect',p:'It starts with a free inspection. We put our experience and knowledge into every inspection to provide the most comprehensive estimate possible. Always free.'},
+ {t:'Quote',p:'You pay for work done, not guesswork. Friendly dependable service at consistently competitive pricing, explained before we start.'},
+ {t:'Clean',p:'Netting, brushing, chemical balancing and leaf baskets emptied, weekly. Monthly chlorine and acid treatments keep the water right.'},
+ {t:'Repair',p:'Leaks, filters, motors, pumps and pop-up systems. We proactively identify issues and fix them before problems snowball.'},
+ {t:'Swim',p:'Your pool, ready whenever you need it. Happy with our service, confident in our work, pleased with your new pool.'}
+];
+const gallery=[
+ {img:CDN+'1467592803632-MHZZXPPVKE29VUFWSQ0M/Pool+Before.jpg?format=1500w',tag:'Before Cleaning',t:'Green and cloudy'},
+ {img:CDN+'1468133931808-MWS356EQZVZMOBZLXBRP/Pool+After.jpg?format=1500w',tag:'After Cleaning',t:'Blue again'},
+ {img:CDN+'1467516525080-44VX3PLTGAJQB4IB8GRG/pool+clean+1.jpg?format=1500w',tag:'Finished Service',t:'Crystal clear'},
+ {img:CDN+'1467593043183-VH7OGUBIPP2E1PR6Q7X6/Pool+Umbrella+copy.jpg?format=1500w',tag:'Complete Pool Care',t:'Pool and spa, dialed in'},
+ {img:CDN+'1467591391824-DZ46DMAXV3ZECM9NNX9L/Filter+clean+copy.jpg?format=1500w',tag:'Bead-Blasting',t:'Filters like new'},
+ {img:CDN+'1472681965709-H4N8G2PEVO5K3OIVX3GE/FB_IMG_1472680785650.jpg?format=1500w',tag:'Owner at Work',t:'Keith Doucette'}
+];
+const words=['Routine Maintenance','One-Time Cleaning','Green Pool Cleanup','Filter Service','Acid Washing','Bead-Blasting','Pool Repair','Free Inspection'];
+const seq=words.map(w=>`<span>${w}<i>✕</i></span>`).join('');
+document.getElementById('marqueeTrack').innerHTML=seq+seq;
+const acc=document.getElementById('accordion'),media=document.getElementById('svcMedia'),count=document.getElementById('svcCount');
+services.forEach((s,i)=>{
+  const d=document.createElement('div');d.className='acc-item'+(i===0?' open':'');
+  d.innerHTML=`<button class="acc-head"><span class="acc-num">0${i+1}</span><span class="acc-title">${s.t}</span><span class="acc-toggle">+</span></button><div class="acc-body"><p>${s.p}</p></div>`;
+  acc.appendChild(d);
+  const im=document.createElement('img');im.src=s.img;im.alt=s.alt;if(i===0)im.className='active';media.appendChild(im);
+});
+function setAcc(i){
+  document.querySelectorAll('.acc-item').forEach((el,j)=>{
+    const body=el.querySelector('.acc-body');
+    if(j===i){el.classList.add('open');body.style.maxHeight=body.scrollHeight+'px';}
+    else{el.classList.remove('open');body.style.maxHeight='0px';}
+  });
+  media.querySelectorAll('img').forEach((im,j)=>im.classList.toggle('active',j===i));
+  count.textContent='0'+(i+1)+' / 06';
+}
+document.querySelectorAll('.acc-head').forEach((h,i)=>{
+  h.addEventListener('click',()=>setAcc(i));
+  h.addEventListener('mouseenter',()=>{if(window.matchMedia('(hover:hover)').matches)setAcc(i);});
+});
+window.addEventListener('load',()=>setAcc(0));
+const stepsEl=document.getElementById('steps');
+stepsData.forEach((s,i)=>{
+  const d=document.createElement('div');d.className='step';
+  d.innerHTML=`<h3><span class="x">0${i+1}.</span> ${s.t}</h3><p>${s.p}</p>`;stepsEl.appendChild(d);
+});
+const rail=document.getElementById('rail');
+gallery.forEach(g=>{
+  const f=document.createElement('figure');
+  f.innerHTML=`<img src="${g.img}" alt="${g.t}" loading="lazy"><figcaption><small>${g.tag}</small><b>${g.t}</b></figcaption>`;
+  rail.appendChild(f);
+});
+document.getElementById('railNext').onclick=()=>rail.scrollBy({left:600,behavior:'smooth'});
+document.getElementById('railPrev').onclick=()=>rail.scrollBy({left:-600,behavior:'smooth'});
+let drag=null;
+rail.addEventListener('pointerdown',e=>{drag={x:e.clientX,l:rail.scrollLeft};rail.setPointerCapture(e.pointerId)});
+rail.addEventListener('pointermove',e=>{if(drag)rail.scrollLeft=drag.l-(e.clientX-drag.x)});
+rail.addEventListener('pointerup',()=>drag=null);
+const bub=document.getElementById('bubbles');
+for(let i=0;i<36;i++){
+  const b=document.createElement('div');b.className='bubble';
+  const s=4+Math.random()*16;
+  b.style.cssText=`left:${Math.random()*100}%;bottom:-40px;width:${s}px;height:${s}px;animation-duration:${7+Math.random()*9}s;animation-delay:${-Math.random()*12}s`;
+  bub.appendChild(b);
+}
+/* reveals and counters run before and outside the guarded GSAP block */
+const revealIO=new IntersectionObserver(entries=>{
+  entries.forEach((en,i)=>{if(en.isIntersecting){en.target.style.transitionDelay=(Math.min(i,4)*70)+'ms';en.target.classList.add('in');revealIO.unobserve(en.target);}});
+},{threshold:.1,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>revealIO.observe(el));
+const countIO=new IntersectionObserver(entries=>{
+  entries.forEach(en=>{
+    if(!en.isIntersecting)return;countIO.unobserve(en.target);
+    const el=en.target,target=parseInt(el.dataset.count,10),t0=performance.now();
+    (function tick(now){const p=Math.min(1,(now-t0)/1900),e=1-Math.pow(1-p,3);
+      el.textContent=Math.round(target*e);if(p<1)requestAnimationFrame(tick);})(t0);
+  });
+},{threshold:.35});
+document.querySelectorAll('[data-count]').forEach(el=>countIO.observe(el));
+window.addEventListener('load',()=>{if(window.ScrollTrigger)ScrollTrigger.refresh();});
+const hasGsap=typeof gsap!=='undefined'&&typeof ScrollTrigger!=='undefined';
+const hasLenis=typeof Lenis!=='undefined';
+if(!hasGsap){document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));}
+if(hasGsap){
+gsap.registerPlugin(ScrollTrigger);
+const lenis=hasLenis?new Lenis({lerp:.09,smoothWheel:true}):null;
+if(lenis){
+lenis.on('scroll',ScrollTrigger.update);
+gsap.ticker.add(t=>lenis.raf(t*1000));
+}
+gsap.ticker.lagSmoothing(0);
+let lastY=0;const header=document.getElementById('header');
+const onScrollPos=(scroll,limit)=>{
+  document.getElementById('progress').style.width=(scroll/limit*100)+'%';
+  if(scroll>lastY&&scroll>240)header.classList.add('hidden');else header.classList.remove('hidden');
+  lastY=scroll;
+};
+if(lenis)lenis.on('scroll',({scroll,limit})=>onScrollPos(scroll,limit));
+window.addEventListener('scroll',()=>onScrollPos(window.scrollY,document.documentElement.scrollHeight-innerHeight),{passive:true});
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+  const id=a.getAttribute('href');if(id.length>1&&document.querySelector(id)){e.preventDefault();(lenis?lenis.scrollTo(id,{offset:-70}):document.querySelector(id).scrollIntoView({behavior:'smooth'}));}
+}));
+document.getElementById('toTop').addEventListener('click',e=>{e.preventDefault();if(lenis)lenis.scrollTo(0);else window.scrollTo({top:0,behavior:'smooth'});});
+gsap.from('#heroContent .wrap',{y:44,opacity:0,duration:1.1,ease:'power3.out',delay:.1});
+const gaugeFill=document.getElementById('gaugeFill'),gaugeRead=document.getElementById('gaugeRead'),wave=document.getElementById('wave');
+const tl=gsap.timeline({scrollTrigger:{trigger:'.hero-pin',start:'top top',end:'+=260%',scrub:1,pin:true,anticipatePin:1,
+  onUpdate:self=>{
+    gaugeRead.textContent=(self.progress*8).toFixed(1)+' FT';
+    gaugeFill.style.width=(self.progress*100)+'%';
+  }}});
+tl.fromTo('#heroSurface img',{scale:1.12},{scale:1.32,ease:'none',duration:1},0)
+  .fromTo('.hero-anim',{y:0,opacity:1},{y:-70,opacity:0,stagger:.05,ease:'none',duration:.28},0)
+  .fromTo('#scrollCue',{opacity:1},{opacity:0,duration:.12},0)
+  .fromTo('#depthbar',{opacity:1},{opacity:0,duration:.1},.86)
+  .fromTo('#heroUnder',{clipPath:'inset(100% 0 0 0)'},{clipPath:'inset(0% 0 0 0)',ease:'none',duration:.55},.18)
+  .fromTo('#heroUnder img',{scale:1.15},{scale:1.02,ease:'none',duration:.8},.18)
+  .fromTo(wave,{bottom:'-72px'},{bottom:'100%',ease:'none',duration:.55},.18)
+  .fromTo('#diveContent',{opacity:0},{opacity:1,duration:.16},.66)
+  .fromTo('#diveContent h2',{y:70,scale:.94},{y:0,scale:1,duration:.2,ease:'none'},.66)
+  .fromTo('.dive-anim',{y:44,opacity:0},{y:0,opacity:1,stagger:.06,duration:.16},.72)
+  .to({},{duration:.14});
+document.querySelectorAll('[data-parallax]').forEach(el=>{
+  gsap.to(el,{y:parseFloat(el.dataset.parallax),ease:'none',scrollTrigger:{trigger:'.collage',start:'top bottom',end:'bottom top',scrub:1}});
+});
+const stepEls=document.querySelectorAll('.step');
+ScrollTrigger.create({trigger:'#steps',start:'top 65%',end:'bottom 55%',scrub:1,
+  onUpdate:self=>{
+    const p=self.progress,idx=Math.min(4,Math.floor(p*5));
+    document.getElementById('tankWater').style.height=(p*100)+'%';
+    document.getElementById('stepFill').style.height=(p*100)+'%';
+    document.getElementById('tankNum').textContent=idx+1;
+    document.getElementById('tankLabel').textContent='Step '+(idx+1)+' of 5';
+    stepEls.forEach((el,j)=>el.classList.toggle('active',j===idx));
+  }});
+} /* end hasGsap */
+const cv=document.getElementById('ripples'),ctx=cv.getContext('2d');let ripples=[];
+function sizeCanvas(){cv.width=cv.offsetWidth;cv.height=cv.offsetHeight;}
+sizeCanvas();window.addEventListener('resize',sizeCanvas);
+cv.parentElement.addEventListener('pointermove',e=>{
+  const r=cv.getBoundingClientRect();
+  ripples.push({x:e.clientX-r.left,y:e.clientY-r.top,r:2,a:.55});
+  if(ripples.length>60)ripples.shift();
+});
+(function draw(t){
+  requestAnimationFrame(draw);
+  const w=cv.width,h=cv.height;if(!w)return;
+  ctx.clearRect(0,0,w,h);
+  ctx.fillStyle='#04101e';ctx.fillRect(0,0,w,h);
+  ctx.globalCompositeOperation='lighter';
+  for(let i=0;i<26;i++){
+    const x=(Math.sin(t*.00021+i*1.7)*.5+.5)*w,y=(Math.cos(t*.00017+i*2.3)*.5+.5)*h;
+    const rg=ctx.createRadialGradient(x,y,0,x,y,150+60*Math.sin(t*.0004+i));
+    rg.addColorStop(0,'rgba(34,211,238,.15)');rg.addColorStop(1,'rgba(34,211,238,0)');
+    ctx.fillStyle=rg;ctx.beginPath();ctx.arc(x,y,220,0,7);ctx.fill();
+  }
+  ripples=ripples.filter(r=>r.a>.01);
+  ripples.forEach(r=>{
+    r.r+=2.4;r.a*=.965;
+    ctx.strokeStyle=`rgba(0,229,255,${r.a})`;ctx.lineWidth=1.6;
+    ctx.beginPath();ctx.ellipse(r.x,r.y,r.r*1.7,r.r,0,0,7);ctx.stroke();
+    ctx.strokeStyle=`rgba(255,255,255,${r.a*.6})`;
+    ctx.beginPath();ctx.ellipse(r.x,r.y,r.r*1.1,r.r*.62,0,0,7);ctx.stroke();
+  });
+  ctx.globalCompositeOperation='source-over';
+})(0);
+</script>
+</body>
+</html>

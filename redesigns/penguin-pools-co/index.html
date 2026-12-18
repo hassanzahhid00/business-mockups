@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Penguin Pools Co. | Nevada County Pool Cleaning &amp; Maintenance</title>
+<meta name="description" content="Family-owned residential pool and hot tub service in Nevada County and Auburn, California. We take care of the pool so you can kick back, relax and stay cool.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0a2a4a; --navy2:#0e3a63; --ice:#e6f4fc; --ice2:#cdeaf8; --sky:#35a7d9; --deep:#1776a8;
+  --orange:#f97316; --orange-soft:#ffedd5; --muted:#4d6a82; --line:rgba(10,42,74,.13); --line-light:rgba(230,244,252,.18);
+  --display:'Quicksand',system-ui,sans-serif; --sans:'Nunito',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:var(--sans);background:var(--navy);color:var(--navy);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+.wrap{width:min(1280px,92vw);margin:0 auto}
+.eyebrow{font-size:12px;font-weight:900;letter-spacing:.3em;text-transform:uppercase;display:inline-flex;align-items:center;gap:10px}
+.eyebrow::before{content:'';width:10px;height:10px;border-radius:50%;background:var(--orange);flex:none}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.05;letter-spacing:-.01em}
+h2{font-size:clamp(38px,5vw,68px)}
+h2 em,h1 em{font-style:normal;color:var(--orange)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:17px 32px;border-radius:999px;font-size:13px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;transition:transform .35s cubic-bezier(.2,.8,.2,1),background .3s;white-space:nowrap}
+.btn:hover{transform:translateY(-3px) rotate(-.5deg)}
+.btn-orange{background:var(--orange);color:#fff}
+.btn-orange:hover{background:#fb8a3c}
+.btn-glass{background:rgba(255,255,255,.14);color:#fff;border:2px solid rgba(255,255,255,.55);backdrop-filter:blur(8px)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-outline{border:2px solid rgba(10,42,74,.35);color:var(--navy)}
+.btn-white{background:#fff;color:var(--navy)}
+.reveal{opacity:0;transform:translateY(44px);transition:opacity 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+#progress{position:fixed;top:0;left:0;height:4px;width:0;background:var(--orange);z-index:200;border-radius:0 4px 4px 0}
+header{position:fixed;top:16px;left:50%;transform:translateX(-50%);width:min(1280px,94vw);z-index:150;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .4s}
+header.hidden{transform:translate(-50%,-135%);opacity:0}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:9px 10px 9px 20px;border-radius:999px;background:rgba(10,42,74,.58);border:1px solid rgba(230,244,252,.28);backdrop-filter:blur(14px);box-shadow:0 18px 50px rgba(4,24,44,.4)}
+.brand{display:flex;align-items:center;gap:12px;color:#fff}
+.brand svg{width:38px;height:38px;flex:none}
+.brand b{font-family:var(--display);font-size:20px;line-height:1.05;display:block}
+.brand span{font-size:10px;font-weight:900;letter-spacing:.28em;text-transform:uppercase;color:#bfe3f5}
+.nav nav{display:flex;gap:32px}
+.nav nav a{color:#eaf6fd;font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+.nav nav a:hover{color:#ffb37a}
+.nav .btn{padding:13px 24px}
+@media(max-width:920px){.nav nav{display:none}}
+/* hero dive, right aligned */
+.hero-pin{position:relative;height:100vh;overflow:hidden;background:var(--navy)}
+.hero-layer{position:absolute;inset:0}
+.hero-layer img{width:100%;height:100%;object-fit:cover}
+#heroSurface img{transform:scale(1.12)}
+.hero-scrim{position:absolute;inset:0;background:linear-gradient(260deg,rgba(10,42,74,.85) 0%,rgba(10,42,74,.45) 48%,rgba(10,42,74,.06) 78%),linear-gradient(to top,rgba(10,42,74,.7),transparent 45%)}
+#heroUnder{clip-path:inset(100% 0 0 0);will-change:clip-path}
+#heroUnder img{transform:scale(1.15);object-position:50% 60%}
+.under-scrim{position:absolute;inset:0;background:linear-gradient(to top,rgba(8,44,74,.78),rgba(8,44,74,.12) 55%,rgba(8,44,74,.28))}
+#wave{position:absolute;left:0;width:100%;height:70px;bottom:-72px;pointer-events:none;z-index:5}
+.bubble{position:absolute;border:2px solid rgba(255,255,255,.6);border-radius:50%;background:rgba(255,255,255,.07);animation:rise linear infinite;pointer-events:none}
+@keyframes rise{0%{transform:translateY(0) translateX(0);opacity:0}12%{opacity:.95}88%{opacity:.7}100%{transform:translateY(-105vh) translateX(-24px);opacity:0}}
+.hero-content{position:absolute;inset:0;z-index:6;display:flex;align-items:center;padding:128px 0 96px}
+.hero-content .wrap{color:#fff;text-align:right}
+.hero-content .eyebrow{color:#ffd9b8;flex-direction:row-reverse}
+.hero-content h1{font-size:clamp(44px,6.4vw,96px);max-width:12ch;margin:20px 0 18px auto}
+.hero-sub{font-size:clamp(16px,1.5vw,20px);line-height:1.65;max-width:50ch;margin-left:auto;color:rgba(255,255,255,.92);font-weight:600}
+.hero-ctas{display:flex;gap:16px;margin-top:28px;flex-wrap:wrap;justify-content:flex-end}
+.stay-cool{margin-top:22px;display:inline-flex;align-items:center;gap:12px;padding:11px 20px;border-radius:999px;background:rgba(10,42,74,.55);border:2px solid rgba(249,115,22,.65);backdrop-filter:blur(8px);font-size:12.5px;font-weight:800;letter-spacing:.05em;color:#ffe4c7}
+.dive-content{position:absolute;inset:0;z-index:7;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;opacity:0;padding:0 6vw}
+.dive-content svg{width:92px;height:92px;margin-bottom:6px;animation:waddle 2.6s ease-in-out infinite}
+@keyframes waddle{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg) translateY(-5px)}}
+.dive-content h2{font-size:clamp(72px,13vw,190px);color:#fff}
+.dive-content p{font-size:clamp(16px,1.6vw,21px);max-width:56ch;line-height:1.65;color:rgba(255,255,255,.94);margin:16px 0 32px;font-weight:600}
+.scroll-cue{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);z-index:8;color:#fff;text-align:center;font-size:11px;font-weight:900;letter-spacing:.32em;text-transform:uppercase}
+.mouse{width:26px;height:42px;border:2px solid rgba(255,255,255,.8);border-radius:14px;margin:0 auto 12px;position:relative}
+.mouse::after{content:'';position:absolute;left:50%;top:8px;width:4px;height:9px;margin-left:-2px;border-radius:3px;background:var(--orange);animation:cue 1.9s ease-in-out infinite}
+@keyframes cue{0%,100%{transform:translateY(0);opacity:1}55%{transform:translateY(13px);opacity:.15}}
+.gauge{position:absolute;right:44px;top:50%;transform:translateY(-50%);height:56vh;z-index:9;display:flex;flex-direction:column;align-items:center;color:#fff}
+.gauge .g-label{writing-mode:vertical-rl;font-size:10px;font-weight:900;letter-spacing:.4em;text-transform:uppercase;opacity:.9}
+.gauge .g-track{position:relative;flex:1;width:2px;border-radius:2px;background:rgba(255,255,255,.45);margin:16px 0}
+.gauge .g-dot{position:absolute;left:50%;top:0;width:13px;height:13px;border-radius:50%;background:var(--orange);transform:translate(-50%,-50%);box-shadow:0 0 18px 5px rgba(249,115,22,.75)}
+.gauge .g-read{position:absolute;right:20px;top:0;transform:translateY(-50%);background:var(--orange);color:#fff;padding:6px 13px;border-radius:999px;font-size:11.5px;font-weight:900;letter-spacing:.1em;white-space:nowrap;box-shadow:0 10px 26px rgba(249,115,22,.5)}
+@media(max-width:760px){.gauge{display:none}}
+@media(max-height:820px) and (min-width:761px){
+  .hero-content{padding:112px 0 76px}
+  .hero-content h1{font-size:clamp(40px,5.2vw,72px);margin:14px 0 12px auto}
+  .hero-sub{font-size:16px;line-height:1.55}
+  .hero-ctas{margin-top:20px}.stay-cool{margin-top:16px;padding:9px 16px}
+  .btn{padding:14px 26px}
+}
+.marquee{background:var(--navy2);overflow:hidden;padding:24px 0}
+.marquee-track{display:flex;width:max-content;animation:scrollx 28s linear infinite}
+.marquee span{font-family:var(--display);font-weight:700;font-size:clamp(22px,2.5vw,34px);color:var(--ice);padding:0 24px;white-space:nowrap;display:flex;align-items:center;gap:48px}
+.marquee i{width:11px;height:11px;border:3px solid var(--orange);border-radius:50%;flex:none}
+@keyframes scrollx{to{transform:translateX(-50%)}}
+section{padding:clamp(86px,9.5vw,132px) 0;position:relative}
+.wave-div{display:block;width:100%;height:64px;margin-bottom:-1px}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:58px;flex-wrap:wrap}
+.sec-head p{max-width:44ch;line-height:1.7;font-size:16.5px;font-weight:600}
+.dark{background:var(--navy);color:var(--ice)}
+.dark .sec-head p{color:rgba(230,244,252,.78)}
+/* services cards grid */
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.svc-card{border-radius:34px;padding:34px 28px 30px;min-height:250px;display:flex;flex-direction:column;transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s}
+.svc-card:hover{transform:translateY(-10px) rotate(-.6deg);box-shadow:0 28px 55px rgba(4,24,44,.35)}
+.svc-card:nth-child(odd){background:var(--ice);color:var(--navy)}
+.svc-card:nth-child(even){background:#fff;color:var(--navy)}
+.svc-card:nth-child(3n){background:var(--orange-soft)}
+.svc-num{width:52px;height:52px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:19px;margin-bottom:auto}
+.svc-card:nth-child(3n) .svc-num{background:var(--orange)}
+.svc-card h3{font-size:24px;margin:26px 0 10px}
+.svc-card p{line-height:1.65;color:var(--muted);font-weight:600;font-size:15px}
+@media(max-width:1080px){.svc-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.svc-grid{grid-template-columns:1fr}.svc-card{min-height:0}}
+/* about */
+.about{background:#fff}
+.about .eyebrow{color:var(--deep)}
+.about-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:70px;align-items:center}
+.about h2{margin:20px 0 24px}
+.about p{line-height:1.8;color:#33526e;font-size:17px;font-weight:600;margin-bottom:18px}
+.checks{list-style:none;margin:26px 0 36px;display:grid;grid-template-columns:1fr 1fr;gap:14px 26px}
+.checks li{display:flex;gap:12px;align-items:center;font-weight:800;font-size:15.5px}
+.checks li::before{content:'✓';width:27px;height:27px;flex:none;border-radius:50%;background:var(--sky);color:#fff;display:grid;place-items:center;font-size:13px}
+.about-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.collage{position:relative;min-height:620px}
+.collage img{position:absolute;object-fit:cover;box-shadow:0 30px 65px rgba(10,42,74,.26)}
+.collage .c1{width:72%;height:70%;left:0;top:0;border-radius:44px}
+.collage .c2{width:54%;height:54%;right:0;top:20%;border-radius:50% 50% 44px 44px}
+.collage .c3{width:44%;height:40%;left:10%;bottom:0;border-radius:44px 44px 50% 50%}
+.badge{position:absolute;right:4%;bottom:2%;width:176px;height:176px;z-index:4}
+.badge .disc{position:absolute;inset:0;border-radius:50%;background:var(--orange);box-shadow:0 24px 50px rgba(249,115,22,.45)}
+.badge svg.ring{position:absolute;inset:0;animation:spin 18s linear infinite}
+.badge svg.ring text{font-size:12px;font-weight:900;letter-spacing:.22em;fill:#fff;text-transform:uppercase;font-family:var(--sans)}
+.badge .core{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.badge .core svg{width:72px;height:72px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:960px){.about-grid{grid-template-columns:1fr}.collage{min-height:470px}}
+/* stats as ice bubbles */
+.stats{background:#fff;padding-top:0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.stat{background:var(--ice);border-radius:38px;padding:42px 30px;text-align:center}
+.stat:nth-child(even){background:var(--orange-soft)}
+.stat b{font-family:var(--display);font-size:clamp(44px,4.6vw,68px);font-weight:700;color:var(--navy2);display:block;line-height:1}
+.stat b em{font-style:normal;color:var(--orange)}
+.stat>span{display:block;margin-top:13px;font-size:11.5px;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);line-height:1.7}
+@media(max-width:860px){.stats-grid{grid-template-columns:1fr 1fr}}
+/* testimonial */
+.quote-sec{background:var(--ice)}
+.quote-card{max-width:920px;margin:0 auto;background:#fff;border-radius:48px;padding:clamp(40px,6vw,72px);text-align:center;box-shadow:0 34px 80px rgba(10,42,74,.14);position:relative}
+.quote-card svg{width:64px;height:64px;margin:0 auto 8px}
+.stars{color:var(--orange);font-size:24px;letter-spacing:8px;margin-bottom:20px}
+.quote-card blockquote{font-family:var(--display);font-size:clamp(24px,3.2vw,38px);font-weight:600;line-height:1.4;color:var(--navy)}
+.quote-card cite{display:block;margin-top:26px;font-style:normal;font-weight:900;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:var(--deep)}
+.logo-badge{height:150px;width:auto;margin:38px auto 0;border-radius:50%}
+/* process */
+.process-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:start}
+.tank-wrap{position:sticky;top:120px}
+.tank{margin-top:42px;width:min(340px,82%);height:380px;border:3px solid rgba(230,244,252,.4);border-top:0;border-radius:0 0 90px 90px;position:relative;overflow:hidden;background:rgba(255,255,255,.04)}
+.tank-water{position:absolute;left:0;right:0;bottom:0;height:0%;background:linear-gradient(to top,#0f6ea8,#4fc3ee)}
+.tank-water::before{content:'';position:absolute;top:-14px;left:-10%;width:120%;height:22px;background:radial-gradient(ellipse 60px 14px at 30px 12px,#4fc3ee 60%,transparent 61%),radial-gradient(ellipse 60px 14px at 110px 12px,#4fc3ee 60%,transparent 61%);background-size:140px 22px;animation:slosh 3.2s ease-in-out infinite alternate}
+@keyframes slosh{from{transform:translateX(-16px)}to{transform:translateX(16px)}}
+.tank-num{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2;color:#fff}
+.tank-num b{font-family:var(--display);font-size:104px;font-weight:700;line-height:1;text-shadow:0 6px 30px rgba(0,0,0,.35)}
+.tank-num span{font-size:11px;font-weight:900;letter-spacing:.32em;text-transform:uppercase;margin-top:10px}
+.steps{position:relative;padding-left:56px}
+.steps::before{content:'';position:absolute;left:10px;top:8px;bottom:8px;width:3px;border-radius:3px;background:rgba(230,244,252,.16)}
+#stepFill{position:absolute;left:10px;top:8px;width:3px;height:0;border-radius:3px;background:var(--orange)}
+.step{position:relative;padding:32px 0;opacity:.35;transition:opacity .5s}
+.step::before{content:'';position:absolute;left:-57px;top:50px;width:21px;height:21px;border-radius:50%;border:3px solid rgba(230,244,252,.45);background:var(--navy);transition:background .4s,border-color .4s}
+.step.active{opacity:1}
+.step.active::before{background:var(--orange);border-color:var(--orange)}
+.step h3{font-size:clamp(29px,3.1vw,42px);margin-bottom:11px}
+.step h3 em{font-style:normal;color:var(--orange)}
+.step p{line-height:1.75;color:rgba(230,244,252,.78);max-width:54ch;font-size:16.5px;font-weight:600}
+@media(max-width:960px){.process-grid{grid-template-columns:1fr}.tank-wrap{position:relative;top:0}}
+/* gallery */
+.gallery{background:#fff;overflow:hidden}
+.gallery .eyebrow{color:var(--deep)}
+.rail{display:flex;gap:26px;overflow-x:auto;padding:10px 4vw 84px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.rail figure{flex:none;width:min(540px,82vw);border-radius:42px;overflow:hidden;position:relative;aspect-ratio:4/3}
+.rail figure:nth-child(even){transform:translateY(44px)}
+.rail img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.rail figure:hover img{transform:scale(1.07)}
+.rail figcaption{position:absolute;left:0;right:0;bottom:0;padding:70px 30px 26px;background:linear-gradient(to top,rgba(10,42,74,.88),transparent);color:#fff}
+.rail figcaption small{font-size:11px;font-weight:900;letter-spacing:.28em;text-transform:uppercase;color:#ffc79a}
+.rail figcaption b{display:block;font-family:var(--display);font-size:28px;font-weight:700;margin-top:6px}
+.arrows{display:flex;gap:12px}
+.arrows button{width:58px;height:58px;border-radius:50%;border:2px solid rgba(10,42,74,.3);background:transparent;font-size:20px;cursor:pointer;transition:background .3s,color .3s}
+.arrows button:hover{background:var(--navy);color:#fff}
+/* cta */
+.cta{position:relative;background:#082c4e;color:#fff;text-align:center;overflow:hidden}
+#ripples{position:absolute;inset:0;width:100%;height:100%}
+.cta .wrap{position:relative;z-index:2}
+.cta .eyebrow{justify-content:center;color:#ffd9b8}
+.cta .eyebrow::after{content:'';width:10px;height:10px;border-radius:50%;background:var(--orange)}
+.cta h2{font-size:clamp(52px,7.6vw,112px);margin:24px 0 20px}
+.cta p{max-width:58ch;margin:0 auto;line-height:1.75;color:rgba(255,255,255,.88);font-size:17px;font-weight:600}
+.cta .hero-ctas{justify-content:center}
+.ripple-note{margin-top:32px;font-size:11px;font-weight:900;letter-spacing:.32em;text-transform:uppercase;color:rgba(255,255,255,.62)}
+.contact-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:76px;text-align:left}
+.card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:32px;padding:28px;backdrop-filter:blur(6px)}
+.card small{font-size:11px;font-weight:900;letter-spacing:.28em;text-transform:uppercase;color:#ffb37a}
+.card b{display:block;font-family:var(--display);font-size:22px;font-weight:700;margin-top:12px;line-height:1.35}
+.card span{display:block;margin-top:8px;color:rgba(255,255,255,.78);line-height:1.6;font-size:14.5px;font-weight:600}
+@media(max-width:960px){.contact-cards{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.contact-cards{grid-template-columns:1fr}}
+footer{background:#051e38;color:var(--ice);padding:86px 0 40px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:50px}
+footer p{color:rgba(230,244,252,.68);line-height:1.75;margin-top:20px;max-width:38ch;font-size:15px;font-weight:600}
+footer h4{font-size:11px;font-weight:900;letter-spacing:.28em;text-transform:uppercase;color:#ffb37a;margin-bottom:20px}
+footer ul{list-style:none}
+footer li{margin-bottom:12px;font-weight:600}
+footer li a{color:rgba(230,244,252,.85);font-size:15px}
+footer li a:hover{color:#ffb37a}
+.foot-logo{height:104px;width:auto;border-radius:50%}
+.foot-base{margin-top:66px;padding-top:26px;border-top:1px solid var(--line-light);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:rgba(230,244,252,.58);font-weight:600}
+.foot-base a{font-weight:900;letter-spacing:.22em;text-transform:uppercase;font-size:11px;color:#fff}
+.concept{margin-top:15px;font-size:12px;color:rgba(230,244,252,.42);font-weight:600}
+@media(max-width:960px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){
+  section{padding:70px 0}
+  header{top:10px;width:94vw}
+  .nav{padding:8px 8px 8px 14px;gap:12px}
+  .brand b{font-size:16px}.brand svg{width:30px;height:30px}
+  .nav .btn{padding:11px 15px;font-size:11px;letter-spacing:.08em}
+  .hero-content{padding:104px 0 84px;align-items:flex-end}
+  .hero-content .wrap{text-align:left}
+  .hero-content .eyebrow{flex-direction:row}
+  .hero-content h1{font-size:clamp(40px,11.5vw,56px);max-width:11ch;margin-left:0}
+  .hero-sub{font-size:15.5px;line-height:1.6;margin-left:0}
+  .hero-ctas{justify-content:flex-start;gap:12px}
+  .hero-ctas .btn{padding:15px 22px;font-size:12px}
+  .stay-cool{font-size:11.5px;line-height:1.5;border-radius:20px;max-width:94%}
+  .dive-content h2{font-size:clamp(60px,19vw,104px)}
+  .dive-content p{font-size:15.5px}
+  .scroll-cue{bottom:16px;font-size:10px}
+  .mouse{width:22px;height:36px}
+  h2{font-size:clamp(34px,9.5vw,48px)}
+  .sec-head{margin-bottom:38px;gap:18px}
+  .checks{grid-template-columns:1fr}
+  .collage{min-height:420px}
+  .badge{width:138px;height:138px}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .stat{padding:32px 18px}
+  .tank{height:300px;width:min(300px,86%)}
+  .tank-num b{font-size:78px}
+  .steps{padding-left:42px}
+  .step::before{left:-43px}
+  .rail figure{width:84vw}
+  .rail figcaption b{font-size:23px}
+  .cta h2{font-size:clamp(46px,13vw,72px)}
+  .contact-cards{margin-top:50px}
+  .foot-grid{grid-template-columns:1fr;gap:34px}
+  .marquee span{font-size:21px;padding:0 16px;gap:32px}
+  .wave-div{height:38px}
+}
+.pdf-hero{display:none}
+@media print{
+  header,#progress,.gauge,.scroll-cue,.marquee,.arrows,#ripples,.wave-div{display:none!important}
+  .hero-pin{display:none!important}
+  .pdf-hero{display:block;position:relative;height:92vh;overflow:hidden}
+  .pdf-hero img{width:100%;height:100%;object-fit:cover}
+  .reveal{opacity:1!important;transform:none!important}
+  .rail{flex-wrap:wrap;overflow:visible}
+  .rail figure{transform:none!important}
+  section{padding:50px 0}
+  *{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<header id="header">
+  <div class="nav">
+    <a class="brand" href="#top" aria-label="Penguin Pools Co.">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="34" rx="17" ry="24" fill="#0a2a4a"/><ellipse cx="32" cy="40" rx="10.5" ry="16" fill="#fff"/><circle cx="26.5" cy="20" r="2.6" fill="#fff"/><circle cx="37.5" cy="20" r="2.6" fill="#fff"/><path d="M28 25 L36 25 L32 30 Z" fill="#f97316"/><ellipse cx="14" cy="38" rx="5" ry="13" fill="#0a2a4a" transform="rotate(14 14 38)"/><ellipse cx="50" cy="38" rx="5" ry="13" fill="#0a2a4a" transform="rotate(-14 50 38)"/><ellipse cx="25" cy="59" rx="6" ry="3" fill="#f97316"/><ellipse cx="39" cy="59" rx="6" ry="3" fill="#f97316"/></svg>
+      <span style="letter-spacing:0;text-transform:none"><b>Penguin Pools Co.</b><span>Stay cool</span></span>
+    </a>
+    <nav>
+      <a href="#services">Services</a><a href="#about">About</a><a href="#process">Process</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-orange" href="tel:+15304437627">(530) 443-7627</a>
+  </div>
+</header>
+
+<div class="hero-pin" id="top">
+  <div class="hero-layer" id="heroSurface">
+    <img src="https://images.squarespace-cdn.com/content/v1/60060ffce8c063189b6d9f70/1615699204030-ZX1TPIP3BFT0R2D3QX0Q/IMG_1265.jpeg?format=2000w" alt="Crystal clear pool water cared for by Penguin Pools">
+    <div class="hero-scrim"></div>
+  </div>
+  <div class="hero-layer" id="heroUnder">
+    <img src="https://images.squarespace-cdn.com/content/v1/60060ffce8c063189b6d9f70/1614826674758-LL77ODWU8WMZJ51BB8O5/jubeo-hernandez-ZmWLGkPe1Sg-unsplash.jpg?format=2000w" alt="A float ring drifting on bright pool water">
+    <div class="under-scrim"></div>
+    <div id="bubbles"></div>
+  </div>
+  <svg id="wave" viewBox="0 0 1440 70" preserveAspectRatio="none"><path id="wavePath" fill="rgba(79,195,238,0)" d="M0,40 C240,10 480,70 720,40 C960,10 1200,70 1440,40 L1440,70 L0,70 Z"/></svg>
+  <div class="hero-content" id="heroContent">
+    <div class="wrap">
+      <div class="eyebrow hero-anim">Pool &amp; Hot Tub Service · Nevada County &amp; Auburn</div>
+      <h1 class="hero-anim">We take care of the pool. <em>You stay cool.</em></h1>
+      <p class="hero-sub hero-anim">Your local family-owned pool and hot tub service provider. Kick back, relax and enjoy your pool, we will handle the cleaning, chemistry and repairs.</p>
+      <div class="hero-ctas hero-anim">
+        <a class="btn btn-orange" href="#contact">Schedule a Service →</a>
+        <a class="btn btn-glass" href="#services">See Services</a>
+      </div>
+      <div class="stay-cool hero-anim">Service your family can count on, serving Nevada County &amp; Auburn</div>
+    </div>
+  </div>
+  <div class="dive-content" id="diveContent">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="34" rx="17" ry="24" fill="#0a2a4a"/><ellipse cx="32" cy="40" rx="10.5" ry="16" fill="#fff"/><circle cx="26.5" cy="20" r="2.6" fill="#fff"/><circle cx="37.5" cy="20" r="2.6" fill="#fff"/><path d="M28 25 L36 25 L32 30 Z" fill="#f97316"/><ellipse cx="14" cy="38" rx="5" ry="13" fill="#0a2a4a" transform="rotate(14 14 38)"/><ellipse cx="50" cy="38" rx="5" ry="13" fill="#0a2a4a" transform="rotate(-14 50 38)"/><ellipse cx="25" cy="59" rx="6" ry="3" fill="#f97316"/><ellipse cx="39" cy="59" rx="6" ry="3" fill="#f97316"/></svg>
+    <h2>Waddle <em>in.</em></h2>
+    <p class="dive-anim">Cleaning, chemistry, filters, equipment and algae, handled on every visit so the water is always ready when you are.</p>
+    <div class="hero-ctas dive-anim" style="justify-content:center;margin-top:0">
+      <a class="btn btn-white" href="#services">Explore Services →</a>
+      <a class="btn btn-glass" href="tel:+15304437627">Call (530) 443-7627</a>
+    </div>
+  </div>
+  <div class="scroll-cue" id="scrollCue"><div class="mouse"></div>Scroll to dive in</div>
+  <div class="gauge" id="gauge">
+    <span class="g-label">Surface</span>
+    <div class="g-track"><div class="g-dot" id="gaugeDot"></div><div class="g-read" id="gaugeRead">0.0 FT</div></div>
+    <span class="g-label">8 FT</span>
+  </div>
+</div>
+<div class="pdf-hero"><img src="https://images.squarespace-cdn.com/content/v1/60060ffce8c063189b6d9f70/1615699204030-ZX1TPIP3BFT0R2D3QX0Q/IMG_1265.jpeg?format=2000w" alt=""></div>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack"></div></div>
+
+<section class="dark" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal" style="color:#ffd9b8">What We Do</div>
+        <h2 class="reveal" style="margin-top:18px">Eight ways we keep it <em>crystal clear.</em></h2>
+      </div>
+      <p class="reveal">Residential pool cleaning services that cover the whole checklist on every visit, from chemistry to baskets.</p>
+    </div>
+    <div class="svc-grid" id="svcGrid"></div>
+  </div>
+</section>
+<svg class="wave-div" viewBox="0 0 1440 64" preserveAspectRatio="none" style="background:#fff"><path d="M0,0 L1440,0 L1440,18 C1200,58 960,6 720,34 C480,62 240,10 0,42 Z" fill="#0a2a4a"/></svg>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="eyebrow reveal">Welcome to Penguin Pools</div>
+      <h2 class="reveal">Your local, family-owned <em>pool people.</em></h2>
+      <p class="reveal">Here at Penguin Pools Co. it is our priority for you to sit back and relax at your pool. Let us take care of the pool so that you can enjoy it.</p>
+      <p class="reveal">We are a family-owned pool and hot tub service provider serving Nevada County and Auburn, and we treat every backyard like it is our own. Service your family can count on.</p>
+      <ul class="checks reveal">
+        <li>Family-owned and local</li>
+        <li>Pools and hot tubs</li>
+        <li>Cleaning and repairs</li>
+        <li>Nevada County &amp; Auburn</li>
+      </ul>
+      <div class="about-ctas reveal">
+        <a class="btn btn-navy" href="#contact">Schedule a Service →</a>
+        <a class="btn btn-outline" href="tel:+15304437627">Call (530) 443-7627</a>
+      </div>
+    </div>
+    <div class="collage reveal">
+      <img class="c1" data-parallax="-30" src="https://images.squarespace-cdn.com/content/v1/60060ffce8c063189b6d9f70/bea7849a-1fb5-4df8-9e2a-92543a1dacc4/IMG_1190.jpeg?format=1200w" alt="Rock waterfall pool kept clear by Penguin Pools">
+      <img class="c2" data-parallax="40" src="https://images.squarespace-cdn.com/content/v1/60060ffce8c063189b6d9f70/3f4f3784-b5db-410d-ab69-1b772e134a28/1T1A3690.jpeg?format=1200w" alt="The Penguin Pools family">
+      <img class="c3" data-parallax="-18" src="https://images.squarespace-cdn.com/content/v1/60060ffce8c063189b6d9f70/ee54a235-8590-4b66-80a5-9cdca9f3cd45/unnamed-3.jpg?format=1200w" alt="Waterfall pool among the pines">
+      <div class="badge" aria-hidden="true">
+        <div class="disc"></div>
+        <svg class="ring" viewBox="0 0 176 176"><defs><path id="ringPath" d="M88,88 m-66,0 a66,66 0 1,1 132,0 a66,66 0 1,1 -132,0"/></defs><text><textPath href="#ringPath">Stay cool · Penguin Pools Co. · Stay cool · </textPath></text></svg>
+        <div class="core"><svg viewBox="0 0 64 64"><ellipse cx="32" cy="34" rx="17" ry="24" fill="#0a2a4a"/><ellipse cx="32" cy="40" rx="10.5" ry="16" fill="#fff"/><circle cx="26.5" cy="20" r="2.6" fill="#fff"/><circle cx="37.5" cy="20" r="2.6" fill="#fff"/><path d="M28 25 L36 25 L32 30 Z" fill="#fff"/><ellipse cx="14" cy="38" rx="5" ry="13" fill="#0a2a4a" transform="rotate(14 14 38)"/><ellipse cx="50" cy="38" rx="5" ry="13" fill="#0a2a4a" transform="rotate(-14 50 38)"/><ellipse cx="25" cy="59" rx="6" ry="3" fill="#0a2a4a"/><ellipse cx="39" cy="59" rx="6" ry="3" fill="#0a2a4a"/></svg></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="wrap stats-grid">
+    <div class="stat reveal"><b><span data-count="8">0</span></b><span>Services covered on our cleaning checklist</span></div>
+    <div class="stat reveal"><b><span data-count="2">0</span></b><span>Areas served, Nevada County and Auburn</span></div>
+    <div class="stat reveal"><b><span data-count="1">0</span></b><span>Family behind every visit</span></div>
+    <div class="stat reveal"><b><span data-count="100">0</span><em>%</em></b><span>Kick back, relax and stay cool</span></div>
+  </div>
+</section>
+<svg class="wave-div" viewBox="0 0 1440 64" preserveAspectRatio="none" style="background:#e6f4fc"><path d="M0,0 L1440,0 L1440,30 C1180,4 940,58 700,30 C460,2 220,54 0,22 Z" fill="#ffffff"/></svg>
+
+<section class="quote-sec">
+  <div class="wrap">
+    <div class="quote-card reveal">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="34" rx="17" ry="24" fill="#0a2a4a"/><ellipse cx="32" cy="40" rx="10.5" ry="16" fill="#fff"/><circle cx="26.5" cy="20" r="2.6" fill="#fff"/><circle cx="37.5" cy="20" r="2.6" fill="#fff"/><path d="M28 25 L36 25 L32 30 Z" fill="#f97316"/><ellipse cx="14" cy="38" rx="5" ry="13" fill="#0a2a4a" transform="rotate(14 14 38)"/><ellipse cx="50" cy="38" rx="5" ry="13" fill="#0a2a4a" transform="rotate(-14 50 38)"/><ellipse cx="25" cy="59" rx="6" ry="3" fill="#f97316"/><ellipse cx="39" cy="59" rx="6" ry="3" fill="#f97316"/></svg>
+      <div class="stars" aria-hidden="true">★★★★★</div>
+      <blockquote>James is so friendly and reliable. We have been able to fully trust and rely on the maintenance and even major repairs our pool has needed. It is so worth the money to have him onboard.</blockquote>
+      <cite>Spring F. · Penguin Pools customer</cite>
+      <img class="logo-badge" src="https://images.squarespace-cdn.com/content/v1/60060ffce8c063189b6d9f70/1615699460049-O316L7UJFPW32AJ7N4EN/penguin-01.png?format=500w" alt="Penguin Pools, stay cool, quality pool services">
+    </div>
+  </div>
+</section>
+<svg class="wave-div" viewBox="0 0 1440 64" preserveAspectRatio="none" style="background:#0a2a4a"><path d="M0,0 L1440,0 L1440,18 C1200,58 960,6 720,34 C480,62 240,10 0,42 Z" fill="#e6f4fc"/></svg>
+
+<section class="dark" id="process">
+  <div class="wrap process-grid">
+    <div class="tank-wrap">
+      <div class="eyebrow reveal" style="color:#ffd9b8">Every Visit</div>
+      <h2 class="reveal" style="margin-top:18px">From test kit to <em>toe dip.</em></h2>
+      <div class="tank" aria-hidden="true">
+        <div class="tank-water" id="tankWater"></div>
+        <div class="tank-num"><b id="tankNum">1</b><span id="tankLabel">Step 1 of 5</span></div>
+      </div>
+    </div>
+    <div class="steps" id="steps"><div id="stepFill"></div></div>
+  </div>
+</section>
+<svg class="wave-div" viewBox="0 0 1440 64" preserveAspectRatio="none" style="background:#ffffff"><path d="M0,0 L1440,0 L1440,30 C1180,4 940,58 700,30 C460,2 220,54 0,22 Z" fill="#0a2a4a"/></svg>
+
+<section class="gallery" id="gallery">
+  <div class="wrap sec-head" style="margin-bottom:42px">
+    <div>
+      <div class="eyebrow reveal">Pools We Care For</div>
+      <h2 class="reveal" style="margin-top:18px">Clear water, <em>happy penguins.</em></h2>
+    </div>
+    <div class="arrows reveal">
+      <button id="railPrev" aria-label="Previous">←</button>
+      <button id="railNext" aria-label="Next">→</button>
+    </div>
+  </div>
+  <div class="rail" id="rail"></div>
+</section>
+
+<section class="cta" id="contact">
+  <canvas id="ripples"></canvas>
+  <div class="wrap">
+    <div class="eyebrow reveal">Schedule a Service</div>
+    <h2 class="reveal">Ready to <em>stay cool?</em></h2>
+    <p class="reveal">Penguin Pools is here to help. Whether you need to schedule a pool cleaning or have questions about your pool, please reach out.</p>
+    <div class="hero-ctas reveal">
+      <a class="btn btn-orange" href="tel:+15304437627">Call (530) 443-7627 →</a>
+      <a class="btn btn-glass" href="mailto:penguinpoolsco@gmail.com">penguinpoolsco@gmail.com</a>
+    </div>
+    <div class="ripple-note reveal">Touch the water, it ripples</div>
+    <div class="contact-cards">
+      <div class="card reveal"><small>Service</small><b>Pool &amp; hot tub care</b><span>Residential cleaning, chemistry, filters, equipment and algae control.</span></div>
+      <div class="card reveal"><small>Service Area</small><b>Nevada County &amp; Auburn</b><span>Local family-owned service across the foothills.</span></div>
+      <div class="card reveal"><small>Call Today</small><b>(530) 443-7627</b><span>Schedule a cleaning or ask us about your pool.</span></div>
+      <div class="card reveal"><small>Email</small><b>penguinpoolsco@gmail.com</b><span>Send a note and we will get back to you.</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <img class="foot-logo" src="https://images.squarespace-cdn.com/content/v1/60060ffce8c063189b6d9f70/1615699460049-O316L7UJFPW32AJ7N4EN/penguin-01.png?format=500w" alt="Penguin Pools logo">
+        <p>Family-owned residential pool and hot tub service in Nevada County and Auburn. We take care of the pool so you can kick back, relax and stay cool.</p>
+      </div>
+      <div><h4>Services</h4><ul><li><a href="#services">Chemistry Balancing</a></li><li><a href="#services">Cleaning &amp; Vacuuming</a></li><li><a href="#services">Filter Cleaning</a></li><li><a href="#services">Equipment Repair</a></li></ul></div>
+      <div><h4>Explore</h4><ul><li><a href="#about">About</a></li><li><a href="#process">Process</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h4>Get in Touch</h4><ul><li><a href="tel:+15304437627">(530) 443-7627</a></li><li><a href="mailto:penguinpoolsco@gmail.com">penguinpoolsco@gmail.com</a></li><li>Serving Nevada County &amp; Auburn, CA</li></ul></div>
+    </div>
+    <div class="foot-base">
+      <span>© Penguin Pools Co. All rights reserved.</span>
+      <a href="#top" id="toTop">Back to surface ↑</a>
+    </div>
+    <div class="concept">Concept homepage design prepared for Penguin Pools Co.</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script>
+const CDN='https://images.squarespace-cdn.com/content/v1/60060ffce8c063189b6d9f70/';
+const services=[
+ {t:'Chemistry Balancing',p:'Water chemistry testing and balancing on every visit, so the water is safe, clear and comfortable.'},
+ {t:'Vacuuming & Cleaning',p:'Pool and spa vacuuming and cleaning that lifts out the dirt hiding on the floor and steps.'},
+ {t:'Brushing & Skimming',p:'Pool brushing and skimming to keep walls, tiles and the surface free of debris.'},
+ {t:'Filter Cleaning',p:'Clean filters keep circulation strong and the water sparkling between visits.'},
+ {t:'Equipment Repair',p:'Equipment repair and installation, from pumps and filters to the parts that keep it all running.'},
+ {t:'Algae Control',p:'Algae prevention and removal, so green never gets a chance to move in.'},
+ {t:'Baskets Emptied',p:'We clean out skimmer and pump baskets so flow stays strong and equipment lasts.'},
+ {t:'Stain & Scale Prevention',p:'Stain and scale prevention that protects your finish and keeps it looking new.'}
+];
+const stepsData=[
+ {t:'Test',p:'We start with water chemistry testing, checking exactly what your pool needs that day.'},
+ {t:'Skim & Brush',p:'Skimming the surface and brushing walls and steps loosens everything clinging on.'},
+ {t:'Vacuum',p:'Pool and spa vacuuming pulls out the settled dirt for a clean floor underfoot.'},
+ {t:'Filters & Baskets',p:'Filters cleaned and skimmer and pump baskets emptied, so circulation stays strong.'},
+ {t:'Balance & Protect',p:'Chemistry balanced, algae and scale kept at bay. All that is left is your toe dip.'}
+];
+const gallery=[
+ {img:CDN+'bea7849a-1fb5-4df8-9e2a-92543a1dacc4/IMG_1190.jpeg?format=1500w',tag:'Rock Waterfall',t:'Foothill pools, kept clear'},
+ {img:CDN+'1615699204030-ZX1TPIP3BFT0R2D3QX0Q/IMG_1265.jpeg?format=1500w',tag:'Crystal Clear',t:'Steps you can see through'},
+ {img:CDN+'ee54a235-8590-4b66-80a5-9cdca9f3cd45/unnamed-3.jpg?format=1500w',tag:'Among the Pines',t:'Waterfalls without the worry'},
+ {img:CDN+'1614826674758-LL77ODWU8WMZJ51BB8O5/jubeo-hernandez-ZmWLGkPe1Sg-unsplash.jpg?format=1500w',tag:'Stay Cool',t:'Float first, chores never'},
+ {img:CDN+'3f4f3784-b5db-410d-ab69-1b772e134a28/1T1A3690.jpeg?format=1500w',tag:'Family Owned',t:'The family behind the service'}
+];
+const words=['Pool Cleaning','Chemistry Balancing','Filter Cleaning','Equipment Repair','Algae Removal','Hot Tub Service','Stay Cool'];
+const seq=words.map(w=>`<span>${w}<i></i></span>`).join('');
+document.getElementById('marqueeTrack').innerHTML=seq+seq;
+const svcGrid=document.getElementById('svcGrid');
+services.forEach((s,i)=>{
+  const d=document.createElement('div');d.className='svc-card reveal';
+  d.innerHTML=`<div class="svc-num">0${i+1}</div><h3>${s.t}</h3><p>${s.p}</p>`;
+  svcGrid.appendChild(d);
+});
+const stepsEl=document.getElementById('steps');
+stepsData.forEach((s,i)=>{
+  const d=document.createElement('div');d.className='step';
+  d.innerHTML=`<h3><em>0${i+1}.</em> ${s.t}</h3><p>${s.p}</p>`;stepsEl.appendChild(d);
+});
+const rail=document.getElementById('rail');
+gallery.forEach(g=>{
+  const f=document.createElement('figure');
+  f.innerHTML=`<img src="${g.img}" alt="${g.t}" loading="lazy"><figcaption><small>${g.tag}</small><b>${g.t}</b></figcaption>`;
+  rail.appendChild(f);
+});
+document.getElementById('railNext').onclick=()=>rail.scrollBy({left:580,behavior:'smooth'});
+document.getElementById('railPrev').onclick=()=>rail.scrollBy({left:-580,behavior:'smooth'});
+let drag=null;
+rail.addEventListener('pointerdown',e=>{drag={x:e.clientX,l:rail.scrollLeft};rail.setPointerCapture(e.pointerId)});
+rail.addEventListener('pointermove',e=>{if(drag)rail.scrollLeft=drag.l-(e.clientX-drag.x)});
+rail.addEventListener('pointerup',()=>drag=null);
+const bub=document.getElementById('bubbles');
+for(let i=0;i<36;i++){
+  const b=document.createElement('div');b.className='bubble';
+  const s=4+Math.random()*16;
+  b.style.cssText=`left:${Math.random()*100}%;bottom:-40px;width:${s}px;height:${s}px;animation-duration:${7+Math.random()*9}s;animation-delay:${-Math.random()*12}s`;
+  bub.appendChild(b);
+}
+/* reveals and counters run first, independent of animation libraries */
+const revealIO=new IntersectionObserver(entries=>{
+  entries.forEach((en,i)=>{if(en.isIntersecting){en.target.style.transitionDelay=(Math.min(i,4)*70)+'ms';en.target.classList.add('in');revealIO.unobserve(en.target);}});
+},{threshold:.1,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>revealIO.observe(el));
+const countIO=new IntersectionObserver(entries=>{
+  entries.forEach(en=>{
+    if(!en.isIntersecting)return;countIO.unobserve(en.target);
+    const el=en.target,target=parseInt(el.dataset.count,10),t0=performance.now();
+    (function tick(now){const p=Math.min(1,(now-t0)/1900),e=1-Math.pow(1-p,3);
+      el.textContent=Math.round(target*e);if(p<1)requestAnimationFrame(tick);})(t0);
+  });
+},{threshold:.35});
+document.querySelectorAll('[data-count]').forEach(el=>countIO.observe(el));
+window.addEventListener('load',()=>{if(window.ScrollTrigger)ScrollTrigger.refresh();});
+/* motion: guarded so content never depends on animation libraries loading */
+const hasGsap=typeof gsap!=='undefined'&&typeof ScrollTrigger!=='undefined';
+const hasLenis=typeof Lenis!=='undefined';
+if(!hasGsap){document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));}
+if(hasGsap){
+gsap.registerPlugin(ScrollTrigger);
+const lenis=hasLenis?new Lenis({lerp:.09,smoothWheel:true}):null;
+if(lenis){
+lenis.on('scroll',ScrollTrigger.update);
+gsap.ticker.add(t=>lenis.raf(t*1000));
+}
+gsap.ticker.lagSmoothing(0);
+let lastY=0;const header=document.getElementById('header');
+const onScrollPos=(scroll,limit)=>{
+  document.getElementById('progress').style.width=(scroll/limit*100)+'%';
+  if(scroll>lastY&&scroll>240)header.classList.add('hidden');else header.classList.remove('hidden');
+  lastY=scroll;
+};
+if(lenis)lenis.on('scroll',({scroll,limit})=>onScrollPos(scroll,limit));
+window.addEventListener('scroll',()=>onScrollPos(window.scrollY,document.documentElement.scrollHeight-innerHeight),{passive:true});
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+  const id=a.getAttribute('href');if(id.length>1&&document.querySelector(id)){e.preventDefault();(lenis?lenis.scrollTo(id,{offset:-70}):document.querySelector(id).scrollIntoView({behavior:'smooth'}));}
+}));
+document.getElementById('toTop').addEventListener('click',e=>{e.preventDefault();if(lenis)lenis.scrollTo(0);else window.scrollTo({top:0,behavior:'smooth'});});
+gsap.from('#heroContent .wrap',{y:44,opacity:0,duration:1.1,ease:'power3.out',delay:.1});
+const gaugeDot=document.getElementById('gaugeDot'),gaugeRead=document.getElementById('gaugeRead'),wave=document.getElementById('wave');
+const tl=gsap.timeline({scrollTrigger:{trigger:'.hero-pin',start:'top top',end:'+=260%',scrub:1,pin:true,anticipatePin:1,
+  onUpdate:self=>{
+    const ft=(self.progress*8).toFixed(1);
+    gaugeRead.textContent=ft+' FT';
+    gaugeDot.style.top=(self.progress*100)+'%';
+    gaugeRead.style.top=(self.progress*100)+'%';
+  }}});
+tl.fromTo('#heroSurface img',{scale:1.12},{scale:1.32,ease:'none',duration:1},0)
+  .fromTo('.hero-anim',{y:0,opacity:1},{y:-70,opacity:0,stagger:.05,ease:'none',duration:.28},0)
+  .fromTo('#scrollCue',{opacity:1},{opacity:0,duration:.12},0)
+  .fromTo('#heroUnder',{clipPath:'inset(100% 0 0 0)'},{clipPath:'inset(0% 0 0 0)',ease:'none',duration:.55},.18)
+  .fromTo('#heroUnder img',{scale:1.15},{scale:1.02,ease:'none',duration:.8},.18)
+  .fromTo(wave,{bottom:'-72px'},{bottom:'100%',ease:'none',duration:.55},.18)
+  .fromTo('#diveContent',{opacity:0},{opacity:1,duration:.16},.66)
+  .fromTo('#diveContent h2',{y:70,scale:.94},{y:0,scale:1,duration:.2,ease:'none'},.66)
+  .fromTo('.dive-anim',{y:44,opacity:0},{y:0,opacity:1,stagger:.06,duration:.16},.72)
+  .to({},{duration:.14});
+document.querySelectorAll('[data-parallax]').forEach(el=>{
+  gsap.to(el,{y:parseFloat(el.dataset.parallax),ease:'none',scrollTrigger:{trigger:'.collage',start:'top bottom',end:'bottom top',scrub:1}});
+});
+const stepEls=document.querySelectorAll('.step');
+ScrollTrigger.create({trigger:'#steps',start:'top 65%',end:'bottom 55%',scrub:1,
+  onUpdate:self=>{
+    const p=self.progress,idx=Math.min(4,Math.floor(p*5));
+    document.getElementById('tankWater').style.height=(p*100)+'%';
+    document.getElementById('stepFill').style.height=(p*100)+'%';
+    document.getElementById('tankNum').textContent=idx+1;
+    document.getElementById('tankLabel').textContent='Step '+(idx+1)+' of 5';
+    stepEls.forEach((el,j)=>el.classList.toggle('active',j===idx));
+  }});
+} /* end hasGsap */
+/* caustics ripples */
+const cv=document.getElementById('ripples'),ctx=cv.getContext('2d');let ripples=[];
+function sizeCanvas(){cv.width=cv.offsetWidth;cv.height=cv.offsetHeight;}
+sizeCanvas();window.addEventListener('resize',sizeCanvas);
+cv.parentElement.addEventListener('pointermove',e=>{
+  const r=cv.getBoundingClientRect();
+  ripples.push({x:e.clientX-r.left,y:e.clientY-r.top,r:2,a:.55});
+  if(ripples.length>60)ripples.shift();
+});
+(function draw(t){
+  requestAnimationFrame(draw);
+  const w=cv.width,h=cv.height;if(!w)return;
+  ctx.clearRect(0,0,w,h);
+  const g=ctx.createLinearGradient(0,0,0,h);
+  g.addColorStop(0,'#0c4a7d');g.addColorStop(1,'#062742');
+  ctx.fillStyle=g;ctx.fillRect(0,0,w,h);
+  ctx.globalCompositeOperation='lighter';
+  for(let i=0;i<26;i++){
+    const x=(Math.sin(t*.00021+i*1.7)*.5+.5)*w,y=(Math.cos(t*.00017+i*2.3)*.5+.5)*h;
+    const rg=ctx.createRadialGradient(x,y,0,x,y,150+60*Math.sin(t*.0004+i));
+    rg.addColorStop(0,'rgba(79,195,238,.15)');rg.addColorStop(1,'rgba(79,195,238,0)');
+    ctx.fillStyle=rg;ctx.beginPath();ctx.arc(x,y,220,0,7);ctx.fill();
+  }
+  ripples=ripples.filter(r=>r.a>.01);
+  ripples.forEach(r=>{
+    r.r+=2.4;r.a*=.965;
+    ctx.strokeStyle=`rgba(255,183,122,${r.a})`;ctx.lineWidth=1.6;
+    ctx.beginPath();ctx.ellipse(r.x,r.y,r.r*1.7,r.r,0,0,7);ctx.stroke();
+    ctx.strokeStyle=`rgba(255,255,255,${r.a*.6})`;
+    ctx.beginPath();ctx.ellipse(r.x,r.y,r.r*1.1,r.r*.62,0,0,7);ctx.stroke();
+  });
+  ctx.globalCompositeOperation='source-over';
+})(0);
+</script>
+</body>
+</html>
