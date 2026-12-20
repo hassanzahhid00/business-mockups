@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catalina Pools AZ LLC | Pool Construction and Remodels in Gilbert, AZ</title>
+<meta name="description" content="Third-generation, family-owned pool construction, remodels and equipment repair in Gilbert and the East Valley. Licensed, bonded and insured.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#101d33; --pine:#16294a; --pine2:#1e3a66; --cream:#faf6ea; --paper:#fffdf6;
+  --peach:#f2c230; --peach-deep:#c99612; --leaf:#3d9970; --aqua:#2ea8c9;
+  --muted:#5d6878; --line:rgba(16,29,51,.14); --line-light:rgba(250,246,234,.16);
+  --accentsoft:#fbe9ae; --accentdeep:#c99612; --serif:'Cinzel',Georgia,serif; --sans:'Montserrat',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:auto}
+body{font-family:var(--sans);background:var(--ink);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+.wrap{width:min(1320px,92vw);margin:0 auto}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.32em;text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:'';width:9px;height:9px;border-radius:50%;background:var(--peach);flex:none}
+h1,h2,h3{font-family:var(--serif);font-weight:480;line-height:1.02;letter-spacing:-.01em}
+h2{font-size:clamp(42px,5.4vw,76px)}
+h2 em,h1 em{font-style:italic;color:var(--peach);padding-right:.09em}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:17px 32px;border-radius:999px;font-size:13px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;transition:transform .35s cubic-bezier(.2,.8,.2,1),background .3s,color .3s;white-space:nowrap}
+.btn:hover{transform:translateY(-3px)}
+.btn-peach{background:var(--peach);color:#101d33}
+.btn-peach:hover{background:#fbe9ae}
+.btn-glass{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.45);backdrop-filter:blur(8px)}
+.btn-dark{background:var(--ink);color:var(--cream)}
+.btn-outline{border:1px solid rgba(16,29,51,.4);color:var(--ink)}
+.btn-white{background:#fff;color:var(--ink)}
+.reveal{opacity:0;transform:translateY(44px);transition:opacity 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+/* progress + header */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--peach);z-index:200}
+header{position:fixed;top:16px;left:50%;transform:translateX(-50%);width:min(1320px,94vw);z-index:150;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .4s}
+header.hidden{transform:translate(-50%,-130%);opacity:0}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:10px 12px 10px 22px;border-radius:999px;background:rgba(16,29,51,.55);border:1px solid rgba(250,246,234,.22);backdrop-filter:blur(14px);box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.logo-chip{background:#fff;border-radius:999px;padding:7px 18px;display:flex;align-items:center}
+.logo-chip img{height:30px;width:auto}
+.nav nav{display:flex;gap:34px}
+.nav nav a{color:var(--cream);font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;opacity:.92}
+.nav nav a:hover{color:var(--peach)}
+.nav .btn{padding:13px 24px}
+@media(max-width:900px){.nav nav{display:none}}
+/* hero dive */
+.hero-pin{position:relative;height:100vh;overflow:hidden;background:var(--ink)}
+.hero-layer{position:absolute;inset:0}
+.hero-layer img{width:100%;height:100%;object-fit:cover}
+#heroSurface img{transform:scale(1.12)}
+.hero-scrim{position:absolute;inset:0;background:linear-gradient(100deg,rgba(16,29,51,.82) 0%,rgba(16,29,51,.45) 46%,rgba(16,29,51,.08) 75%),linear-gradient(to top,rgba(16,29,51,.75),transparent 45%)}
+#heroUnder{clip-path:inset(100% 0 0 0);will-change:clip-path}
+#heroUnder img{transform:scale(1.15);object-position:50% 88%}
+.under-scrim{position:absolute;inset:0;background:linear-gradient(to top,rgba(16,29,51,.72),rgba(16,29,51,.15) 55%,rgba(16,29,51,.3))}
+#wave{position:absolute;left:0;width:100%;height:70px;bottom:-72px;pointer-events:none;z-index:5}
+.bubble{position:absolute;border:1.5px solid rgba(255,255,255,.55);border-radius:50%;background:rgba(255,255,255,.06);animation:rise linear infinite;pointer-events:none}
+@keyframes rise{0%{transform:translateY(0) translateX(0);opacity:0}12%{opacity:.9}88%{opacity:.7}100%{transform:translateY(-105vh) translateX(26px);opacity:0}}
+.hero-content{position:absolute;inset:0;z-index:6;display:flex;align-items:center;padding:128px 0 96px}
+.hero-content .wrap{color:#fff}
+.hero-content .eyebrow{color:#fbe9ae}
+.hero-content h1{font-size:clamp(44px,6.4vw,96px);max-width:13ch;margin:20px 0 18px}
+.hero-sub{font-size:clamp(16px,1.5vw,20px);line-height:1.65;max-width:52ch;color:rgba(255,255,255,.88);font-weight:500}
+.hero-ctas{display:flex;gap:16px;margin-top:28px;flex-wrap:wrap}
+.award-line{margin-top:22px;display:inline-flex;align-items:center;gap:12px;padding:11px 20px;border-radius:999px;background:rgba(16,29,51,.5);border:1px solid rgba(242,194,48,.55);backdrop-filter:blur(8px);font-size:12.5px;font-weight:700;letter-spacing:.06em;color:#fbe9ae}
+.dive-content{position:absolute;inset:0;z-index:7;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;opacity:0;padding:0 6vw}
+.dive-content h2{font-size:clamp(84px,15vw,210px);color:#fff}
+.dive-content h2 em{color:var(--peach)}
+.dive-content p{font-size:clamp(16px,1.6vw,21px);max-width:56ch;line-height:1.65;color:rgba(255,255,255,.92);margin:18px 0 34px;font-weight:500}
+.scroll-cue{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);z-index:8;color:#fff;text-align:center;font-size:11px;font-weight:800;letter-spacing:.34em;text-transform:uppercase}
+.mouse{width:26px;height:42px;border:2px solid rgba(255,255,255,.75);border-radius:14px;margin:0 auto 12px;position:relative}
+.mouse::after{content:'';position:absolute;left:50%;top:8px;width:4px;height:9px;margin-left:-2px;border-radius:3px;background:var(--peach);animation:cue 1.9s ease-in-out infinite}
+@keyframes cue{0%,100%{transform:translateY(0);opacity:1}55%{transform:translateY(13px);opacity:.15}}
+.gauge{position:absolute;right:44px;top:50%;transform:translateY(-50%);height:56vh;z-index:9;display:flex;flex-direction:column;align-items:center;color:#fff}
+.gauge .g-label{writing-mode:vertical-rl;font-size:10px;font-weight:800;letter-spacing:.4em;text-transform:uppercase;opacity:.85}
+.gauge .g-track{position:relative;flex:1;width:1px;background:rgba(255,255,255,.4);margin:16px 0}
+.gauge .g-dot{position:absolute;left:50%;top:0;width:11px;height:11px;border-radius:50%;background:var(--peach);transform:translate(-50%,-50%);box-shadow:0 0 18px 4px rgba(242,194,48,.75)}
+.gauge .g-read{position:absolute;right:18px;top:0;transform:translateY(-50%);background:rgba(16,29,51,.72);border:1px solid rgba(242,194,48,.5);padding:5px 11px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.12em;white-space:nowrap}
+@media(max-width:760px){.gauge{display:none}}
+@media(max-height:820px) and (min-width:761px){
+  .hero-content{padding:112px 0 76px}
+  .hero-content h1{font-size:clamp(40px,5.2vw,72px);margin:14px 0 12px}
+  .hero-sub{font-size:16px;line-height:1.55}
+  .hero-ctas{margin-top:20px}.award-line{margin-top:16px;padding:9px 16px}
+  .btn{padding:14px 26px}
+}
+/* marquee */
+.marquee{background:var(--pine);border-top:1px solid var(--line-light);border-bottom:1px solid var(--line-light);overflow:hidden;padding:26px 0}
+.marquee-track{display:flex;gap:0;width:max-content;animation:scrollx 30s linear infinite}
+.marquee span{font-family:var(--serif);font-style:italic;font-size:clamp(24px,2.6vw,38px);color:var(--cream);padding:0 26px;white-space:nowrap;display:flex;align-items:center;gap:52px}
+.marquee i{width:10px;height:10px;border:2px solid var(--peach);border-radius:50%;flex:none}
+@keyframes scrollx{to{transform:translateX(-50%)}}
+section{padding:clamp(90px,10vw,140px) 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:64px;flex-wrap:wrap}
+.sec-head p{max-width:44ch;line-height:1.7;font-size:16.5px}
+.dark{background:var(--pine);color:var(--cream)}
+.dark .sec-head p{color:rgba(250,246,234,.75)}
+/* services accordion */
+.svc-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:start}
+.acc-item{border-top:1px solid var(--line-light)}
+.acc-item:last-child{border-bottom:1px solid var(--line-light)}
+.acc-head{width:100%;background:none;border:0;cursor:pointer;display:flex;align-items:center;gap:26px;padding:30px 4px;text-align:left;color:rgba(250,246,234,.45);transition:color .35s}
+.acc-num{font-family:var(--serif);font-style:italic;font-size:19px;color:var(--peach)}
+.acc-title{font-family:var(--serif);font-size:clamp(30px,3.4vw,48px);font-weight:480;flex:1}
+.acc-toggle{width:46px;height:46px;flex:none;border-radius:50%;border:1px solid rgba(250,246,234,.4);display:grid;place-items:center;font-size:22px;font-weight:300;transition:background .35s,color .35s,transform .45s}
+.acc-item.open .acc-head{color:#fff}
+.acc-item.open .acc-toggle{background:var(--peach);color:#101d33;transform:rotate(45deg);border-color:var(--peach)}
+.acc-body{max-height:0;overflow:hidden;transition:max-height .65s cubic-bezier(.2,.8,.2,1)}
+.acc-body p{padding:0 4px 34px 64px;line-height:1.75;color:rgba(250,246,234,.78);font-size:16.5px;max-width:56ch}
+.svc-media{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/4.7;position:sticky;top:110px}
+.svc-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .8s ease,transform 1.4s ease}
+.svc-media img.active{opacity:1;transform:scale(1)}
+.svc-media img.zoom{object-position:50% 32%}
+.svc-media img.zoom.active{transform:scale(1.24)}
+.svc-count{position:absolute;right:20px;bottom:20px;z-index:3;background:rgba(16,29,51,.6);border:1px solid rgba(250,246,234,.3);backdrop-filter:blur(8px);color:#fff;padding:8px 16px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.2em}
+@media(max-width:960px){.svc-grid{grid-template-columns:1fr}.svc-media{position:relative;top:0;aspect-ratio:4/3}}
+/* about */
+.about{background:var(--cream)}
+.about-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:70px;align-items:center}
+.about .eyebrow{color:var(--peach-deep)}
+.about h2{margin:22px 0 26px}
+.about h2 em{color:var(--peach-deep)}
+.about p{line-height:1.8;color:#5d6878;font-size:17px;margin-bottom:18px}
+.checks{list-style:none;margin:28px 0 38px;display:grid;grid-template-columns:1fr 1fr;gap:14px 26px}
+.checks li{display:flex;gap:12px;align-items:center;font-weight:700;font-size:15.5px}
+.checks li::before{content:'✓';width:26px;height:26px;flex:none;border-radius:50%;background:var(--leaf);color:#fff;display:grid;place-items:center;font-size:13px}
+.about-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.collage{position:relative;min-height:640px}
+.collage img{position:absolute;border-radius:24px;object-fit:cover;box-shadow:0 30px 70px rgba(16,29,51,.28)}
+.collage .c1{width:68%;height:72%;left:0;top:0}
+.collage .c2{width:52%;height:56%;right:0;top:16%}
+.collage .c3{width:46%;height:42%;left:14%;bottom:0}
+.badge{position:absolute;right:6%;bottom:4%;width:168px;height:168px;z-index:4}
+.badge .disc{position:absolute;inset:0;border-radius:50%;background:var(--peach);box-shadow:0 24px 50px rgba(233,127,30,.45)}
+.badge svg{position:absolute;inset:0;animation:spin 18s linear infinite}
+.badge svg text{font-size:12.5px;font-weight:800;letter-spacing:.24em;fill:#101d33;text-transform:uppercase;font-family:var(--sans)}
+.badge .core{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#101d33}
+.badge .core b{font-family:var(--serif);font-size:40px;font-weight:600;line-height:1}
+.badge .core span{font-size:10px;font-weight:800;letter-spacing:.3em;text-transform:uppercase;margin-top:4px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:960px){.about-grid{grid-template-columns:1fr}.collage{min-height:480px}}
+/* stats */
+.stats{background:var(--cream);padding-top:0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.stat{padding:52px 30px 10px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat b{font-family:var(--serif);font-size:clamp(46px,5vw,74px);font-weight:500;color:var(--pine2);display:block;line-height:1}
+.stat b em{font-style:italic;color:var(--peach-deep)}
+.stat>span{display:block;margin-top:14px;font-size:12px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);line-height:1.7}
+@media(max-width:860px){.stats-grid{grid-template-columns:1fr 1fr}.stat{border-left:0;padding-left:0}}
+/* awards */
+.awards{background:var(--paper)}
+.awards .eyebrow{color:var(--peach-deep)}
+.awards h2 em{color:var(--peach-deep)}
+.medals{display:flex;gap:clamp(24px,5vw,72px);align-items:center;flex-wrap:wrap;margin-top:10px}
+.medals figure{text-align:center}
+.medals img{height:clamp(120px,15vw,190px);width:auto;margin:0 auto;filter:drop-shadow(0 18px 30px rgba(16,29,51,.18))}
+.medals figcaption{margin-top:16px;font-size:11px;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--muted)}
+/* process */
+.process-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:start}
+.tank-wrap{position:sticky;top:120px}
+.tank{margin-top:44px;width:min(340px,80%);height:380px;border:2px solid rgba(250,246,234,.35);border-top:0;border-radius:0 0 36px 36px;position:relative;overflow:hidden;background:rgba(255,255,255,.03)}
+.tank-water{position:absolute;left:0;right:0;bottom:0;height:0%;background:linear-gradient(to top,#2ea8c9,#2ea8c9)}
+.tank-water::before{content:'';position:absolute;top:-14px;left:-10%;width:120%;height:22px;background:radial-gradient(ellipse 60px 14px at 30px 12px,#2ea8c9 60%,transparent 61%),radial-gradient(ellipse 60px 14px at 110px 12px,#2ea8c9 60%,transparent 61%);background-size:140px 22px;animation:slosh 3.2s ease-in-out infinite alternate}
+@keyframes slosh{from{transform:translateX(-16px)}to{transform:translateX(16px)}}
+.tank-num{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2;color:#fff}
+.tank-num b{font-family:var(--serif);font-style:italic;font-size:110px;font-weight:500;line-height:1;text-shadow:0 6px 30px rgba(0,0,0,.35)}
+.tank-num span{font-size:11px;font-weight:800;letter-spacing:.34em;text-transform:uppercase;margin-top:10px}
+.steps{position:relative;padding-left:56px}
+.steps::before{content:'';position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:rgba(250,246,234,.15)}
+#stepFill{position:absolute;left:9px;top:8px;width:2px;height:0;background:var(--peach)}
+.step{position:relative;padding:34px 0;opacity:.35;transition:opacity .5s}
+.step::before{content:'';position:absolute;left:-56px;top:52px;width:20px;height:20px;border-radius:50%;border:2px solid rgba(250,246,234,.4);background:var(--pine);transition:background .4s,border-color .4s}
+.step.active{opacity:1}
+.step.active::before{background:var(--peach);border-color:var(--peach)}
+.step h3{font-size:clamp(30px,3.2vw,44px);margin-bottom:12px}
+.step h3 em{font-style:italic;color:var(--peach)}
+.step p{line-height:1.75;color:rgba(250,246,234,.75);max-width:54ch;font-size:16.5px}
+@media(max-width:960px){.process-grid{grid-template-columns:1fr}.tank-wrap{position:relative;top:0}}
+/* gallery */
+.gallery{background:var(--cream);overflow:hidden}
+.gallery .eyebrow{color:var(--peach-deep)}
+.gallery h2 em{color:var(--peach-deep)}
+.rail{display:flex;gap:28px;overflow-x:auto;padding:10px 4vw 84px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.rail figure{flex:none;width:min(560px,82vw);border-radius:26px;overflow:hidden;position:relative;aspect-ratio:4/3}
+.rail figure:nth-child(even){transform:translateY(44px)}
+.rail img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.rail figure:hover img{transform:scale(1.07)}
+.rail figcaption{position:absolute;left:0;right:0;bottom:0;padding:70px 30px 26px;background:linear-gradient(to top,rgba(16,29,51,.85),transparent);color:#fff}
+.rail figcaption small{font-size:11px;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:#fbe9ae}
+.rail figcaption b{display:block;font-family:var(--serif);font-size:30px;font-weight:500;margin-top:6px}
+.arrows{display:flex;gap:12px}
+.arrows button{width:58px;height:58px;border-radius:50%;border:1px solid rgba(16,29,51,.35);background:transparent;font-size:20px;cursor:pointer;transition:background .3s,color .3s}
+.arrows button:hover{background:var(--ink);color:var(--cream)}
+/* cta */
+.cta{position:relative;background:#16294a;color:#fff;text-align:center;overflow:hidden}
+#ripples{position:absolute;inset:0;width:100%;height:100%}
+.cta .wrap{position:relative;z-index:2}
+.cta .eyebrow{justify-content:center;color:#fbe9ae}
+.cta .eyebrow::after{content:'';width:9px;height:9px;border-radius:50%;background:var(--peach)}
+.cta h2{font-size:clamp(54px,8vw,118px);margin:26px 0 22px}
+.cta p{max-width:58ch;margin:0 auto;line-height:1.75;color:rgba(255,255,255,.85);font-size:17px}
+.cta .hero-ctas{justify-content:center}
+.ripple-note{margin-top:34px;font-size:11px;font-weight:800;letter-spacing:.34em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.contact-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:80px;text-align:left}
+.card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:28px;backdrop-filter:blur(6px)}
+.card small{font-size:11px;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--peach)}
+.card b{display:block;font-family:var(--serif);font-size:23px;font-weight:500;margin-top:12px;line-height:1.35}
+.card span{display:block;margin-top:8px;color:rgba(255,255,255,.75);line-height:1.6;font-size:14.5px}
+@media(max-width:960px){.contact-cards{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.contact-cards{grid-template-columns:1fr}}
+/* footer */
+footer{background:#101d33;color:var(--cream);padding:90px 0 40px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:50px}
+footer p{color:rgba(250,246,234,.65);line-height:1.75;margin-top:22px;max-width:38ch;font-size:15px}
+footer h4{font-size:11px;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--peach);margin-bottom:22px}
+footer ul{list-style:none}
+footer li{margin-bottom:13px}
+footer li a{color:rgba(250,246,234,.8);font-size:15px}
+footer li a:hover{color:var(--peach)}
+.foot-base{margin-top:70px;padding-top:28px;border-top:1px solid var(--line-light);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:rgba(250,246,234,.55)}
+.foot-base a{font-weight:800;letter-spacing:.24em;text-transform:uppercase;font-size:11px;color:var(--cream)}
+.concept{margin-top:16px;font-size:12px;color:rgba(250,246,234,.4)}
+@media(max-width:960px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){
+  section{padding:72px 0}
+  header{top:10px;width:94vw}
+  .nav{padding:8px 8px 8px 14px;gap:12px}
+  .logo-chip{padding:6px 12px}.logo-chip img{height:22px}
+  .nav .btn{padding:11px 16px;font-size:11px;letter-spacing:.1em}
+  .hero-content{padding:104px 0 84px;align-items:flex-end}
+  .hero-content h1{font-size:clamp(40px,11.5vw,56px);max-width:11ch}
+  .hero-sub{font-size:15.5px;line-height:1.6}
+  .hero-ctas{gap:12px}
+  .hero-ctas .btn{padding:15px 22px;font-size:12px}
+  .award-line{font-size:11.5px;line-height:1.5;border-radius:18px;max-width:92%}
+  .dive-content h2{font-size:clamp(64px,20vw,110px)}
+  .dive-content p{font-size:15.5px}
+  .scroll-cue{bottom:16px;font-size:10px}
+  .mouse{width:22px;height:36px}
+  h2{font-size:clamp(34px,9.5vw,48px)}
+  .sec-head{margin-bottom:40px;gap:18px}
+  .acc-head{gap:16px;padding:22px 2px}
+  .acc-title{font-size:28px}
+  .acc-toggle{width:38px;height:38px}
+  .acc-body p{padding:0 2px 26px 0;font-size:15.5px}
+  .checks{grid-template-columns:1fr}
+  .collage{min-height:420px}
+  .badge{width:132px;height:132px}
+  .badge .core b{font-size:30px}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .stat{padding:34px 16px 6px}
+  .medals{justify-content:center;text-align:center}
+  .tank{height:300px;width:min(300px,86%)}
+  .tank-num b{font-size:80px}
+  .steps{padding-left:42px}
+  .step::before{left:-42px}
+  .rail figure{width:84vw}
+  .rail figcaption b{font-size:24px}
+  .cta h2{font-size:clamp(46px,13vw,72px)}
+  .contact-cards{margin-top:52px}
+  .foot-grid{grid-template-columns:1fr;gap:36px}
+  .marquee span{font-size:22px;padding:0 18px;gap:36px}
+}
+/* print / pdf flattening */
+.pdf-hero{display:none}
+@media print{
+  header,#progress,.gauge,.scroll-cue,.marquee,.arrows,#ripples{display:none!important}
+  .hero-pin{display:none!important}
+  .pdf-hero{display:block;position:relative;height:92vh;overflow:hidden}
+  .pdf-hero img{width:100%;height:100%;object-fit:cover}
+  .reveal{opacity:1!important;transform:none!important}
+  .acc-body{max-height:none!important}
+  .rail{flex-wrap:wrap;overflow:visible}
+  .rail figure{transform:none!important}
+  section{padding:50px 0}
+  *{animation:none!important;transition:none!important}
+}
+
+.svc-media{border-radius:220px 220px 28px 28px}.rail figure{border-radius:180px 180px 26px 26px}.collage .c2{border-radius:160px 160px 24px 24px}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<header id="header">
+  <div class="nav">
+    <a class="logo-chip" href="#top"><img src="https://catalinapoolsaz.com/wp-content/uploads/2021/06/LOGO_YELLOW-removebg-preview.png" alt="Catalina Pools AZ LLC"></a>
+    <nav>
+      <a href="#services">Services</a><a href="#about">About</a><a href="#process">Process</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-peach" href="tel:+14803614462">(480) 361-4462</a>
+  </div>
+</header>
+
+<div class="hero-pin" id="top">
+  <div class="hero-layer" id="heroSurface">
+    <img src="https://catalinapoolsaz.com/wp-content/uploads/2026/08/Pool-Remodel-After-Arizona.png" alt="Catalina Pools AZ LLC pool work in Gilbert and the East Valley">
+    <div class="hero-scrim"></div>
+  </div>
+  <div class="hero-layer" id="heroUnder">
+    <img src="https://catalinapoolsaz.com/wp-content/uploads/2026/08/Swimming-Pool-Remodel-Arizona.png" alt="Pool water and detail by Catalina Pools AZ LLC">
+    <div class="under-scrim"></div>
+    <div id="bubbles"></div>
+  </div>
+  <svg id="wave" viewBox="0 0 1440 70" preserveAspectRatio="none"><path id="wavePath" fill="rgba(47,179,163,.0)" d="M0,40 C240,10 480,70 720,40 C960,10 1200,70 1440,40 L1440,70 L0,70 Z"/></svg>
+  <div class="hero-content" id="heroContent">
+    <div class="wrap">
+      <div class="eyebrow hero-anim">Pool Construction and Remodels · Gilbert, AZ</div>
+      <h1 class="hero-anim">East Valley pools, built by <em>family.</em></h1>
+      <p class="hero-sub hero-anim">Third-generation, family-owned, licensed, bonded and insured. New construction, full remodels and equipment work for homeowners across Gilbert and the East Valley.</p>
+      <div class="hero-ctas hero-anim">
+        <a class="btn btn-peach" href="#contact">Plan Your Pool →</a>
+        <a class="btn btn-glass" href="#gallery">See Our Work</a>
+      </div>
+      <div class="award-line hero-anim">Honored with the Consumer Ratings Institute 1% Award for Elite Consumer Satisfaction, 2026</div>
+    </div>
+  </div>
+  <div class="dive-content" id="diveContent">
+    <h2>Dive <em>in.</em></h2>
+    <p class="dive-anim">Repair, remodel and new construction, done to a standard three generations of one family have put their name on.</p>
+    <div class="hero-ctas dive-anim" style="justify-content:center;margin-top:0">
+      <a class="btn btn-white" href="#services">Explore Services →</a>
+      <a class="btn btn-glass" href="tel:+14803614462">Call (480) 361-4462</a>
+    </div>
+  </div>
+  <div class="scroll-cue" id="scrollCue"><div class="mouse"></div>Scroll to dive in</div>
+  <div class="gauge" id="gauge">
+    <span class="g-label">Surface</span>
+    <div class="g-track"><div class="g-dot" id="gaugeDot"></div><div class="g-read" id="gaugeRead">0.0 FT</div></div>
+    <span class="g-label">8 FT</span>
+  </div>
+</div>
+<div class="pdf-hero"><img src="https://catalinapoolsaz.com/wp-content/uploads/2026/08/Pool-Remodel-After-Arizona.png" alt=""></div>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack"></div></div>
+
+<section class="dark" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal" style="color:var(--accentsoft)">What We Do</div>
+        <h2 class="reveal" style="margin-top:20px">Build, remodel, <em>repair.</em></h2>
+      </div>
+      <p class="reveal">From a brand new pool to resurfacing, tile and equipment, one licensed East Valley team handles the whole job.</p>
+    </div>
+    <div class="svc-grid">
+      <div id="accordion"></div>
+      <div class="svc-media" id="svcMedia"><div class="svc-count" id="svcCount">01 / 04</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="eyebrow reveal">Who We Are</div>
+      <h2 class="reveal">Third generation. <em>Family owned.</em></h2>
+      <p class="reveal">Catalina Pools AZ is a third-generation, family-owned company serving Gilbert and the East Valley, licensed under ROC #324249 and #329417, bonded and insured.</p><p class="reveal">Owner Michael P. and the team focus on repair, remodel and new construction that is unsurpassed in the industry, for homeowners throughout the East Valley.</p>
+      <ul class="checks reveal"><li>Licensed, bonded and insured</li><li>Third-generation family-owned</li><li>ROC #324249 and #329417</li><li>Financing available</li></ul>
+      <div class="about-ctas reveal">
+        <a class="btn btn-dark" href="#contact">Contact Us Today →</a>
+        <a class="btn btn-outline" href="#gallery">View Our Work</a>
+      </div>
+    </div>
+    <div class="collage reveal">
+      <img class="c1" data-parallax="-30" src="https://catalinapoolsaz.com/wp-content/uploads/2026/08/Pool-Remodeling-Contractor-Arizona.png" alt="Pool project by Catalina Pools AZ LLC">
+      <img class="c2" data-parallax="40" src="https://catalinapoolsaz.com/wp-content/uploads/2026/08/Swimming-Pool-Remodel-Arizona-copy.png" alt="Pool detail by Catalina Pools AZ LLC">
+      <img class="c3" data-parallax="-18" src="https://catalinapoolsaz.com/wp-content/uploads/2025/10/Catalina-Pools-1st-shoot-043-scaled.jpg" alt="Outdoor pool space by Catalina Pools AZ LLC">
+      <div class="badge" aria-hidden="true">
+        <div class="disc"></div>
+        <svg viewBox="0 0 168 168"><defs><path id="ring" d="M84,84 m-62,0 a62,62 0 1,1 124,0 a62,62 0 1,1 -124,0"/></defs><text><textPath href="#ring">Catalina Pools AZ · Gilbert · Family Owned · </textPath></text></svg>
+        <div class="core"><b>3rd</b><span>Generation</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="wrap stats-grid"><div class="stat reveal"><b><span data-count="3">0</span></b><span>Generations of family ownership</span></div><div class="stat reveal"><b><span data-count="7">0</span></b><span>East Valley cities served</span></div><div class="stat reveal"><b><span data-count="1">0</span><em>%</em></b><span>Elite Consumer Satisfaction award, 2026</span></div><div class="stat reveal"><b><span data-count="4">0</span></b><span>Build, remodel, repair, features</span></div></div>
+</section>
+
+<section class="dark" id="process">
+  <div class="wrap process-grid">
+    <div class="tank-wrap">
+      <div class="eyebrow reveal" style="color:var(--accentsoft)">How It Works</div>
+      <h2 class="reveal" style="margin-top:20px">From first sketch to <em>first splash.</em></h2>
+      <div class="tank" aria-hidden="true">
+        <div class="tank-water" id="tankWater"></div>
+        <div class="tank-num"><b id="tankNum">1</b><span id="tankLabel">Step 1 of 5</span></div>
+      </div>
+    </div>
+    <div class="steps" id="steps"><div id="stepFill"></div></div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap sec-head" style="margin-bottom:44px">
+    <div>
+      <div class="eyebrow reveal">Our Work</div>
+      <h2 class="reveal" style="margin-top:20px">Desert backyards, <em>done right.</em></h2>
+    </div>
+    <div class="arrows reveal">
+      <button id="railPrev" aria-label="Previous">←</button>
+      <button id="railNext" aria-label="Next">→</button>
+    </div>
+  </div>
+  <div class="rail" id="rail"></div>
+</section>
+
+<section class="cta" id="contact">
+  <canvas id="ripples"></canvas>
+  <div class="wrap">
+    <div class="eyebrow reveal">Plan Your Pool</div>
+    <h2 class="reveal">Ready to <em>dive in?</em></h2>
+    <p class="reveal">Call the main office about a new build, a remodel or equipment work anywhere in Gilbert and the East Valley.</p>
+    <div class="hero-ctas reveal">
+      <a class="btn btn-peach" href="tel:+14803614462">Call (480) 361-4462 →</a>
+      <a class="btn btn-glass" href="mailto:info@catalinapoolsaz.com">info@catalinapoolsaz.com</a>
+    </div>
+    <div class="ripple-note reveal">Touch the water, it ripples</div>
+    <div class="contact-cards"><div class="card reveal"><small>Visit</small><b>70 S Val Vista Dr, Ste A3-218</b><span>Gilbert, AZ 85296</span></div><div class="card reveal"><small>Call</small><b>(480) 361-4462</b><span>Main office, construction, remodels and repair.</span></div><div class="card reveal"><small>Email</small><b>info@catalinapoolsaz.com</b><span>Tell us about your backyard.</span></div><div class="card reveal"><small>Serving</small><b>Gilbert and the East Valley</b><span>Mesa, Chandler, Queen Creek, Scottsdale, San Tan Valley and Tempe.</span></div></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo-chip" href="#top" style="display:inline-flex"><img src="https://catalinapoolsaz.com/wp-content/uploads/2021/06/LOGO_YELLOW-removebg-preview.png" alt="Catalina Pools AZ LLC"></a>
+        <p>Third-generation, family-owned pool construction, remodels and repair in Gilbert and the East Valley.</p>
+      </div>
+      <div><h4>Services</h4><ul><li><a href="#services">New Construction</a></li><li><a href="#services">Full Remodels</a></li><li><a href="#services">Equipment Repair</a></li><li><a href="#services">Water Features and Spas</a></li></ul></div>
+      <div><h4>Explore</h4><ul><li><a href="#about">About</a></li><li><a href="#process">Process</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h4>Get in Touch</h4><ul><li><a href="tel:+14803614462">(480) 361-4462</a></li><li><a href="mailto:info@catalinapoolsaz.com">info@catalinapoolsaz.com</a></li><li>70 S Val Vista Dr, Ste A3-218<br>Gilbert, AZ 85296</li></ul></div>
+    </div>
+    <div class="foot-base">
+      <span>© Catalina Pools AZ LLC. All rights reserved.</span>
+      <a href="#top" id="toTop">Back to surface ↑</a>
+    </div>
+    <div class="concept">Concept homepage design prepared for Catalina Pools AZ LLC</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script>
+const services=[{"t": "New Construction", "p": "Custom pools designed and built for Gilbert, Mesa, Chandler, Queen Creek, Scottsdale, San Tan Valley and Tempe homes.", "img": "https://catalinapoolsaz.com/wp-content/uploads/2026/08/Pool-Remodel-After-Arizona.png", "alt": "New Construction"}, {"t": "Full Remodels", "p": "Resurfacing in Pebble, Mini-Pebble and Quartz, replastering, tile, coping and decking that make an old pool feel new.", "img": "https://catalinapoolsaz.com/wp-content/uploads/2026/08/Swimming-Pool-Remodel-Arizona.png", "alt": "Full Remodels"}, {"t": "Equipment Repair", "p": "Pumps, filters, heaters, lighting and automation repaired and upgraded by licensed technicians.", "img": "https://catalinapoolsaz.com/wp-content/uploads/2026/08/Pool-Remodeling-Contractor-Arizona.png", "alt": "Equipment Repair"}, {"t": "Water Features and Spas", "p": "Spas and water features that turn a pool into the center of the backyard, with financing available.", "img": "https://catalinapoolsaz.com/wp-content/uploads/2026/08/Swimming-Pool-Remodel-Arizona-copy.png", "alt": "Water Features and Spas"}];
+const stepsData=[{"t": "Dream", "p": "It starts with how you want to live outside in the East Valley. Tell us the idea, the yard and the way your family actually uses the space."}, {"t": "Design", "p": "We shape the pool, spa and surrounding details into one plan that fits your home, your lot and your budget."}, {"t": "Build", "p": "Construction moves in clear stages, with one team accountable from excavation through equipment and finishes."}, {"t": "Finish", "p": "Tile, coping, decking and water features come together, then everything is tested and balanced."}, {"t": "Swim", "p": "The first splash, then season after season of backyard time the way it was meant to feel."}];
+const gallery=[{"img": "https://catalinapoolsaz.com/wp-content/uploads/2026/08/Pool-Remodel-After-Arizona.png", "tag": "Remodel", "t": "Blue water, done right"}, {"img": "https://catalinapoolsaz.com/wp-content/uploads/2026/08/Swimming-Pool-Remodel-Arizona.png", "tag": "New Build", "t": "Built for long afternoons"}, {"img": "https://catalinapoolsaz.com/wp-content/uploads/2026/08/Pool-Remodeling-Contractor-Arizona.png", "tag": "East Valley", "t": "Details that hold up"}, {"img": "https://catalinapoolsaz.com/wp-content/uploads/2026/08/Swimming-Pool-Remodel-Arizona-copy.png", "tag": "Resurfacing", "t": "The backyard, finished"}, {"img": "https://catalinapoolsaz.com/wp-content/uploads/2025/10/Catalina-Pools-1st-shoot-043-scaled.jpg", "tag": "Remodel", "t": "Clear water, every week"}, {"img": "https://catalinapoolsaz.com/wp-content/uploads/2026/08/Pool-Remdoel-Before-Arizona.png", "tag": "New Build", "t": "Made to be lived in"}];
+/* marquee ticker build */
+const words=["New Construction", "Full Remodels", "Equipment Repair", "Water Features and Spas", "Gilbert and the East Valley", "Catalina Pools AZ LLC"];
+const seq=words.map(w=>`<span>${w}<i></i></span>`).join('');
+document.getElementById('marqueeTrack').innerHTML=seq+seq;
+/* accordion */
+const acc=document.getElementById('accordion'),media=document.getElementById('svcMedia'),count=document.getElementById('svcCount');
+services.forEach((s,i)=>{
+  const d=document.createElement('div');d.className='acc-item'+(i===0?' open':'');
+  d.innerHTML=`<button class="acc-head"><span class="acc-num">0${i+1}</span><span class="acc-title">${s.t}</span><span class="acc-toggle">+</span></button><div class="acc-body"><p>${s.p}</p></div>`;
+  acc.appendChild(d);
+  const im=document.createElement('img');im.src=s.img;im.alt=s.alt;if(i===0)im.className='active zoom';media.appendChild(im);
+});
+function setAcc(i){
+  document.querySelectorAll('.acc-item').forEach((el,j)=>{
+    const body=el.querySelector('.acc-body');
+    if(j===i){el.classList.add('open');body.style.maxHeight=body.scrollHeight+'px';}
+    else{el.classList.remove('open');body.style.maxHeight='0px';}
+  });
+  media.querySelectorAll('img').forEach((im,j)=>im.classList.toggle('active',j===i));
+  count.textContent='0'+(i+1)+' / 04';
+}
+document.querySelectorAll('.acc-head').forEach((h,i)=>h.addEventListener('click',()=>setAcc(i)));
+window.addEventListener('load',()=>setAcc(0));
+/* steps */
+const stepsEl=document.getElementById('steps');
+stepsData.forEach((s,i)=>{
+  const d=document.createElement('div');d.className='step';
+  d.innerHTML=`<h3><em>0${i+1}.</em> ${s.t}</h3><p>${s.p}</p>`;stepsEl.appendChild(d);
+});
+/* gallery */
+const rail=document.getElementById('rail');
+gallery.forEach(g=>{
+  const f=document.createElement('figure');
+  f.innerHTML=`<img src="${g.img}" alt="${g.t}" loading="lazy"><figcaption><small>${g.tag}</small><b>${g.t}</b></figcaption>`;
+  rail.appendChild(f);
+});
+document.getElementById('railNext').onclick=()=>rail.scrollBy({left:600,behavior:'smooth'});
+document.getElementById('railPrev').onclick=()=>rail.scrollBy({left:-600,behavior:'smooth'});
+let drag=null;
+rail.addEventListener('pointerdown',e=>{drag={x:e.clientX,l:rail.scrollLeft};rail.setPointerCapture(e.pointerId)});
+rail.addEventListener('pointermove',e=>{if(drag)rail.scrollLeft=drag.l-(e.clientX-drag.x)});
+rail.addEventListener('pointerup',()=>drag=null);
+/* bubbles */
+const bub=document.getElementById('bubbles');
+for(let i=0;i<36;i++){
+  const b=document.createElement('div');b.className='bubble';
+  const s=4+Math.random()*16;
+  b.style.cssText=`left:${Math.random()*100}%;bottom:-40px;width:${s}px;height:${s}px;animation-duration:${7+Math.random()*9}s;animation-delay:${-Math.random()*12}s`;
+  bub.appendChild(b);
+}
+/* reveals: IntersectionObserver so keyboard, anchor jumps and touch all trigger them */
+const revealIO=new IntersectionObserver(entries=>{
+  entries.forEach((en,i)=>{if(en.isIntersecting){en.target.style.transitionDelay=(Math.min(i,4)*70)+'ms';en.target.classList.add('in');revealIO.unobserve(en.target);}});
+},{threshold:.1,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>revealIO.observe(el));
+/* counters */
+const countIO=new IntersectionObserver(entries=>{
+  entries.forEach(en=>{
+    if(!en.isIntersecting)return;countIO.unobserve(en.target);
+    const el=en.target,target=parseInt(el.dataset.count,10),t0=performance.now();
+    (function tick(now){const p=Math.min(1,(now-t0)/1900),e=1-Math.pow(1-p,3);
+      el.textContent=Math.round(target*e);if(p<1)requestAnimationFrame(tick);})(t0);
+  });
+},{threshold:.35});
+document.querySelectorAll('[data-count]').forEach(el=>countIO.observe(el));
+window.addEventListener('load',()=>{if(window.ScrollTrigger)ScrollTrigger.refresh();});
+/* motion: guarded so content never depends on animation libraries loading */
+const hasGsap=typeof gsap!=='undefined'&&typeof ScrollTrigger!=='undefined';
+const hasLenis=typeof Lenis!=='undefined';
+if(!hasGsap){document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));}
+if(hasGsap){
+gsap.registerPlugin(ScrollTrigger);
+const lenis=hasLenis?new Lenis({lerp:.09,smoothWheel:true}):null;
+if(lenis){
+lenis.on('scroll',ScrollTrigger.update);
+gsap.ticker.add(t=>lenis.raf(t*1000));
+}
+gsap.ticker.lagSmoothing(0);
+/* header hide/show + progress */
+let lastY=0;const header=document.getElementById('header');
+const onScrollPos=(scroll,limit)=>{
+  document.getElementById('progress').style.width=(scroll/limit*100)+'%';
+  if(scroll>lastY&&scroll>240)header.classList.add('hidden');else header.classList.remove('hidden');
+  lastY=scroll;
+};
+if(lenis)lenis.on('scroll',({scroll,limit})=>onScrollPos(scroll,limit));
+window.addEventListener('scroll',()=>onScrollPos(window.scrollY,document.documentElement.scrollHeight-innerHeight),{passive:true});
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+  const id=a.getAttribute('href');if(id.length>1&&document.querySelector(id)){e.preventDefault();(lenis?lenis.scrollTo(id,{offset:-70}):document.querySelector(id).scrollIntoView({behavior:'smooth'}));}
+}));
+document.getElementById('toTop').addEventListener('click',e=>{e.preventDefault();if(lenis)lenis.scrollTo(0);else window.scrollTo({top:0,behavior:'smooth'});});
+/* hero entrance */
+gsap.from('#heroContent .wrap',{y:44,opacity:0,duration:1.1,ease:'power3.out',delay:.1});
+/* hero dive timeline */
+const gaugeDot=document.getElementById('gaugeDot'),gaugeRead=document.getElementById('gaugeRead'),wave=document.getElementById('wave');
+const tl=gsap.timeline({scrollTrigger:{trigger:'.hero-pin',start:'top top',end:'+=260%',scrub:1,pin:true,anticipatePin:1,
+  onUpdate:self=>{
+    const ft=(self.progress*8).toFixed(1);
+    gaugeRead.textContent=ft+' FT';
+    gaugeDot.style.top=(self.progress*100)+'%';
+    gaugeRead.style.top=(self.progress*100)+'%';
+  }}});
+tl.fromTo('#heroSurface img',{scale:1.12},{scale:1.32,ease:'none',duration:1},0)
+  .fromTo('.hero-anim',{y:0,opacity:1},{y:-70,opacity:0,stagger:.05,ease:'none',duration:.28},0)
+  .fromTo('#scrollCue',{opacity:1},{opacity:0,duration:.12},0)
+  .fromTo('#heroUnder',{clipPath:'inset(100% 0 0 0)'},{clipPath:'inset(0% 0 0 0)',ease:'none',duration:.55},.18)
+  .fromTo('#heroUnder img',{scale:1.15},{scale:1.02,ease:'none',duration:.8},.18)
+  .fromTo(wave,{bottom:'-72px'},{bottom:'100%',ease:'none',duration:.55},.18)
+  .fromTo('#diveContent',{opacity:0},{opacity:1,duration:.16},.66)
+  .fromTo('#diveContent h2',{y:70,scale:.94},{y:0,scale:1,duration:.2,ease:'none'},.66)
+  .fromTo('.dive-anim',{y:44,opacity:0},{y:0,opacity:1,stagger:.06,duration:.16},.72)
+  .to({},{duration:.14});
+/* collage parallax */
+document.querySelectorAll('[data-parallax]').forEach(el=>{
+  gsap.to(el,{y:parseFloat(el.dataset.parallax),ease:'none',scrollTrigger:{trigger:'.collage',start:'top bottom',end:'bottom top',scrub:1}});
+});
+/* process tank scrub */
+const stepEls=document.querySelectorAll('.step');
+ScrollTrigger.create({trigger:'#steps',start:'top 65%',end:'bottom 55%',scrub:1,
+  onUpdate:self=>{
+    const p=self.progress,idx=Math.min(4,Math.floor(p*5));
+    document.getElementById('tankWater').style.height=(p*100)+'%';
+    document.getElementById('stepFill').style.height=(p*100)+'%';
+    document.getElementById('tankNum').textContent=idx+1;
+    document.getElementById('tankLabel').textContent='Step '+(idx+1)+' of 5';
+    stepEls.forEach((el,j)=>el.classList.toggle('active',j===idx));
+  }});
+} /* end hasGsap */
+/* caustics ripples */
+const cv=document.getElementById('ripples'),ctx=cv.getContext('2d');let ripples=[],t0=0;
+function sizeCanvas(){cv.width=cv.offsetWidth;cv.height=cv.offsetHeight;}
+sizeCanvas();window.addEventListener('resize',sizeCanvas);
+cv.parentElement.addEventListener('pointermove',e=>{
+  const r=cv.getBoundingClientRect();
+  ripples.push({x:e.clientX-r.left,y:e.clientY-r.top,r:2,a:.55});
+  if(ripples.length>60)ripples.shift();
+});
+(function draw(t){
+  requestAnimationFrame(draw);
+  const w=cv.width,h=cv.height;if(!w)return;
+  ctx.clearRect(0,0,w,h);
+  const g=ctx.createLinearGradient(0,0,0,h);
+  g.addColorStop(0,'#1e3a66');g.addColorStop(1,'#101d33');
+  ctx.fillStyle=g;ctx.fillRect(0,0,w,h);
+  ctx.globalCompositeOperation='lighter';
+  for(let i=0;i<26;i++){
+    const x=(Math.sin(t*.00021+i*1.7)*.5+.5)*w,y=(Math.cos(t*.00017+i*2.3)*.5+.5)*h;
+    const rg=ctx.createRadialGradient(x,y,0,x,y,150+60*Math.sin(t*.0004+i));
+    rg.addColorStop(0,'rgba(47,179,163,.14)');rg.addColorStop(1,'rgba(47,179,163,0)');
+    ctx.fillStyle=rg;ctx.beginPath();ctx.arc(x,y,220,0,7);ctx.fill();
+  }
+  ripples=ripples.filter(r=>r.a>.01);
+  ripples.forEach(r=>{
+    r.r+=2.4;r.a*=.965;
+    ctx.strokeStyle=`rgba(255,207,154,${r.a})`;ctx.lineWidth=1.6;
+    ctx.beginPath();ctx.ellipse(r.x,r.y,r.r*1.7,r.r,0,0,7);ctx.stroke();
+    ctx.strokeStyle=`rgba(255,255,255,${r.a*.6})`;
+    ctx.beginPath();ctx.ellipse(r.x,r.y,r.r*1.1,r.r*.62,0,0,7);ctx.stroke();
+  });
+  ctx.globalCompositeOperation='source-over';
+})(0);
+</script>
+
+<!-- Mobile menu v2, JAC Designs pattern: logo left, hamburger right, inset rounded panel -->
+<style>
+.mm-burger{display:none}
+.mm-overlay{display:none}
+@media(max-width:920px){
+.mm-hide{display:none!important}
+.mm-bar{display:flex!important;align-items:center!important;justify-content:space-between!important;width:100%!important;gap:14px}
+.mm-burger{display:flex;align-items:center;justify-content:center;width:48px;height:48px;flex:none;margin-left:auto;border-radius:50%;border:1.5px solid currentColor;background:transparent;cursor:pointer;padding:0;position:relative;color:#faf6ea}
+.mm-burger span{display:block;width:20px;height:2px;border-radius:2px;background:currentColor;position:absolute;left:50%;transform:translateX(-50%)}
+.mm-burger span:nth-child(1){top:16px}.mm-burger span:nth-child(2){top:22px}.mm-burger span:nth-child(3){top:28px}
+.mm-overlay{display:flex;flex-direction:column;position:fixed;inset:12px;z-index:9999;background:#faf6ea;color:#101d33;border-radius:28px;box-shadow:0 40px 100px rgba(0,0,0,.45);opacity:0;pointer-events:none;transform:translateY(14px) scale(.985);transition:opacity .45s cubic-bezier(.16,1,.3,1),transform .45s cubic-bezier(.16,1,.3,1);overflow:hidden}
+.mm-overlay.open{opacity:1;pointer-events:auto;transform:none}
+.mm-top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 22px;border-bottom:1px solid color-mix(in srgb,#101d33 14%,transparent)}
+.mm-logo{display:flex;align-items:center;min-width:0;overflow:hidden}
+.mm-logo a{display:flex;align-items:center;gap:10px;text-decoration:none;color:#101d33;font-weight:700;white-space:nowrap}
+.mm-logo img{max-height:44px;width:auto;max-width:160px;object-fit:contain}
+.mm-closewrap{display:flex;align-items:center;gap:10px;background:none;border:0;cursor:pointer;color:#101d33;padding:0;flex:none}
+.mm-close{width:52px;height:52px;border-radius:50%;background:#101d33;color:#faf6ea;display:flex;align-items:center;justify-content:center;font-size:26px;line-height:1}
+.mm-closewrap small{font-size:11px;letter-spacing:.28em;font-weight:700}
+.mm-body{overflow-y:auto;padding:26px 26px 34px}
+.mm-label{display:flex;align-items:center;gap:14px;font-size:11px;letter-spacing:.32em;font-weight:700;color:#c99612;margin:0 0 10px}
+.mm-label::after{content:"";height:1px;flex:1;background:color-mix(in srgb,#101d33 16%,transparent)}
+.mm-link{display:flex;align-items:center;gap:16px;padding:15px 4px;text-decoration:none;color:#101d33;opacity:0;transform:translateY(16px);transition:opacity .5s,transform .5s}
+.mm-overlay.open .mm-link{opacity:1;transform:none}
+.mm-num{font-size:12px;letter-spacing:.18em;color:#c99612;font-weight:700}
+.mm-link b{flex:1;font-weight:400;font-size:clamp(30px,8.5vw,40px);line-height:1.08}
+.mm-arrow{width:42px;height:42px;flex:none;border-radius:50%;border:1.5px solid color-mix(in srgb,#c99612 65%,transparent);color:#c99612;display:flex;align-items:center;justify-content:center;font-size:18px}
+.mm-foot{margin-top:30px;padding-top:22px;border-top:1px solid color-mix(in srgb,#101d33 14%,transparent);display:grid;gap:16px}
+.mm-foot small{display:block;font-size:10px;letter-spacing:.3em;font-weight:700;color:#c99612;margin-bottom:5px}
+.mm-foot a{color:#101d33;text-decoration:none;font-size:17px;word-break:break-all}
+.mm-call{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:8px;background:#101d33;color:#faf6ea!important;border-radius:999px;padding:17px 22px;font-weight:700;letter-spacing:.06em}
+}
+</style>
+<script>
+(function(){
+var header=document.querySelector('header')||document.querySelector('.site-header,.header');
+if(!header)return;
+var logoImg=header.querySelector('a img');
+var logoA=logoImg?logoImg.closest('a'):header.querySelector('a');
+if(!logoA)return;
+var bar=logoA.parentElement;
+while(bar&&bar!==header&&bar.children.length<2)bar=bar.parentElement;
+if(!bar)bar=header;
+bar.classList.add('mm-bar');
+header.querySelectorAll('nav,.nav,.menu,.header-nav,.header-cta,.header-actions').forEach(function(el){if(!el.contains(logoA))el.classList.add('mm-hide')});
+header.querySelectorAll('a[href^="tel:"],a.btn,a.button,.cta').forEach(function(el){if(el!==logoA&&!el.contains(logoA))el.classList.add('mm-hide')});
+[].slice.call(bar.children).forEach(function(k){if(k!==logoA&&!k.contains(logoA))k.classList.add('mm-hide')});
+var burger=document.createElement('button');
+burger.className='mm-burger';burger.setAttribute('aria-label','Open menu');
+burger.innerHTML='<span></span><span></span><span></span>';
+bar.appendChild(burger);
+var links=[];
+header.querySelectorAll('a[href^="#"]').forEach(function(a){
+ var t=a.textContent.trim();if(a!==logoA&&t&&t.length<28&&!links.some(function(l){return l.href===a.getAttribute('href')}))links.push({href:a.getAttribute('href'),text:t});
+});
+if(links.length<3){document.querySelectorAll('footer a[href^="#"]').forEach(function(a){
+ var t=a.textContent.trim();if(t&&t.length<28&&!links.some(function(l){return l.href===a.getAttribute('href')}))links.push({href:a.getAttribute('href'),text:t});
+});}
+var tel=document.querySelector('a[href^="tel:"]');
+var mail=document.querySelector('a[href^="mailto:"]');
+var h1=document.querySelector('h1');
+var dispFont=h1?getComputedStyle(h1).fontFamily:'inherit';
+var ov=document.createElement('div');ov.className='mm-overlay';ov.setAttribute('role','dialog');ov.setAttribute('aria-label','Menu');
+var html='<div class="mm-top"><div class="mm-logo">'+logoA.outerHTML+'</div><button class="mm-closewrap" aria-label="Close menu"><small>CLOSE</small><span class="mm-close">&times;</span></button></div><div class="mm-body"><p class="mm-label">EXPLORE</p>';
+links.forEach(function(l,i){
+ html+='<a class="mm-link" style="transition-delay:'+(0.06+i*0.06)+'s" href="'+l.href+'"><span class="mm-num">0'+(i+1)+'</span><b style="font-family:'+dispFont.replace(/"/g,'')+'">'+l.text+'</b><span class="mm-arrow">&rarr;</span></a>';
+});
+html+='<div class="mm-foot">';
+if(tel)html+='<div><small>CALL</small><a href="'+tel.getAttribute('href')+'">'+tel.textContent.trim()+'</a></div>';
+if(mail)html+='<div><small>EMAIL</small><a href="'+mail.getAttribute('href')+'">'+mail.textContent.trim()+'</a></div>';
+if(tel)html+='<a class="mm-call" href="'+tel.getAttribute('href')+'">CALL NOW &rarr;</a>';
+html+='</div></div>';
+ov.innerHTML=html;
+document.body.appendChild(ov);
+function open(){ov.classList.add('open');document.documentElement.style.overflow='hidden';}
+function close(){ov.classList.remove('open');document.documentElement.style.overflow='';}
+burger.addEventListener('click',open);
+ov.querySelector('.mm-closewrap').addEventListener('click',close);
+ov.querySelectorAll('.mm-link').forEach(function(a){a.addEventListener('click',close)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+})();
+</script>
+
+</body>
+</html>
