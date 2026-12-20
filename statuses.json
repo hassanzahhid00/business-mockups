@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-19T17:57:26Z",
+  "lastRunAt": "2026-12-20T16:32:21Z",
   "lastRunNote": "Send run: lead=next batch, override=False",
   "log": [
     {
@@ -661,6 +661,66 @@
       "to": "rsmellon@comcast.net",
       "date": "2026-12-19",
       "via": "github-actions"
+    },
+    {
+      "name": "Hucks Pool Co.",
+      "to": "info@huckspool.com",
+      "date": "2026-12-20",
+      "via": "github-actions"
+    },
+    {
+      "name": "Catalina Pools AZ LLC",
+      "to": "info@catalinapoolsaz.com",
+      "date": "2026-12-20",
+      "via": "github-actions"
+    },
+    {
+      "name": "Clean Living Pool & Spa",
+      "to": "cleanlivingpools@gmail.com",
+      "date": "2026-12-20",
+      "via": "github-actions"
+    },
+    {
+      "name": "Pool Service by Jeff",
+      "to": "cameron@poolservicebyjeff.net",
+      "date": "2026-12-20",
+      "via": "github-actions"
+    },
+    {
+      "name": "Beach'n Pools",
+      "to": "info@beachn-pools.com",
+      "date": "2026-12-20",
+      "via": "github-actions"
+    },
+    {
+      "name": "Middle Georgia Oasis",
+      "to": "middlegaoasis.office@gmail.com",
+      "date": "2026-12-20",
+      "via": "github-actions"
+    },
+    {
+      "name": "Quality Pool Maintenance",
+      "to": "CS@QualityPoolMaintenance.com",
+      "date": "2026-12-20",
+      "via": "github-actions"
+    },
+    {
+      "name": "EverClear Pools",
+      "to": "Info@EverClearLV.com",
+      "date": "2026-12-20",
+      "via": "github-actions"
+    },
+    {
+      "name": "Pool Boys",
+      "to": "poolboysnv@gmail.com",
+      "date": "2026-12-20",
+      "via": "github-actions"
+    },
+    {
+      "name": "Paradise Pool Pros",
+      "to": "paradisepoolfwtx@gmail.com",
+      "date": "2026-12-20",
+      "via": "github-actions"
     }
   ],
   "overrides": {
@@ -743,7 +803,17 @@
     "Les Wade Pools": "sent",
     "Professional Pool Services of Central Florida": "sent",
     "E and E Pool Construction LLC": "sent",
-    "Signature Pools & Spa, Inc.": "sent"
+    "Signature Pools & Spa, Inc.": "sent",
+    "Hucks Pool Co.": "sent",
+    "Catalina Pools AZ LLC": "sent",
+    "Clean Living Pool & Spa": "sent",
+    "Pool Service by Jeff": "sent",
+    "Beach'n Pools": "sent",
+    "Middle Georgia Oasis": "sent",
+    "Quality Pool Maintenance": "sent",
+    "EverClear Pools": "sent",
+    "Pool Boys": "sent",
+    "Paradise Pool Pros": "sent"
   },
   "sentCounts": {
     "2026-11-03": 6,
@@ -773,6 +843,7 @@
     "2026-11-18": 15,
     "2026-12-07": 10,
     "2026-12-15": 20,
-    "2026-12-19": 10
+    "2026-12-19": 10,
+    "2026-12-20": 10
   }
 }
