@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-20T18:00:13Z",
+  "lastRunAt": "2026-12-21T16:34:18Z",
   "lastRunNote": "Send run: lead=next batch, override=False",
   "log": [
     {
@@ -721,6 +721,66 @@
       "to": "paradisepoolfwtx@gmail.com",
       "date": "2026-12-20",
       "via": "github-actions"
+    },
+    {
+      "name": "BA Pool Solutions",
+      "to": "syd@bapoolsolutions.com",
+      "date": "2026-12-21",
+      "via": "github-actions"
+    },
+    {
+      "name": "Aloha Custom Pools",
+      "to": "alohacustompools@gmail.com",
+      "date": "2026-12-21",
+      "via": "github-actions"
+    },
+    {
+      "name": "Certified Leak Detection",
+      "to": "rdouglas@certifiedleakdetection.com",
+      "date": "2026-12-21",
+      "via": "github-actions"
+    },
+    {
+      "name": "Hansen Pool Construction",
+      "to": "info@hansenpools.com",
+      "date": "2026-12-21",
+      "via": "github-actions"
+    },
+    {
+      "name": "Speck USA",
+      "to": "support@speckusa.com",
+      "date": "2026-12-21",
+      "via": "github-actions"
+    },
+    {
+      "name": "Pool Rescuers",
+      "to": "poolrescuers@gmail.com",
+      "date": "2026-12-21",
+      "via": "github-actions"
+    },
+    {
+      "name": "Pool Time",
+      "to": "service@pooltimeusa.com",
+      "date": "2026-12-21",
+      "via": "github-actions"
+    },
+    {
+      "name": "Channelmark Pools",
+      "to": "sales@channelmarkpools.com",
+      "date": "2026-12-21",
+      "via": "github-actions"
+    },
+    {
+      "name": "Kingfish Pools",
+      "to": "info@kingfishpool.com",
+      "date": "2026-12-21",
+      "via": "github-actions"
+    },
+    {
+      "name": "Southern Pools & Pressure Washing Services, LLC",
+      "to": "southernpoolsandhomeservices@gmail.com",
+      "date": "2026-12-21",
+      "via": "github-actions"
     }
   ],
   "overrides": {
@@ -813,7 +873,17 @@
     "Quality Pool Maintenance": "sent",
     "EverClear Pools": "sent",
     "Pool Boys": "sent",
-    "Paradise Pool Pros": "sent"
+    "Paradise Pool Pros": "sent",
+    "BA Pool Solutions": "sent",
+    "Aloha Custom Pools": "sent",
+    "Certified Leak Detection": "sent",
+    "Hansen Pool Construction": "sent",
+    "Speck USA": "sent",
+    "Pool Rescuers": "sent",
+    "Pool Time": "sent",
+    "Channelmark Pools": "sent",
+    "Kingfish Pools": "sent",
+    "Southern Pools & Pressure Washing Services, LLC": "sent"
   },
   "sentCounts": {
     "2026-11-03": 6,
@@ -844,6 +914,7 @@
     "2026-12-07": 10,
     "2026-12-15": 20,
     "2026-12-19": 10,
-    "2026-12-20": 10
+    "2026-12-20": 10,
+    "2026-12-21": 10
   }
 }
