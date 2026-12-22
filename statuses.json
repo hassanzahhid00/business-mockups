@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-21T21:53:02Z",
+  "lastRunAt": "2026-12-22T16:19:49Z",
   "lastRunNote": "Send run: lead=next batch, override=False",
   "log": [
     {
@@ -781,6 +781,66 @@
       "to": "southernpoolsandhomeservices@gmail.com",
       "date": "2026-12-21",
       "via": "github-actions"
+    },
+    {
+      "name": "Safari Pools",
+      "to": "support@safaripools.co",
+      "date": "2026-12-22",
+      "via": "github-actions"
+    },
+    {
+      "name": "Pool Store Of The Pines",
+      "to": "psotpines@gmail.com",
+      "date": "2026-12-22",
+      "via": "github-actions"
+    },
+    {
+      "name": "B & B Pools",
+      "to": "store@bandbpoolsinc.com",
+      "date": "2026-12-22",
+      "via": "github-actions"
+    },
+    {
+      "name": "Andy's Pool Service",
+      "to": "info@andyspoolservice.com",
+      "date": "2026-12-22",
+      "via": "github-actions"
+    },
+    {
+      "name": "Monsoon Pools",
+      "to": "service@monsoonpools.com",
+      "date": "2026-12-22",
+      "via": "github-actions"
+    },
+    {
+      "name": "REDO Pools",
+      "to": "info@redopools.com",
+      "date": "2026-12-22",
+      "via": "github-actions"
+    },
+    {
+      "name": "Las Vegas Pool Bros",
+      "to": "lasvegaspoolbros@gmail.com",
+      "date": "2026-12-22",
+      "via": "github-actions"
+    },
+    {
+      "name": "Lee-Sure Pools",
+      "to": "office@leesurepools.com",
+      "date": "2026-12-22",
+      "via": "github-actions"
+    },
+    {
+      "name": "Byrd Pool Service",
+      "to": "info@byrdpoolservice.com",
+      "date": "2026-12-22",
+      "via": "github-actions"
+    },
+    {
+      "name": "M&M POOL SERVICE LLC",
+      "to": "mmpoolservicellc84@gmail.com",
+      "date": "2026-12-22",
+      "via": "github-actions"
     }
   ],
   "overrides": {
@@ -883,7 +943,17 @@
     "Pool Time": "sent",
     "Channelmark Pools": "sent",
     "Kingfish Pools": "sent",
-    "Southern Pools & Pressure Washing Services, LLC": "sent"
+    "Southern Pools & Pressure Washing Services, LLC": "sent",
+    "Safari Pools": "sent",
+    "Pool Store Of The Pines": "sent",
+    "B & B Pools": "sent",
+    "Andy's Pool Service": "sent",
+    "Monsoon Pools": "sent",
+    "REDO Pools": "sent",
+    "Las Vegas Pool Bros": "sent",
+    "Lee-Sure Pools": "sent",
+    "Byrd Pool Service": "sent",
+    "M&M POOL SERVICE LLC": "sent"
   },
   "sentCounts": {
     "2026-11-03": 6,
@@ -915,6 +985,7 @@
     "2026-12-15": 20,
     "2026-12-19": 10,
     "2026-12-20": 10,
-    "2026-12-21": 10
+    "2026-12-21": 10,
+    "2026-12-22": 10
   }
 }
