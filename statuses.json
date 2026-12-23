@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-22T20:04:45Z",
+  "lastRunAt": "2026-12-23T16:20:29Z",
   "lastRunNote": "Send run: lead=next batch, override=False",
   "log": [
     {
@@ -841,6 +841,66 @@
       "to": "mmpoolservicellc84@gmail.com",
       "date": "2026-12-22",
       "via": "github-actions"
+    },
+    {
+      "name": "Aqua Renovations",
+      "to": "aquarenovationspa1@gmail.com",
+      "date": "2026-12-23",
+      "via": "github-actions"
+    },
+    {
+      "name": "Flawless Pools",
+      "to": "flawlesspools@gmail.com",
+      "date": "2026-12-23",
+      "via": "github-actions"
+    },
+    {
+      "name": "Herring Pools",
+      "to": "herringpoolsusa@gmail.com",
+      "date": "2026-12-23",
+      "via": "github-actions"
+    },
+    {
+      "name": "Centex Pool Services",
+      "to": "centexpoolservice@gmail.com",
+      "date": "2026-12-23",
+      "via": "github-actions"
+    },
+    {
+      "name": "Pinnacle Pool Service",
+      "to": "pinnaclepoolservice1@gmail.com",
+      "date": "2026-12-23",
+      "via": "github-actions"
+    },
+    {
+      "name": "Weaver Pools LLC",
+      "to": "mwweaverpools@yahoo.com",
+      "date": "2026-12-23",
+      "via": "github-actions"
+    },
+    {
+      "name": "Pool Pros Inc",
+      "to": "Info@PoolProsWI.com",
+      "date": "2026-12-23",
+      "via": "github-actions"
+    },
+    {
+      "name": "Kevin Sparks Signature Pools",
+      "to": "sales@kevinsparkssignaturepools.com",
+      "date": "2026-12-23",
+      "via": "github-actions"
+    },
+    {
+      "name": "The Pool & Spa Store",
+      "to": "Sales@PoolAndSpaStore.net",
+      "date": "2026-12-23",
+      "via": "github-actions"
+    },
+    {
+      "name": "Elite Pool Service & Supply",
+      "to": "roger@elitepoolsandpatio.com",
+      "date": "2026-12-23",
+      "via": "github-actions"
     }
   ],
   "overrides": {
@@ -953,7 +1013,17 @@
     "Las Vegas Pool Bros": "sent",
     "Lee-Sure Pools": "sent",
     "Byrd Pool Service": "sent",
-    "M&M POOL SERVICE LLC": "sent"
+    "M&M POOL SERVICE LLC": "sent",
+    "Aqua Renovations": "sent",
+    "Flawless Pools": "sent",
+    "Herring Pools": "sent",
+    "Centex Pool Services": "sent",
+    "Pinnacle Pool Service": "sent",
+    "Weaver Pools LLC": "sent",
+    "Pool Pros Inc": "sent",
+    "Kevin Sparks Signature Pools": "sent",
+    "The Pool & Spa Store": "sent",
+    "Elite Pool Service & Supply": "sent"
   },
   "sentCounts": {
     "2026-11-03": 6,
@@ -986,6 +1056,7 @@
     "2026-12-19": 10,
     "2026-12-20": 10,
     "2026-12-21": 10,
-    "2026-12-22": 10
+    "2026-12-22": 10,
+    "2026-12-23": 10
   }
 }
